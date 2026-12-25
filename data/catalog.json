@@ -20050,7 +20050,9 @@
    "best_for_ko": "게임 아이디어를 몇 분 만에 플레이 가능한 웹 빌드로 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://rosebud.ai/_next/static/media/rosebud-og-img.1yqlqo5pvhv8-.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "websim",
@@ -20070,7 +20072,9 @@
    "best_for_ko": "AI가 만든 브라우저 게임을 실험하고 리믹스해 볼 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://websim.com/swirl.png",
+   "thumb_fit": "contain"
   },
   {
    "id": "scenario",
@@ -20090,7 +20094,9 @@
    "best_for_ko": "수백 개의 AI 에셋을 같은 화풍으로 유지할 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://www.scenario.com/opengraph-image-pwu6ef?5d2a44ff6793c08f",
+   "thumb_fit": "cover"
   },
   {
    "id": "tripo3d",
@@ -20110,7 +20116,9 @@
    "best_for_ko": "프롬프트나 그림으로 3D 소품·캐릭터 초안을 뽑을 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://cdn-blog.holymolly.ai/media/production/Tripo3D_og-1.webp",
+   "thumb_fit": "cover"
   },
   {
    "id": "sloyd",
@@ -20130,7 +20138,9 @@
    "best_for_ko": "폴리곤 수를 조절하며 게임용 로우폴리 에셋을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://www.sloyd.ai/opengraph-image.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "marble",
@@ -20150,7 +20160,9 @@
    "best_for_ko": "프롬프트로 3D 환경 전체를 잡아 놓고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://wlt-ai-cdn.art/images/marble-og.jpeg",
+   "thumb_fit": "cover"
   },
   {
    "id": "inworld",
@@ -20170,7 +20182,9 @@
    "best_for_ko": "대화하고 기억하는 NPC를 게임에 넣을 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://inworld.ai/opengraph-image.jpg?opengraph-image.3etui4_c_jrz1.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "elevenlabs",
@@ -20190,7 +20204,9 @@
    "best_for_ko": "여러 언어로 캐릭터와 내레이터 목소리를 입힐 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://elevenlabs.io/cover.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "suno",
@@ -20210,7 +20226,9 @@
    "best_for_ko": "테마곡과 메뉴 음악을 빠르게 초안 잡을 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://cdn-o.suno.com/meta-preview.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "ludo",
@@ -20230,7 +20248,9 @@
    "best_for_ko": "게임 기획을 검증하고 초기 에셋을 뽑을 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://ludo.ai/images/og-default-v2.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "layer",
@@ -20250,7 +20270,9 @@
    "best_for_ko": "스튜디오가 같은 화풍의 아트를 대량으로 관리할 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://layer.ai/static/branding/social_preview.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "itch-ai-tag",
@@ -20270,7 +20292,9 @@
    "best_for_ko": "AI로 만든 인디 실험작을 구경하고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://img.itch.zone/aW1nLzQ4ODE2NzUucG5n/508x254%23b/y8MVBF.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "steam-ai-disclosure",
@@ -20290,7 +20314,9 @@
    "best_for_ko": "AI 게임을 스팀에 올리기 전에 공개 의무를 확인할 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://clan.akamai.steamstatic.com/images/4145017/00d65e03e695d280d85b2f86ebff923815ebc0de.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "astrocade",
@@ -20310,7 +20336,9 @@
    "best_for_ko": "다른 사람이 AI로 만든 게임을 즐기고 내 것도 올려 볼 때",
    "verified_date": "2026-12-24",
    "source_type": "platform",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://www.astrocade.com/og/page/home?v=1",
+   "thumb_fit": "cover"
   },
   {
    "id": "godot",
@@ -20331,7 +20359,9 @@
    "best_for_ko": "라이선스 비용 0으로 게임 한 편을 끝까지 출시하고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://godotengine.org/assets/share-image.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "unity",
@@ -20352,7 +20382,9 @@
    "best_for_ko": "인력 풀이 가장 큰 모바일·XR 게임을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://cdn.sanity.io/images/fuvbjjlp/production/9a58ef0b0a39424aaf70dd4c30539b477ae54697-1200x630.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "unreal",
@@ -20373,7 +20405,9 @@
    "best_for_ko": "고퀄리티 3D 비주얼과 시네마틱 세계를 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://dev.epicgames.com/community/api/documentation/image/meta_tag?path=en-us/unreal-engine/unreal-engine-5-9-documentation&application_version=5.9",
+   "thumb_fit": "cover"
   },
   {
    "id": "phaser",
@@ -20394,7 +20428,9 @@
    "best_for_ko": "브라우저에서 바로 돌아가는 2D 게임을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://opengraph.githubassets.com/a76269155bd3f1bd92d667af0d811cd0e7ae38eb50deb941151566961b38d643/phaserjs/phaser",
+   "thumb_fit": "cover"
   },
   {
    "id": "bevy",
@@ -20415,7 +20451,9 @@
    "best_for_ko": "ECS 중심 설계를 선호하는 러스트 개발자에게",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://bevy.org/assets/bevy_logo_fill.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "gdevelop",
@@ -20435,7 +20473,9 @@
    "best_for_ko": "코딩 없이 첫 게임을 만들고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://cdn.sanity.io/images/a389kcxn/gdevelop/bb7347a19cd361ee11790de1f9e055c660cec223-2107x2160.png?h=600&w=800&fit=crop",
+   "thumb_fit": "cover"
   },
   {
    "id": "defold",
@@ -20456,7 +20496,9 @@
    "best_for_ko": "빌드가 가벼운 모바일·웹 게임을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://defold.com/images/social/facebook-share.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "blender",
@@ -20476,7 +20518,9 @@
    "best_for_ko": "첫 모델링부터 최종 렌더까지 3D 작업 전반",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": true
+   "featured": true,
+   "thumb_url": null,
+   "thumb_fit": null
   },
   {
    "id": "blockbench",
@@ -20497,7 +20541,9 @@
    "best_for_ko": "블록·복셀 스타일 캐릭터와 소품을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://blockbench.net/logo_banner.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "aseprite",
@@ -20517,7 +20563,9 @@
    "best_for_ko": "깔끔한 픽셀 스프라이트와 타일셋을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://www.aseprite.org/assets/images/og-image.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "tiled",
@@ -20537,7 +20585,9 @@
    "best_for_ko": "엔진을 가리지 않는 타일 기반 맵 제작",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://www.mapeditor.org/img/tiled-logo-filled.png",
+   "thumb_fit": "contain"
   },
   {
    "id": "ldtk",
@@ -20557,7 +20607,9 @@
    "best_for_ko": "2D 플랫포머 레벨을 빠르게 고쳐 가며 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://ldtk.io/wp-content/uploads/2021/05/open-graph.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "audacity",
@@ -20577,7 +20629,9 @@
    "best_for_ko": "게임 오디오를 자르고 겹치고 다듬을 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://www.audacityteam.org/og-image.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "lmms",
@@ -20597,7 +20651,9 @@
    "best_for_ko": "칩튠과 루프 기반 사운드트랙을 작곡할 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": null,
+   "thumb_fit": null
   },
   {
    "id": "construct3",
@@ -20617,7 +20673,9 @@
    "best_for_ko": "설치 없이 브라우저 탭에서 바로 프로토타입을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://editor.construct.net/r515-2/media/og-image-promo.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "awesome-gamedev",
@@ -20637,7 +20695,9 @@
    "best_for_ko": "몰랐던 무료 개발 툴을 발견하고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "toolkit",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://opengraph.githubassets.com/113dfb84de0e24708ee1ec31066c38c5da6bd447c2438bdfd5116c54a81015a4/Calinou/awesome-gamedev",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-godot-mcp",
@@ -20673,7 +20733,9 @@
    "language": "JavaScript",
    "last_push": "2026-04-16T23:37:00Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/bcd126e3e89c15134dc8e551beffa2616cc164897eca058cd87971ddc662c8cc/Coding-Solo/godot-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-unity-mcp",
@@ -20708,7 +20770,9 @@
    "language": "C#",
    "last_push": "2026-12-24T07:07:39Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/950564038/eca80507-594c-42f0-b5b5-c1f7443ea535",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-blender-mcp",
@@ -20743,7 +20807,9 @@
    "language": "Python",
    "last_push": "2026-12-21T11:01:24Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/11a7de294c85df18662d6cf374c5de1366c2622a03b9087572e13e357e98d129/ahujasid/mcp-for-blender",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-unreal-mcp",
@@ -20778,7 +20844,9 @@
    "language": "C++",
    "last_push": "2025-04-22T02:02:27Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/37b1893e1912cbc6f48e1bc05f215ccc761ec1a8e03755a238c178c118a7548f/chongdashu/unreal-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-unreal-mcp-2",
@@ -20813,7 +20881,9 @@
    "language": "Python",
    "last_push": "2025-06-06T16:14:10Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/90ad5ef55d24192a082316d10cf8fd7ba68f3b2b66f87502d2a57d717314436e/runreal/unreal-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-roblox-studio-agent-plugin",
@@ -20848,7 +20918,9 @@
    "language": null,
    "last_push": "2026-12-18T17:47:41Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/d4aabc83b6ae44191afd148e9ed1aa32accc89d1877fea9d35cf81488d7ea54e/Roblox/roblox-studio-agent-plugin",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-blockbench-mcp-plugin",
@@ -20883,7 +20955,9 @@
    "language": "TypeScript",
    "last_push": "2026-12-24T23:45:26Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/985507503/9d2b3132-7083-4a7a-8409-42dc052c9c6d",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-aseprite-mcp",
@@ -20918,7 +20992,9 @@
    "language": "Python",
    "last_push": "2026-12-21T22:55:03Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/0356694aa9eb0fa6a5da70a55e43ac993a6c23d98bdd6eaf78f77e7d9c96cf38/diivi/aseprite-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-pixel-mcp",
@@ -20954,7 +21030,9 @@
    "language": "Go",
    "last_push": "2025-10-18T23:29:14Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/ca721e500c659374231de0d7630e28d5632fbe1c757436176def71ea54abbb4a/willibrandon/pixel-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-ldtk-mcp",
@@ -20989,7 +21067,9 @@
    "language": "Rust",
    "last_push": "2026-12-20T04:17:11Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/6227f195cf8225c68d246df39662a6ff598b267565f4b5f09addbdc5efacfabe/gazure/ldtk-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-tiled-mcp-pro",
@@ -21024,7 +21104,9 @@
    "language": "TypeScript",
    "last_push": "2026-08-18T02:28:56Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/9ceabc8dcf6560f363ccc3d11b49fa08defe7d4f53b2a9d10b6c94ff0a578016/sitapix/tiled-mcp-pro",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfy-mcp",
@@ -21059,7 +21141,9 @@
    "language": "Python",
    "last_push": "2026-12-25T00:38:53Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/f9e7c33d20b3bf15e6d93fbcf18aa902c12819ae36f8f59432d11121f3e51ee3/Comfy-Org/comfy-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-threejs-devtools-mcp",
@@ -21094,7 +21178,9 @@
    "language": "TypeScript",
    "last_push": "2026-10-14T20:05:39Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/8ff0899e4b347f65a945b7a61753b0c0f216aa9c100f8c4bee52ee0693e712f4/DmitriyGolub/threejs-devtools-mcp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-llmunity",
@@ -21131,7 +21217,9 @@
    "language": "C#",
    "last_push": "2026-04-29T09:23:09Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/ded932ec324f4606aeac3cce74cd8770a971770b45a377f63191f4703ddb95b4/undreamai/LLMUnity",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-generative-agents",
@@ -21167,7 +21255,9 @@
    "language": null,
    "last_push": "2024-08-05T21:38:56Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/3d5725e2b18404d15bfba4165380846fc1270b3220ff222eb8c73c707f8af81c/joonspk-research/generative_agents",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-ai-town",
@@ -21203,7 +21293,9 @@
    "language": "TypeScript",
    "last_push": "2026-12-08T23:04:57Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/0d2956bb0abbf611027434e6721113623f7a3adf390d9e4b8d52954849b1da53/a16z-infra/ai-town",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-mem0",
@@ -21238,7 +21330,9 @@
    "language": "Python",
    "last_push": "2026-12-16T11:30:24Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/8e16c3ab650a6c6c0c10b838541b23c96b3fdd8fea0269219042667bd1b3bc37/mem0ai/mem0",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-graphiti",
@@ -21273,7 +21367,9 @@
    "language": "Python",
    "last_push": "2026-12-24T08:29:42Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/2b48441e1a8c1758e83b61d4a015ba3ca94005f0df0f093328d1b82b94eb38a0/getzep/graphiti",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-sillytavern",
@@ -21308,7 +21404,9 @@
    "language": "JavaScript",
    "last_push": "2026-12-23T00:10:11Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/599524116/e5c0abc1-5005-4944-98dd-997206a15418",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-koboldcpp",
@@ -21343,7 +21441,9 @@
    "language": "C++",
    "last_push": "2026-12-25T06:03:45Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/f10bd00816661869e5fca2c9a52dbcedc0f66b984809272cb9d3d3bff44ed598/LostRuins/koboldcpp",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-ollama",
@@ -21378,7 +21478,9 @@
    "language": "Go",
    "last_push": "2026-12-25T04:58:28Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/4ad5a156e82817cff23449ff80060478e2187928444e400cf2f1fc5e46477d27/ollama/ollama",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-llama-cpp",
@@ -21413,7 +21515,9 @@
    "language": "C++",
    "last_push": "2026-12-25T05:10:19Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-ml-agents",
@@ -21448,7 +21552,9 @@
    "language": "C#",
    "last_push": "2026-12-14T08:55:39Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/102904613/1a0c6980-7d0d-11eb-816e-fa44f42fa7af",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfyui",
@@ -21483,7 +21589,9 @@
    "language": "Python",
    "last_push": "2026-12-25T04:27:15Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/589831718/8894dcc0-5f53-4f3c-97f0-50d820b7779b",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfyui-manager",
@@ -21517,7 +21625,9 @@
    "language": "Python",
    "last_push": "2026-12-24T14:52:20Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/188923f0ff40aaa9f84d48ebed01654fd32bb3f4e17ee03923913dc72b38b596/Comfy-Org/ComfyUI-Manager",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfyui-examples",
@@ -21551,7 +21661,9 @@
    "language": "HTML",
    "last_push": "2025-11-26T20:34:21Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/69b72ef89c5ab81ccdb47ba19aa7feac6fb75cda31cd17c55798119a9cf60d10/comfyanonymous/ComfyUI_examples",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfyui-ipadapter-plus",
@@ -21585,7 +21697,9 @@
    "language": "Python",
    "last_push": "2025-04-14T07:29:17Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/147830ab43d592fee74f1cd6418a883b142af74ac65bc8140ba93ee5e15bf0f9/cubiq/ComfyUI_IPAdapter_plus",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfyui-animatediff-evolved",
@@ -21620,7 +21734,9 @@
    "language": "Python",
    "last_push": "2026-07-28T11:39:29Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/818489e8e37c265a54594082495fa505217e9ad1067a1ab76d304a251f814037/Kosinkadink/ComfyUI-AnimateDiff-Evolved",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfyui-wanvideowrapper",
@@ -21655,7 +21771,9 @@
    "language": "Python",
    "last_push": "2026-11-13T01:07:15Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/3cc4150183726f95b1a93c260b333d4739ebcd319329f71e543503892fffc002/kijai/ComfyUI-WanVideoWrapper",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-comfyui-impact-pack",
@@ -21690,7 +21808,9 @@
    "language": "Python",
    "last_push": "2026-12-25T03:56:43Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/e3facfc8c9183ea734965bee00a1fee24235abb71596a806e640dfe0b6ebf21e/ltdrdata/ComfyUI-Impact-Pack",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-pixel-studio",
@@ -21725,7 +21845,9 @@
    "language": "TypeScript",
    "last_push": "2026-12-11T04:46:44Z",
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/57334496021f1a4c0b39d4695a0d1c25a8e7cb92816272e105823852cd6c9aa0/alanfrigo/pixel-studio",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-dotomata",
@@ -21761,7 +21883,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/1468704349/ca5715f9-c564-439d-8e46-c9709f9a26a5",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-pxg-tiny-ai",
@@ -21797,7 +21921,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/72fdcc3e2b520099f0ba593024213c7d18eaca368f1a61b6ad26b9e8f7a311ec/tarulahsan/PXG-Tiny-AI",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-pixelorama",
@@ -21832,7 +21958,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/202983854/0b73c855-6cf3-4b60-a6f7-973f0045ea98",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-upscayl",
@@ -21866,7 +21994,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/6db464cc5d49c17a27b8c5b75064d01f806b091dba88a8bd5470417e59e31741/upscayl/upscayl",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-chainner",
@@ -21901,7 +22031,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/da8a28a0ba895921d21fb38e643ccd586c3501f3ff4ae8c21ac8682ca9d31a3a/chaiNNer-org/chaiNNer",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-real-esrgan",
@@ -21936,7 +22068,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/387326890/6c552346-f525-47b6-a22e-1f3575422a5f",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-triposr",
@@ -21971,7 +22105,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/f37c0af6865ba1772c00edf908a516a36dd9b54d6e18a3960d5858dc617c9410/VAST-AI-Research/TripoSR",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-trellis",
@@ -22006,7 +22142,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/eb9b56027f0ac2566cd7eab83e88289df14e32591d22cdf9c54e3a933648672d/microsoft/TRELLIS",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-hunyuan3d-2",
@@ -22041,7 +22179,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/35283839cbfa251624cc4eb7ed9bb7b3871e28f80c917a4d8319223ee49fbb52/Tencent-Hunyuan/Hunyuan3D-2",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-stable-fast-3d",
@@ -22076,7 +22216,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/739f661da1a623a2a7a718d9baf3fd38879392d1b99a3334245ade4d545ba231/Stability-AI/stable-fast-3d",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-audiocraft",
@@ -22112,7 +22254,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/0efa36e8e359e4a9efaa3f0e837acf6e7c2bc7d75da7fde039c09b9fb252e2e7/facebookresearch/audiocraft",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-stable-audio-tools",
@@ -22148,7 +22292,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/56338e06037de4004716c8b0de6329e4d70a90440458e39bcdb13c82113b9eb0/Stability-AI/stable-audio-tools",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-bark",
@@ -22183,7 +22329,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/913a0a5e3e7ad47ae3ec073a3c964c5cdc52c960f47304fa8045f8297db635b8/suno-ai/bark",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-piper1-gpl",
@@ -22218,7 +22366,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/f0d870c7e4dca742a736a4151210f2cf6130645f2bb5ace8ae0f0cc36afe11f6/OHF-Voice/piper1-gpl",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-ace-step",
@@ -22253,7 +22403,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/3c6a7205b92324e70811d11c7a13ef136c720cc6125a193bcb3579b865699e75/ACE-Music/ACE-Step",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-demucs",
@@ -22288,7 +22440,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/217436984/588ff17a-e9c9-49c7-b572-e1b189d871e5",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-cline",
@@ -22322,7 +22476,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/720dea088c8ed7ba6ec9cd95312c1c7598bd19dc0a4d2b3189910cd27616318d/cline/cline",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-roo-code",
@@ -22357,7 +22513,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/3de6eba636f5448a7892cb0da27d87f4702e9a1256776838ec72b90e6cdcc6ef/RooCodeInc/Roo-Code",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-openhands",
@@ -22391,7 +22549,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://opengraph.githubassets.com/81660da829e4a4465850ebd5deb717efd11e1918ad2f5f2a3a81225a4cc83c82/OpenHands/OpenHands",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-aider",
@@ -22426,7 +22586,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/638629097/1d3d6251-f8be-4d11-bbb1-4e44b7364b74",
+   "thumb_fit": "cover"
   },
   {
    "id": "res-gemini-cli",
@@ -22461,7 +22623,9 @@
    "language": null,
    "last_push": null,
    "http_status": 200,
-   "pack": "playforge_pro_v6"
+   "pack": "playforge_pro_v6",
+   "thumb_url": "https://repository-images.githubusercontent.com/968197216/8522a757-5632-4fa4-8d01-fcc121390cb1",
+   "thumb_fit": "cover"
   },
   {
    "id": "fab",
@@ -22483,7 +22647,9 @@
    "best_for_ko": "엔진을 가리지 않고 한곳에서 찾고, 매달 풀리는 무료 에셋까지 챙기고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://static.fab.com/static/builds/web/dist/frontend/assets/images/seo/fdf942ac474b5c4825413520bb6fd4eb-v1.webp",
+   "thumb_fit": "cover"
   },
   {
    "id": "unity-asset-store",
@@ -22504,7 +22670,9 @@
    "best_for_ko": "유니티 프로젝트에 바로 붙는 패키지가 필요할 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://cdn.sanity.io/images/fuvbjjlp/asset-store-production/7560b6250b2d70ceec7886e5d0978f492e5b3cb3-1200x675.webp",
+   "thumb_fit": "cover"
   },
   {
    "id": "itch-game-assets",
@@ -22525,7 +22693,9 @@
    "best_for_ko": "적은 예산으로 다양한 인디 스타일을 한번에 훑어볼 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://img.itch.zone/aW1nLzI2MzcyMzAzLnBuZw==/508x254%23b/xYnrbV.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "roblox-creator-store",
@@ -22545,7 +22715,9 @@
    "best_for_ko": "로블록스 게임을 만들며 스튜디오에 바로 붙는 에셋이 필요할 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://assets.create.roblox.com/store/3116de13d3c26b92d1d72dba16b13e4ef07c8c19/assets/open-cloud/og-image.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "kenney",
@@ -22566,7 +22738,9 @@
    "best_for_ko": "라이선스 걱정 없는 아트 키트로 프로토타입을 빨리 만들고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://kenney.nl/data/img/kenney-promo.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "opengameart",
@@ -22587,7 +22761,9 @@
    "best_for_ko": "제작자 표시만 하면 되는 무료 에셋을 찾을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": null,
+   "thumb_fit": null
   },
   {
    "id": "poly-haven",
@@ -22608,7 +22784,9 @@
    "best_for_ko": "예산 없이도 실사 같은 조명과 재질을 만들고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://cdn.polyhaven.com/site_images/home/window_rend.jpg?width=630&quality=95&v=61684774",
+   "thumb_fit": "cover"
   },
   {
    "id": "ambientcg",
@@ -22628,7 +22806,9 @@
    "best_for_ko": "언리얼·유니티·블렌더·고닷용 PBR 표면을 빨리 채울 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://ambientcg.com/api/metaimage-list",
+   "thumb_fit": "cover"
   },
   {
    "id": "sketchfab",
@@ -22648,7 +22828,9 @@
    "best_for_ko": "다운로드 전에 3D로 미리 돌려 보고 고르고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/favicon/a81e1fd93fc053fed8a5f56640f886f8-v2.png",
+   "thumb_fit": "contain"
   },
   {
    "id": "superhive",
@@ -22668,7 +22850,9 @@
    "best_for_ko": "블렌더용 본격 애드온과 제작 키트가 필요할 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://assets.superhivemarket.com/site_assets/images/favicon/apple-touch-icon.png",
+   "thumb_fit": "contain"
   },
   {
    "id": "craftpix",
@@ -22688,7 +22872,9 @@
    "best_for_ko": "플랫포머·RPG용 2D 키트를 한 세트로 갖추고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": null,
+   "thumb_fit": null
   },
   {
    "id": "quaternius",
@@ -22708,7 +22894,9 @@
    "best_for_ko": "로우폴리 캐릭터와 세계관을 빠르게 통일감 있게 채울 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://quaternius.com/assets/images/fullres/metadata.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "kaykit",
@@ -22728,7 +22916,9 @@
    "best_for_ko": "서로 딱 맞물리는 모듈형 던전·SF 키트가 필요할 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://img.itch.zone/aW1nLzM0MTI2MTcwLnBuZw==/508x254%23b/mqgiC9.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "freesound",
@@ -22748,7 +22938,9 @@
    "best_for_ko": "라이선스가 명확한 특정 효과음을 찾을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://freesound.org/static/bw-frontend/public/favicons/apple-touch-icon.209c3d3b1a59.png",
+   "thumb_fit": "contain"
   },
   {
    "id": "sonniss-gdc",
@@ -22768,7 +22960,9 @@
    "best_for_ko": "효과음 라이브러리를 한 번에 든든하게 채우고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://cdn.sonniss.com/storage/2025/03/Sonniss-Metaimage.png",
+   "thumb_fit": "cover"
   },
   {
    "id": "mixamo",
@@ -22788,7 +22982,9 @@
    "best_for_ko": "인간형 리그와 애니메이션을 바로 붙여 프로토타입을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": null,
+   "thumb_fit": null
   },
   {
    "id": "textures-com",
@@ -22808,7 +23004,9 @@
    "best_for_ko": "실사 에셋용 스캔 텍스처와 레퍼런스 사진이 필요할 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://www.textures.com/apple-touch-icon.png",
+   "thumb_fit": "contain"
   },
   {
    "id": "blender-studio",
@@ -22828,7 +23026,9 @@
    "best_for_ko": "실제 제작 수준의 블렌더 파일과 리그를 뜯어보며 배우고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "marketplace",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://studio.blender.org/static/common/images/blender-studio-og.11ff9ccd50b9.jpg",
+   "thumb_fit": "cover"
   },
   {
    "id": "brackeys",
@@ -22848,7 +23048,9 @@
    "best_for_ko": "친절한 설명으로 게임 제작 첫발을 떼고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://yt3.googleusercontent.com/ytc/AIdro_mtZcOqYceTTKJehGYh1QFEn0zBqRCig4MRz0TE3tmdXJ8=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "gmtk",
@@ -22868,7 +23070,9 @@
    "best_for_ko": "내 게임을 만들기 전에 디자인 감각을 기르고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://yt3.googleusercontent.com/fZzS7tuwCW14i6tAAtGG6q8E1Y3-_k2G36mbn7VNKHOwtaJ4vKF8Es8Ky6745TiNGOAVSAyR6A=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "code-monkey",
@@ -22888,7 +23092,9 @@
    "best_for_ko": "실제 프로젝트 코드로 배우는 체계적인 유니티 강의를 찾을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/ytc/AIdro_nvKNk3OmAZpBLBXAFXOvbVF8CcU-DeCFFvv7YGpOFHBQ=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "sebastian-lague",
@@ -22908,7 +23114,9 @@
    "best_for_ko": "알고리즘이 실제 프로젝트에서 살아 움직이는 걸 보고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/ytc/AIdro_knyJw3jL_6AGomJmGe3VvfIYxWzZC9Y8z90Liru4G0UHM=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "blender-guru",
@@ -22928,7 +23136,9 @@
    "best_for_ko": "도넛 시리즈로 블렌더를 제로부터 배울 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://yt3.googleusercontent.com/DSzMBU-1G4ZvdLS6YtnItbZliceGWE2uS8VIo2jYcxEDqPtSmYIFcDk6NXgjn99qXoab06XWnw=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "royal-skies",
@@ -22948,7 +23158,9 @@
    "best_for_ko": "3D 아트와 AI 파이프라인 실전 테크닉을 빨리 배울 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/ytc/AIdro_kFseOu9cVdunzxaSldqR97dk7H2FHveVDlE9IDbprqrw=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "acerola",
@@ -22968,7 +23180,9 @@
    "best_for_ko": "커스텀 셰이더로 게임 비주얼을 차별화하고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/y49wvvbabl3pdlgB9viLiZOTzCRJS2uiYIAehLogSGHy943jk2-3p911s2nH-mfi4XMIUnJV=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "thomas-brush",
@@ -22988,7 +23202,9 @@
    "best_for_ko": "1인 게임 개발의 사업적인 면을 배우고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/kmLA3Mhzw_ksTJmzNn0lYHRs7u3s4X6A7HpVynD_EzcYU8JKTWED6CZhOVEQSc90QLQLFvrD=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "gdquest",
@@ -23008,7 +23224,9 @@
    "best_for_ko": "고닷을 초급부터 고급까지 제대로 배울 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": true
+   "featured": true,
+   "thumb_url": "https://yt3.googleusercontent.com/eb56tjTMFySKBxaCjdQdyEmSYdGJeVx3Jh5RhNulH5fm6UxOYHJVW7zVL_217o6pVyBsLCuuYH0=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "jonas-tyroller",
@@ -23027,7 +23245,9 @@
    "best_for_ko": "작은 인디 게임을 출시하며 얻은 솔직한 교훈을 들을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/ArVRss5F07bPUCl-3_cIAlw8r81Z3W0cZXb_yn9gQpB59ziqh3VWpAHLHgnk85zfbMmbVPrczQ=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "two-minute-papers",
@@ -23046,7 +23266,9 @@
    "best_for_ko": "게임에 영향을 주는 AI 연구 흐름을 따라갈 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/ytc/AIdro_ljAkSpv16cJNUsE_rI1X-Kz9s78w1WNojUga-aZ1uVzEQ=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "fireship",
@@ -23065,7 +23287,9 @@
    "best_for_ko": "웹·AI 코딩 트렌드를 짧게 훑고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "dani",
@@ -23085,7 +23309,9 @@
    "best_for_ko": "유니티 개발을 신나고 재밌게 구경하고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/ytc/AIdro_kXkQ2ocLdr0cHM6VlTOyBT015UahMi78UfpwSur0XWFu0=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "mix-and-jam",
@@ -23105,7 +23331,9 @@
    "best_for_ko": "손맛 좋은 메커니즘을 역설계해 배우고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/Ir3Hv3xQQmpAHDrnMp3a7zZYRVpSO0eL8VDiVDvR8wCpkmYSVeLf9gMqIQNU5cQXynngUR_Xuy4=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "freya-holmer",
@@ -23125,7 +23353,9 @@
    "best_for_ko": "게임 그래픽 뒤의 수학을 제대로 이해하고 싶을 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/AHB_DOnLYaB2c1dGXjtAUaM9h8ReaGWlJ3Wg_dI8gCXzBT8h0hP_3H-ZSkSHTFsDF7KA108MnV0=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   },
   {
    "id": "simondev",
@@ -23145,7 +23375,9 @@
    "best_for_ko": "브라우저에서 돌아가는 3D 게임을 만들 때",
    "verified_date": "2026-12-24",
    "source_type": "creator",
-   "featured": false
+   "featured": false,
+   "thumb_url": "https://yt3.googleusercontent.com/ytc/AIdro_nrhrY4bc-n0ht25t2viJnM0O-ukXzgoRMFM7aW5AdjkA=s900-c-k-c0x00ffffff-no-rj",
+   "thumb_fit": "contain"
   }
  ]
 }
