@@ -605,12 +605,15 @@ const I18N = {
   },
 };
 
+/* Build Your Own category icons — HD pixel-art PNGs (256x256 RGBA, transparent, cut from the 2x2 sheet).
+   ai_games keeps the thin stroke glyph (its cards use platform glyphs / official thumbnails instead). */
+const catIconImg = (slug) => `<img src="assets/icons/cat-${slug}.png" alt="" width="44" height="44" loading="lazy" decoding="async">`;
 const CAT_ICONS = {
-  assets: '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="M3 12.5 12 17l9-4.5"/><path d="M3 17 12 21.5 21 17"/></svg>',
-  tools: '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 0 0-5.6 4.9L3 17.3V21h3.7l5.9-5.9a4 4 0 0 0 4.9-5.6l-2.6 2.6-2.3-.4-.4-2.3 2.3-2.9Z"/></svg>',
-  ai_platforms: '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.4"/></svg>',
+  assets: catIconImg("assets"),
+  tools: catIconImg("tools"),
+  ai_platforms: catIconImg("ai-platforms"),
   ai_games: '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6.5" width="19" height="12" rx="4"/><path d="M8 10v4M6 12h4M15.5 11h.01M17.5 13.5h.01"/></svg>',
-  creators: '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="13" rx="3.5"/><path d="m10.5 9 4.5 2.5-4.5 2.5V9Z"/><path d="M8 21h8"/></svg>',
+  creators: catIconImg("creators"),
 };
 
 const STUDIO = [
