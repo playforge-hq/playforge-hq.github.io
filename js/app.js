@@ -284,6 +284,7 @@ const I18N = {
     "slim.flopdeskText": "10 tiny MCP tools, no card needed.",
     "slim.flopdeskCta": "Preview Packs · Coming soon",
     "drawer.imageCredit": "Image from official store page",
+    "drawer.imageCreditSite": "Image from the official site",
     "drawer.close": "Close",
     "drawer.bestFor": "Best for",
     "drawer.aiDisclosure": "AI disclosure",
@@ -578,6 +579,7 @@ const I18N = {
     "slim.flopdeskText": "작은 MCP 도구 10종, 카드 등록 필요 없음.",
     "slim.flopdeskCta": "팩 미리보기 · 준비 중",
     "drawer.imageCredit": "공식 스토어 페이지에서 제공한 이미지",
+    "drawer.imageCreditSite": "공식 사이트에서 제공한 이미지",
     "drawer.close": "닫기",
     "drawer.bestFor": "이럴 때 좋아요",
     "drawer.aiDisclosure": "AI 활용 고지",
@@ -962,16 +964,26 @@ function starBtn(it, cls) {
 }
 
 function thumbFallback(it) {
+  if (it.category !== "ai_games") {
+    return `<span class="thumb-fb-inner">${CAT_ICONS[it.category] || ""}<span class="thumb-fb-name">${esc(catName(it.category))}</span></span>`;
+  }
   return `<span class="thumb-fb-inner">${platIcon(it.platform)}<span class="thumb-fb-name">${esc(it.platform || "Game")}</span></span>`;
 }
 
+/* Categories that carry an official image in the 16:9 slot (AI games + the four Build Your Own shelves). */
+const THUMB_CATS = new Set(["ai_games", "ai_platforms", "tools", "assets", "creators"]);
+
 /* v10 — official 16:9 thumbnail on every AI indie game card (hotlinked from the official page, never generated).
-   No image or a failed load falls back to a clean navy/blue platform graphic (never a broken-image icon). */
+   v11 — the same slot on Build Your Own cards: official OG banners / logos (fit=cover|contain)
+         and YouTube channel avatars (creators, shown as a centred circle).
+   No image or a failed load falls back to a clean navy/blue platform or category graphic (never a broken-image icon). */
 function thumbHTML(it) {
-  if (it.category !== "ai_games") return "";
-  if (!it.thumb_url) return `<div class="card-thumb is-fallback">${thumbFallback(it)}</div>`;
+  if (!THUMB_CATS.has(it.category)) return "";
+  const isBuild = it.category !== "ai_games";
+  if (!it.thumb_url) return `<div class="card-thumb is-fallback${isBuild ? " is-build" : ""}">${thumbFallback(it)}</div>`;
   const fit = it.thumb_fit === "contain" ? " is-contain" : "";
-  return `<div class="card-thumb${fit}">
+  const extra = (isBuild ? " is-build" : "") + (it.category === "creators" ? " is-avatar" : "");
+  return `<div class="card-thumb${fit}${extra}">
       <img src="${esc(it.thumb_url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('.card-thumb').classList.add('is-broken');this.remove();">
       <span class="thumb-fallback" aria-hidden="true">${thumbFallback(it)}</span>
       ${it.platform ? `<span class="thumb-plat">${esc(it.platform)}</span>` : ""}
@@ -1070,15 +1082,18 @@ function openDrawer(id) {
   $("#drawerTitle").textContent = it.title;
   const dt = $("#drawerThumb");
   const dtImg = $("#drawerThumbImg");
-  if (it.category === "ai_games" && it.thumb_url) {
+  if (it.thumb_url) {
+    const isAvatar = it.category === "creators";
     dt.hidden = false;
-    dt.classList.toggle("is-contain", it.thumb_fit === "contain");
+    dt.classList.toggle("is-avatar", isAvatar);
+    dt.classList.toggle("is-contain", it.thumb_fit === "contain" && !isAvatar);
     dtImg.onerror = () => { dt.hidden = true; };
     dtImg.src = it.thumb_url;
     dtImg.alt = it.title;
-    $("#drawerThumbCredit").textContent = t("drawer.imageCredit");
+    $("#drawerThumbCredit").textContent = t(it.category === "ai_games" ? "drawer.imageCredit" : "drawer.imageCreditSite");
   } else {
     dt.hidden = true;
+    dt.classList.remove("is-contain", "is-avatar");
     dtImg.onerror = null;
     dtImg.removeAttribute("src");
   }
@@ -1163,7 +1178,8 @@ function renderHead() {
     : { eyebrow: base + ".eyebrow", title: base + ".title", note: base + ".note" };
   $("#dirEyebrow").textContent = t(keys.eyebrow);
   $("#dirTitle").textContent = t(keys.title);
-  $("#dirNote").textContent = t(keys.note);
+  const noteVars = { resources: state.data ? state.data.items.filter((i) => i.category !== DEFAULT_CAT).length : 0 };
+  $("#dirNote").textContent = t(keys.note, noteVars);
 }
 
 function syncPanels() {
