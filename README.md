@@ -2,6 +2,8 @@
 
 **Live:** https://playforge-hq.github.io/ · **Repo:** https://github.com/playforge-hq/playforge-hq.github.io
 
+> **Payment notice update (2026-12-25):** Payhip checkout is now live — Stripe live checkout, card + Google Pay (verified on https://payhip.com/PlayForgeHQ). The site now reads `Payhip Stripe live checkout · card + Google Pay`; the production notice and both the EN/KO prompt-drawer copy were updated on this date. Earlier changelog entries below that quote the previous “Stripe payout activation pending” notice describe the site before this date.
+
 “Build Games with AI. Ship Faster.” A static, pro studio site in one folder — **953 verified items**:
 **494 AI Indie Games & Demos** (AI-native / AI-disclosed, across Steam · itch.io · Mobile · Roblox · Browser · YouTube),
 a **Prompt Store** of **318 game-dev prompts** across **10 top × 6 sub = 60 categories** with **128 real result renders** and 10 free samples that copy in one click,
