@@ -3,11 +3,11 @@
   "title_en": "Game Prompt Store — 318 prompts across 60 categories",
   "title_ko": "게임 프롬프트 스토어 — 60개 카테고리 318종",
   "verified_date": "2026-12-24",
-  "synced_at": "2026-12-25T06:25:32Z",
+  "synced_at": "2026-12-25T22:36:50Z",
   "total": 318,
   "free_count": 10,
   "single_count": 308,
-  "image_count": 122,
+  "image_count": 128,
   "top_count": 10,
   "category_count": 60,
   "price_range_usd": [
@@ -69,7 +69,7 @@
    "IMAGE_GEN_QUEUE.json",
    "IMAGE_GEN_QUEUE_V2.json",
    "expansion_v3/new_prompts_v3.json",
-   "expansion_v3/samples/*.png (49 → webp)"
+   "expansion_v3/samples/*.png (55 → webp)"
   ],
   "packs": {
    "pack_vfx_starter": {
@@ -223,13 +223,13 @@
    "total": 318,
    "added": 213,
    "v6_total": 105,
-   "images_total": 122,
+   "images_total": 128,
    "images_v6": 73,
-   "images_v3": 49,
+   "images_v3": 55,
    "image_queue_v3": {
     "total_visual": 155,
-    "done": 49,
-    "pending_external": 106
+    "done": 55,
+    "pending_external": 100
    },
    "top_balance": {
     "vfx": 32,
@@ -257,7 +257,7 @@
    },
    "paid_bodies_shipped": 0
   },
-  "v7_data_hash": "1c7cab8313011f62"
+  "v7_data_hash": "9e68fc2daedd6eba"
  },
  "top_categories": [
   {
@@ -18959,11 +18959,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 isometric harbor diorama on a soft dusk-blue backdrop: a small working harbor built on a compact grid — [SCENE: a wooden pier with bollards and rope coils, two fishing boats moored side by side, stacked cargo crates and barrels…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-022-isometric-harbor-dock-map-boat-warehouses-li.webp",
+   "image_original": "env-022-isometric-harbor-dock-map-boat-warehouses-li.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 69716,
    "notes_ko": "항구 부두. 등대·배·창고 모듈이 한 판에 들어간 디오라마.",
    "v3": true,
    "license_type": "Original",
@@ -18974,7 +18974,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-103",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-023",
@@ -19285,11 +19285,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 side-scrolling parallax background art with four clearly separated depth layers in one frame: [LAYERS: layer 1 deep blue water haze with faint distant reef silhouettes, layer 2 mid coral arch pillars and kelp silhouettes, layer 3…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-025-four-layer-parallax-background-underwater-co.webp",
+   "image_original": "env-025-four-layer-parallax-background-underwater-co.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 131360,
    "notes_ko": "수중 산호초 4레이어. 광선·코스틱으로 깊이감.",
    "v3": true,
    "license_type": "Original",
@@ -19300,7 +19300,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-104",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-026",
@@ -19394,11 +19394,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 side-scrolling parallax background art with four clearly separated depth layers in one frame: [LAYERS: layer 1 far star field with a faint nebula band, layer 2 distant ringed planet and small moon, layer 3 mid asteroid belt…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-026-four-layer-parallax-background-deep-space-16.webp",
+   "image_original": "env-026-four-layer-parallax-background-deep-space-16.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 105564,
    "notes_ko": "우주 4레이어. 소행성·위성 실루엣으로 스케일감.",
    "v3": true,
    "license_type": "Original",
@@ -19409,7 +19409,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-105",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-027",
@@ -19505,11 +19505,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 top-down 2.5D dungeon module board on a clean neutral dark-grey backdrop: an evenly spaced kit of [MODULE_COUNT: 14] isolated dungeon pieces seen from a high top-down angle — [MODULE_LIST: 3x3 stone room floor, 1x3 corridor…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-027-dungeon-room-module-kit-top-down-2-5d-rooms.webp",
+   "image_original": "env-027-dungeon-room-module-kit-top-down-2-5d-rooms.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 71346,
    "notes_ko": "던전 룸 모듈 14종. 탑다운 2.5D 로그라이크 조립용.",
    "v3": true,
    "license_type": "Original",
@@ -19520,7 +19520,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-106",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-028",
@@ -19724,11 +19724,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 dungeon environment kit board on a dark teal-grey backdrop: [MODULE_COUNT: 12] isolated modular pieces in two even rows — [MODULE_LIST: mossy stone floor tile, sewer water channel, arched crypt wall, iron drain grate, bone niche…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-029-crypt-and-sewer-dungeon-kit.webp",
+   "image_original": "env-029-crypt-and-sewer-dungeon-kit.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 83578,
    "notes_ko": "납골당·하수도 12모듈. 젖은 돌+녹슨 금속 팔레트.",
    "v3": true,
    "license_type": "Original",
@@ -19739,7 +19739,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-107",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-030",
@@ -19833,11 +19833,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 environment landmark concept on a smoky charcoal sky: a dramatic volcano canyon — [LANDMARK: a glowing lava waterfall pouring from a fractured basalt cliff into a bubbling river far below, jagged black rock spires on both sides…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-030-volcano-biome-landmark-lava-falls-canyon.webp",
+   "image_original": "env-030-volcano-biome-landmark-lava-falls-canyon.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 78676,
    "notes_ko": "화산 바이옴 랜드마크. 하단 소형 나무로 스케일감.",
    "v3": true,
    "license_type": "Original",
@@ -19848,7 +19848,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-108",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-031",

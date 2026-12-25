@@ -151,7 +151,7 @@
   {
    "name": "slim native strip: MCPlix + FlopDesk banners with thumbs & CTAs",
    "pass": true,
-   "detail": "[{'thumb': {'src': 'assets/promo-mcplix.webp', 'w': 1200}, 'title': 'Deterministic MCP tools for AI agents', 'cta': 'Explore MCP Tools →', 'href': 'https://imloveleejoy-code.github.io/joyleestudio-tools/'}, {'thumb': {'src': 'assets/promo-flopdesk.webp', 'w': 1200}, 'title': 'Retro toolkits & starter packs for creators', 'cta': 'Preview Packs · Coming soon →', 'href': 'https://imloveleejoy-code.gi"
+   "detail": "[{'thumb': {'src': 'assets/promo-mcplix.webp', 'w': 1200}, 'title': 'Deterministic MCP tools for AI agents', 'cta': 'Explore MCP Tools →', 'href': 'https://mcplix.github.io/'}, {'thumb': {'src': 'assets/promo-flopdesk.webp', 'w': 1200}, 'title': 'Retro toolkits & starter packs for creators', 'cta': 'Preview Packs · Coming soon →', 'href': 'https://flopdesk-hq.gi"
   },
   {
    "name": "console errors 0",
