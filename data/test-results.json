@@ -1,0 +1,872 @@
+{
+  "total": 173,
+  "passed": 173,
+  "failed": 0,
+  "results": [
+    {
+      "name": "data: total catalog = 322 entries (258 ai_games + 64 Build Your Own)",
+      "pass": true,
+      "detail": "total=322 cats={'ai_games': 258, 'ai_platforms': 14, 'tools': 16, 'assets': 18, 'creators': 16}"
+    },
+    {
+      "name": "data: platform distribution = Steam 148 · itch.io 63 · Browser 20 · Mobile 12 · Roblox 10 · YouTube 5",
+      "pass": true,
+      "detail": "{'Steam': 148, 'itch.io': 63, 'Browser': 20, 'YouTube': 5, 'Mobile': 12, 'Roblox': 10}"
+    },
+    {
+      "name": "data: 0 duplicate id",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "data: 0 duplicate normalised URL",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "data: 0 duplicate normalised title",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "data: every ai_games entry has a platform in the 6-chip set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "data: 230 ai_games carry an ai_disclosure_excerpt (all 222 new + 8 merged v2 entries)",
+      "pass": true,
+      "detail": "230"
+    },
+    {
+      "name": "data: all URLs are https and every required field is filled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "data: EN fields contain 0 Hangul",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "data: no non-AI indie titles (Balatro / Silksong / Hades II) in catalog",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "data: Build Your Own shelves (64) are byte-identical to the v2 catalog",
+      "pass": true,
+      "detail": "64 -> 64"
+    },
+    {
+      "name": "data: all 36 v2 AI games survive the merge (0 lost in dedupe)",
+      "pass": true,
+      "detail": "36 v2 games"
+    },
+    {
+      "name": "prompts data: 105 prompts · 10 top × 6 sub = 60 categories · 10 free samples · ≥25 preview images",
+      "pass": true,
+      "detail": "total=105 tops=10 subs=60 free=10 images=73"
+    },
+    {
+      "name": "prompts data: meta counts agree with the items and payments = coming_soon (paid bodies not shipped)",
+      "pass": true,
+      "detail": "{'total': 105, 'free_count': 10, 'single_count': 95, 'image_count': 73, 'category_count': 60, 'payments_status': 'coming_soon'}"
+    },
+    {
+      "name": "prompts data: the original 25 v1 preview images are all kept (v2 previews are added on top)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "prompts data: 0 duplicate prompt id and every id is unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "prompts data: every preview file exists in assets/prompt-samples (> 10 KB each)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "prompts data: paid prompt bodies are not shipped (2-line preview only), free samples carry the full prompt",
+      "pass": true,
+      "detail": "paid_ok=True free_ok=True"
+    },
+    {
+      "name": "prompts data: every EN display field is Hangul-free (titles, descriptions, licences, packs, prompts, categories)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "prompts data: every prompt sits in a top category and ≥1 subcategory (60 sub ids all valid)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "prompts data: FREE = free tier, paid = measured single price inside $2.99–$5.99 or the range tier",
+      "pass": true,
+      "detail": "[2.99, 3.99, 4.99]"
+    },
+    {
+      "name": "prompts data: all 105 prompts are our own commercially-usable originals",
+      "pass": true,
+      "detail": "Counter({('original_template', 'Original'): 78, ('original_upgraded', 'Original'): 27})"
+    },
+    {
+      "name": "prompts data: model filter spread — GPT Image 2 73 · Midjourney 50 · Flux 49 · Claude/Codex · Suno present",
+      "pass": true,
+      "detail": "claude=22 codex=12 suno=9"
+    },
+    {
+      "name": "prompts data: every prompt carries a model badge, licence, pack and an image or text-demo preview state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "prompts data: 2 taxonomy-unlisted prompts got a logged fallback sub (VFX-010 skill-impact · CODE-005 threejs-web)",
+      "pass": true,
+      "detail": "[{'id': 'VFX-010', 'top': 'vfx', 'sub': 'skill-impact'}, {'id': 'CODE-005', 'top': 'code', 'sub': 'threejs-web'}]"
+    },
+    {
+      "name": "desktop: default active tab is AI Indie Games & Demos (ai_games)",
+      "pass": true,
+      "detail": "AI Indie Games & Demos\n258"
+    },
+    {
+      "name": "desktop: first tab = AI Indie Games & Demos · 258",
+      "pass": true,
+      "detail": "AI Indie Games & Demos\n258"
+    },
+    {
+      "name": "desktop: default grid shows the first 36 AI Indie Games cards (pagination, not 258 at once)",
+      "pass": true,
+      "detail": "n=36 cats={'AI INDIE GAMES & DEMOS'}"
+    },
+    {
+      "name": "desktop: result bar reads 'Showing 36 of 258 entries'",
+      "pass": true,
+      "detail": "Showing 36 of 258 entries"
+    },
+    {
+      "name": "desktop: Load more button shows 'Load 36 more' + '222 more entries'",
+      "pass": true,
+      "detail": "Load 36 more / 222 more entries"
+    },
+    {
+      "name": "desktop: KPI entries = 322",
+      "pass": true,
+      "detail": "322"
+    },
+    {
+      "name": "desktop: KPI AI indie games = 258",
+      "pass": true,
+      "detail": "258"
+    },
+    {
+      "name": "desktop: KPI AI games sub reads 'Across 6 platforms'",
+      "pass": true,
+      "detail": "Across 6 platforms"
+    },
+    {
+      "name": "desktop: KPI free or open source = 116",
+      "pass": true,
+      "detail": "116"
+    },
+    {
+      "name": "desktop: KPI links checked = 100%",
+      "pass": true,
+      "detail": "100%"
+    },
+    {
+      "name": "desktop: 4 Build Your Own category cards",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "desktop: Build Your Own order = platforms → tools → assets → creators",
+      "pass": true,
+      "detail": "['ai_platforms', 'tools', 'assets', 'creators']"
+    },
+    {
+      "name": "desktop: Build Your Own step labels 01–04",
+      "pass": true,
+      "detail": "['01 · MAKE IT', '02 · BUILD IT', '03 · DRESS IT', '04 · LEARN IT']"
+    },
+    {
+      "name": "desktop: Build Your Own counts unchanged (14 · 16 · 18 · 16)",
+      "pass": true,
+      "detail": "['14 entries', '16 entries', '18 entries', '16 entries']"
+    },
+    {
+      "name": "desktop: 6 directory tabs (AI games first + All + 4 shelves)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: no generic 'indie' category exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: hero trust line counts 258 AI games and 322 links",
+      "pass": true,
+      "detail": "258 AI indie games & demos · 322 hand-checked links · 105 game prompts · 0 trackers"
+    },
+    {
+      "name": "desktop: hero copy positions PlayForge as a dedicated AI game creation hub",
+      "pass": true,
+      "detail": "Your dedicated hub for AI game development — 105 tested prompts (73 visual renders), 64 tools/assets/creators,"
+    },
+    {
+      "name": "desktop v5: document title = PlayForge — AI Game Creation Hub & Game-Dev Prompt Store",
+      "pass": true,
+      "detail": "PlayForge — AI Game Creation Hub & Game-Dev Prompt Store"
+    },
+    {
+      "name": "desktop v5: header + footer brand = PlayForge",
+      "pass": true,
+      "detail": "['PlayForge', 'PlayForge']"
+    },
+    {
+      "name": "desktop v5: PlayForge SVG logo loads in header + footer (assets/playforge-logo.svg)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v5: hero headline = Build Games with AI. Ship Faster.",
+      "pass": true,
+      "detail": "Build Games with AI. Ship Faster."
+    },
+    {
+      "name": "desktop v5: hero badge = AI GAME CREATION HUB · 100% ORIGINAL PROMPTS",
+      "pass": true,
+      "detail": "AI GAME CREATION HUB · 100% ORIGINAL PROMPTS"
+    },
+    {
+      "name": "desktop v5: hero CTA order = Open Prompt Store (primary) → Explore 258 AI Games → Build your own",
+      "pass": true,
+      "detail": "['Open Prompt Store →', 'Explore 258 AI Games →', 'Build your own →']"
+    },
+    {
+      "name": "desktop v5: hero key-art banner loads (assets/playforge-hero-banner.webp 1344×756)",
+      "pass": true,
+      "detail": "{'ok': True, 'w': 1344}"
+    },
+    {
+      "name": "desktop v5: local OFL fonts loaded — Chakra Petch (hero/titles), Inter (body), JetBrains Mono (prompt)",
+      "pass": true,
+      "detail": "{'chakra700': True, 'chakra600': True, 'inter': True, 'mono': True, 'display': '\"Chakra Petch\", Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", \"Noto Sans KR\", \"Noto Sans CJK KR\", sans-serif', 'body': 'Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\""
+    },
+    {
+      "name": "desktop v5: every image/stylesheet/favicon is served locally (0 external asset URLs, incl. local fonts)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: EN default has 0 Hangul (visible text)",
+      "pass": true,
+      "detail": "matches=0"
+    },
+    {
+      "name": "desktop: EN default has 0 Hangul (full text)",
+      "pass": true,
+      "detail": "matches=0"
+    },
+    {
+      "name": "desktop: <html lang='en'>",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: no non-AI indie titles (Balatro / Silksong / Hades II) on page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: no horizontal overflow (top)",
+      "pass": true,
+      "detail": "{'sw': 1280, 'iw': 1280}"
+    },
+    {
+      "name": "desktop: every external link has target=_blank rel=noopener noreferrer",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: first page renders 1 outbound link per card (36)",
+      "pass": true,
+      "detail": "links=36"
+    },
+    {
+      "name": "desktop: 2026 v2 newcomers render on the first page",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: single ribbon sits right after the AI games grid and above Build Your Own",
+      "pass": true,
+      "detail": "{'d_before_r': True, 'r_before_c': True, 'ribbon_count': 1, 'href': '#studio'}"
+    },
+    {
+      "name": "desktop: ribbon copy funnels to studio tools / audio / starter packs",
+      "pass": true,
+      "detail": "FROM OUR STUDIO\nInspired to make your own AI game? Explore our studio's tools, audio & starter packs\nExplore →"
+    },
+    {
+      "name": "desktop: platform chip row is visible on the ai_games tab",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: platform chips = All · Steam · itch.io · Mobile · Roblox · Browser · YouTube with live counts",
+      "pass": true,
+      "detail": "['All platforms 258', 'Steam 148', 'itch.io 63', 'Mobile 12', 'Roblox 10', 'Browser 20', 'YouTube 5']"
+    },
+    {
+      "name": "desktop: Roblox filter shows exactly the 10 Roblox games",
+      "pass": true,
+      "detail": "n=10 Showing 10 of 10 entries"
+    },
+    {
+      "name": "desktop: Roblox cards are all tagged Roblox (platform tag first) and Load more hides",
+      "pass": true,
+      "detail": "['Roblox', 'Roblox', 'Roblox']"
+    },
+    {
+      "name": "desktop: drawer shows the platform badge (Roblox) and the AI disclosure excerpt as-is",
+      "pass": true,
+      "detail": "Talk to AI Yumiko | Roblox | Roblox experience page: 'Meet Yumiko, an interactive AI chatbot companion… Yumik"
+    },
+    {
+      "name": "desktop: drawer opens with title + safe external link",
+      "pass": true,
+      "detail": "Talk to AI Yumiko {'href': 'https://www.roblox.com/games/95051309591921/Talk-to-AI-Yumiko', 'target': '_blank', 'rel': 'noopener noreferrer'}"
+    },
+    {
+      "name": "desktop: Escape closes drawer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: Mobile filter shows 12 mobile games",
+      "pass": true,
+      "detail": "12 | Showing 12 of 12 entries"
+    },
+    {
+      "name": "desktop: YouTube filter shows 5 video demos",
+      "pass": true,
+      "detail": "5 | Showing 5 of 5 entries"
+    },
+    {
+      "name": "desktop: Steam filter finds all 148 matches but only paints 36 + '112 more entries'",
+      "pass": true,
+      "detail": "36 | Showing 36 of 148 entries | 112 more entries"
+    },
+    {
+      "name": "desktop: Load more adds 36 more Steam cards (72 of 148)",
+      "pass": true,
+      "detail": "72 | Showing 72 of 148 entries"
+    },
+    {
+      "name": "desktop: 'All platforms' resets to 36 of 258",
+      "pass": true,
+      "detail": "Showing 36 of 258 entries"
+    },
+    {
+      "name": "desktop: Load more walks through all 258 AI games (8 clicks) with 1 link each",
+      "pass": true,
+      "detail": "clicks=7 cards=258"
+    },
+    {
+      "name": "desktop: Load more hides at the end and result bar reads 258 of 258",
+      "pass": true,
+      "detail": "Showing 258 of 258 entries"
+    },
+    {
+      "name": "desktop: platform chip row hides on non-ai_games tabs",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "name": "desktop: returning to AI Indie Games resets to the first 36 cards",
+      "pass": true,
+      "detail": "36"
+    },
+    {
+      "name": "desktop: legacy v2 entry (NULL) shows platform badge Steam and hides the empty disclosure block",
+      "pass": true,
+      "detail": "NULL | Steam"
+    },
+    {
+      "name": "desktop: bookmark updates count",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "desktop: reload returns to AI Indie Games tab (36 cards)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: bookmark survives reload (localStorage)",
+      "pass": true,
+      "detail": "null-mere true"
+    },
+    {
+      "name": "desktop: 'Saved only' shows just the bookmarked entry",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "desktop: compact view toggles class",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: All tab starts at 36 of 322 (pagination applies to all shelves)",
+      "pass": true,
+      "detail": "Showing 36 of 322 entries"
+    },
+    {
+      "name": "desktop: Load more walks through all 322 catalog entries with 1 link each",
+      "pass": true,
+      "detail": "clicks=8 cards=322"
+    },
+    {
+      "name": "desktop: search 'godot' filters the whole catalog and finds Godot Engine + GDQuest",
+      "pass": true,
+      "detail": "Showing 3 of 3 entries ['Godot Engine', 'GDQuest', 'ambientCG']"
+    },
+    {
+      "name": "desktop: search 'yumiko' (deep in the 258) finds Talk to AI Yumiko from the All tab",
+      "pass": true,
+      "detail": "['Talk to AI Yumiko']"
+    },
+    {
+      "name": "desktop: clearing the search resets to the first 36 of 322",
+      "pass": true,
+      "detail": "Showing 36 of 322 entries"
+    },
+    {
+      "name": "desktop: Creators tab shows 16 YouTube channels",
+      "pass": true,
+      "detail": "n=16 sample=['https://www.youtube.com/@Brackeys', 'https://www.youtube.com/@GMTK']"
+    },
+    {
+      "name": "desktop: Free pricing filter finds 103 free entries (first 36 shown) with only Free tags",
+      "pass": true,
+      "detail": "n=36 Showing 36 of 103 entries {'Free'}"
+    },
+    {
+      "name": "desktop: tag chip (AI-Native) filters the whole catalog to 86 entries",
+      "pass": true,
+      "detail": "n=36 Showing 36 of 86 entries"
+    },
+    {
+      "name": "desktop: clear filters returns to AI Indie Games tab (36 of 258)",
+      "pass": true,
+      "detail": "Showing 36 of 258 entries"
+    },
+    {
+      "name": "desktop: 5 studio cards with safe links",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "desktop: studio cards = MCPlix Hub → FlopDesk → Receipt Ledger → Review Collector Guard → PlayForge Prompt Packs",
+      "pass": true,
+      "detail": "['MCPlix Hub', 'FlopDesk', 'Receipt Ledger', 'Review Collector Guard', 'PlayForge Prompt Packs']"
+    },
+    {
+      "name": "desktop: PlayForge Prompt Packs studio card links to payhip.com/PlayForgeHQ ('View on Payhip')",
+      "pass": true,
+      "detail": "MADE BY US\nLive\nPlayForge Prompt Packs\n\n105 game-dev prompts — 4 packs on Payhip, from a f"
+    },
+    {
+      "name": "desktop: FlopDesk shows Coming soon (no fake buy button or price)",
+      "pass": true,
+      "detail": "MADE BY US\nComing soon\nFlopDesk\n\nCreator starter packs · Coming soon.\n\nPreview\n→"
+    },
+    {
+      "name": "desktop: studio section has no fake buy buttons/prices",
+      "pass": true,
+      "detail": "MADE BY US\nLive\nMCPlix Hub\n\n11 live MCP utilities for AI agents.\n\nOpen\n→\nMADE BY"
+    },
+    {
+      "name": "desktop: KO toggle switches html lang + shows Korean",
+      "pass": true,
+      "detail": "hangul=4194"
+    },
+    {
+      "name": "desktop: KO hero headline = AI로 게임을 만들고, 더 빠르게 출시하세요.",
+      "pass": true,
+      "detail": "AI로 게임을 만들고,\n더 빠르게 출시하세요."
+    },
+    {
+      "name": "desktop: KO KPI sub = '6개 플랫폼 수록' and platform chip = '모든 플랫폼 258'",
+      "pass": true,
+      "detail": "6개 플랫폼 수록 | 모든 플랫폼 258"
+    },
+    {
+      "name": "desktop: KO preference persists after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: back to EN shows 0 Hangul",
+      "pass": true,
+      "detail": "0/0"
+    },
+    {
+      "name": "desktop v4: 3 mega tabs = AI Indie Games 258 · Prompt Store 105 · Build Your Own 64 (AI Indie Games active by default)",
+      "pass": true,
+      "detail": "['01 AI Indie Games 258 Verified games & demos', '02 Prompt Store 105 60 categories · real previews', '03 Build Your Own 64 Platforms, toolkits, assets, creators']"
+    },
+    {
+      "name": "desktop v4: header nav has a Prompt Store link",
+      "pass": true,
+      "detail": "Prompt Store"
+    },
+    {
+      "name": "desktop v4: nav link opens the Prompt Store panel (directory panel hidden, mega tab active)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: section heading switches to the Prompt Store copy",
+      "pass": true,
+      "detail": "Game-ready prompts, with real previews"
+    },
+    {
+      "name": "desktop v4: banner stats = 105 prompts · 60 categories · 73 previews · 10 free samples",
+      "pass": true,
+      "detail": "['105 PROMPTS', '60 CATEGORIES', '73 RESULT PREVIEWS', '10 FREE SAMPLES']"
+    },
+    {
+      "name": "desktop v4: honest notice — Payhip store live, Stripe payout activation pending, free samples copy today",
+      "pass": true,
+      "detail": "Payhip store live · Stripe payout activation pending — Free Sample 10 ($0), Pack 01 · Starter $9, Pack 02 · Ar"
+    },
+    {
+      "name": "desktop v6: banner CTAs = Free Sample 10 + Browse Packs on Payhip (real Payhip URLs, new tab)",
+      "pass": true,
+      "detail": "https://payhip.com/b/NzGsu | https://payhip.com/PlayForgeHQ"
+    },
+    {
+      "name": "desktop v6: 4 Payhip pack cards ($0 / $9 / $19 / $39) with real product links + 'View on Payhip' + Stripe status",
+      "pass": true,
+      "detail": "4 ['https://payhip.com/b/NzGsu', 'https://payhip.com/b/PTIcu', 'https://payhip.com/b/zLbO6', 'https://payhip.com/b/pOawm']"
+    },
+    {
+      "name": "desktop v4: 10 top-category chips + All (60 subcategories), live counts from prompts.json",
+      "pass": true,
+      "detail": "['All prompts 105', 'VFX 12', 'Characters 17', 'Items 10', 'World 11', 'UI 10', '3D 7', 'Code 12', 'Design 10', 'Audio 10', 'Marketing 10']"
+    },
+    {
+      "name": "desktop v4: subcategory row hidden until a top category is picked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: picking a top category drills down to its 6 subcategories (Characters 17)",
+      "pass": true,
+      "detail": "['All in this category 17', 'Turnaround Sheets 3', 'Portraits, Expressions & Box Art 2', 'Pixel Spritesheets & Animation Sheets 8', 'Monsters & Enemies 3', 'Boss & Giant Creatures 1', '3D & Roblox Avatars 3']"
+    },
+    {
+      "name": "desktop v4: top category filter narrows the result bar to 17 prompts",
+      "pass": true,
+      "detail": "Showing 17 of 17 prompts"
+    },
+    {
+      "name": "desktop v4: subcategory drill-down (Pixel Spritesheets) shows exactly its 8 prompts",
+      "pass": true,
+      "detail": "n=8 Showing 8 of 8 prompts"
+    },
+    {
+      "name": "desktop v4: Reset category returns to All prompts (24 of 105, sub row hidden)",
+      "pass": true,
+      "detail": "Showing 24 of 105 prompts"
+    },
+    {
+      "name": "desktop v4: filter chips = All 105 · Free samples 10 · Single $2.99–$5.99 95 · Has preview image 73",
+      "pass": true,
+      "detail": "['All 105', 'Free samples 10', 'Single $2.99–$5.99 95', 'Has preview image 73']"
+    },
+    {
+      "name": "desktop v4: first page paints 24 of 105 prompt cards + 'Load 24 more' + '81 more prompts'",
+      "pass": true,
+      "detail": "24 | Load 24 more | 81 more prompts"
+    },
+    {
+      "name": "desktop v4: Free samples filter shows exactly 10 FREE cards, each with a copy button and no 'Coming soon'",
+      "pass": true,
+      "detail": "n=10 badges={'FREE'}"
+    },
+    {
+      "name": "desktop v4: a free card shows real result image, model badge (GPT Image 2 · Image), FREE, full prompt preview",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: 1-click copy puts the WHOLE 669-char prompt on the clipboard + shows 'Copied ✓' toast",
+      "pass": true,
+      "detail": "clip=669 toast=Copied ✓"
+    },
+    {
+      "name": "desktop v4: Single filter = 95 paid prompts, price badges only in $2.99–$5.99, each shows 'Coming soon'",
+      "pass": true,
+      "detail": "prices={'$2.99', '$4.99', '$3.99'}"
+    },
+    {
+      "name": "desktop v4: a paid card shows its single price ($2.99), only a 2-line preview (…), never the full prompt",
+      "pass": true,
+      "detail": "h=32 len=236"
+    },
+    {
+      "name": "desktop v4: 0 fake Buy / Purchase / Add-to-cart buttons anywhere in the Prompt Store",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop v4: Has preview image = 73 (24 painted first, hint 49 more)",
+      "pass": true,
+      "detail": "24 Showing 24 of 73 prompts | 49 more prompts"
+    },
+    {
+      "name": "desktop v4: all 73/73 prompt preview images load from local assets/prompt-samples (webp)",
+      "pass": true,
+      "detail": "loaded=73/73"
+    },
+    {
+      "name": "desktop v4: Load more hid at the end (73 of 73, 3 clicks)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: Clear filters resets the Prompt Store to 24 of 105 (search + model reset)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: Model dropdown (Claude Opus 5.5 / Claude Code) filters to 22 prompts, all Claude-badged",
+      "pass": true,
+      "detail": "n=22 badges={'Claude Opus 5.5 · Text', 'Claude / Codex · Code'}"
+    },
+    {
+      "name": "desktop v4: search 'vfx-001' finds exactly that 1 prompt",
+      "pass": true,
+      "detail": "['VFX-001']"
+    },
+    {
+      "name": "desktop v4: search 'three.js' returns the Three.js code prompts (includes CODE-001)",
+      "pass": true,
+      "detail": "Showing 12 of 12 prompts ['CODE-001', 'CODE-002', 'CODE-003', 'CODE-004']"
+    },
+    {
+      "name": "desktop v4: empty search result shows the empty state with 0 cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: free prompt drawer opens with big image, EN title, category chips and FREE/licence badges",
+      "pass": true,
+      "detail": "['FREE SAMPLE', 'Commercial ✓', 'Style Stylized 3D', 'Aspect 1:1', 'Output 1024x1024', 'Verified 2026-12-24']"
+    },
+    {
+      "name": "desktop v4: drawer lists negative rules, engines, licence and the full prompt (98 words)",
+      "pass": true,
+      "detail": "neg=10 words=98 words"
+    },
+    {
+      "name": "desktop v4: free drawer copy button is enabled and copies the full prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v6: free drawer links its Free Sample 10 on Payhip ($0)",
+      "pass": true,
+      "detail": "Free Sample 10 — $0\n10 prompts + 10 renders · free download\nView on Payhip\n↗\nPayhip store "
+    },
+    {
+      "name": "desktop v4: drawer 1-click copy works (clipboard matches prompt, toast 'Copied ✓')",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: Escape closes the prompt drawer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop v4: paid drawer locks the prompt (2-line preview + lock note $2.99, copy disabled, 'Coming soon')",
+      "pass": true,
+      "detail": "Copy — coming soon | Paid prompt bodies stay locked on this page. This prompt ships in the PlayForge Prompt Pac"
+    },
+    {
+      "name": "desktop v6: paid drawer links its Payhip pack (Pack 01 · Starter — $9 → payhip.com/b/PTIcu) with Stripe pending note",
+      "pass": true,
+      "detail": "Pack 01 · Starter — VFX & Characters — $9\n20 prompts + 20 renders · commercial license\nView on Payhip\n↗\nPayhip store live · Stripe payout activation pending"
+    },
+    {
+      "name": "desktop v6: pack mapping — free→Free Sample 10, VFX & Starter chars→Pack 01, other visual→Pack 02, code/design/audio→Pack 03",
+      "pass": true,
+      "detail": "{'free': 'https://payhip.com/b/NzGsu', 'vfx': 'https://payhip.com/b/PTIcu', 'char1': 'https://payhip.com/b/PTIcu', 'char10': 'https://payhip.com/b/zLbO6', 'ui': 'https://payhip.com/b/zLbO6', 'store': 'https://payhip.com/b/zLbO6', 'code': 'https://payhip.com/b/pOawm', 'audio': 'https://payhip.com/b/p"
+    },
+    {
+      "name": "desktop v4: Load 24 more walks through all 105 prompts (4 clicks), every card titled",
+      "pass": true,
+      "detail": "n=105"
+    },
+    {
+      "name": "desktop v4: EN mode Prompt Store has 0 Hangul (105 cards, innerText + textContent)",
+      "pass": true,
+      "detail": "0/0"
+    },
+    {
+      "name": "desktop v4: EN mode whole page has 0 Hangul with the Prompt Store panel open",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "desktop v4: Prompt Store has no horizontal overflow",
+      "pass": true,
+      "detail": "{'sw': 1280, 'iw': 1280}"
+    },
+    {
+      "name": "desktop v4: KO toggle localises the Prompt Store (Korean titles, chips, filter labels)",
+      "pass": true,
+      "detail": "['전체 프롬프트 105', 'VFX 12', '캐릭터 17']"
+    },
+    {
+      "name": "desktop v4: KO prompt drawer shows the Korean title + English subtitle + Korean lock/section labels",
+      "pass": true,
+      "detail": "스킬 이펙트 — 청백 소용돌이 임팩트 (조이 레퍼런스 업그레이드)"
+    },
+    {
+      "name": "desktop v4: Build Your Own mega tab shows all 64 resources (36 painted first)",
+      "pass": true,
+      "detail": "Showing 36 of 64 entries"
+    },
+    {
+      "name": "desktop v4: Build Your Own 64 contains only the 4 build shelves (no AI indie games)",
+      "pass": true,
+      "detail": "['AI GAME PLATFORMS', 'ASSET STORES & PACKS', 'DEV TOOLKITS & HUBS', 'YOUTUBE CREATORS']"
+    },
+    {
+      "name": "desktop v4: AI Indie Games mega tab returns to the first 36 of 258 games",
+      "pass": true,
+      "detail": "Showing 36 of 258 entries"
+    },
+    {
+      "name": "desktop: 0 external network requests",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: 0 console errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: 0 page errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "desktop: no horizontal overflow (bottom)",
+      "pass": true,
+      "detail": "{'sw': 1280, 'iw': 1280}"
+    },
+    {
+      "name": "mobile: no horizontal overflow (top)",
+      "pass": true,
+      "detail": "{'sw': 390, 'iw': 390}"
+    },
+    {
+      "name": "mobile: default AI Indie Games tab + first 36 cards + Load more",
+      "pass": true,
+      "detail": "36"
+    },
+    {
+      "name": "mobile: EN default 0 Hangul",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: platform chip row visible on ai_games tab",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: Roblox chip filters to 10 games",
+      "pass": true,
+      "detail": "10 | Showing 10 of 10 entries"
+    },
+    {
+      "name": "mobile: no horizontal overflow (directory + Roblox filter)",
+      "pass": true,
+      "detail": "{'sw': 390, 'iw': 390}"
+    },
+    {
+      "name": "mobile: drawer opens full width with platform badge + AI disclosure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile v4: Prompt Store opens in the directory section (24 cards, banner stats visible)",
+      "pass": true,
+      "detail": "24"
+    },
+    {
+      "name": "mobile v4: no horizontal overflow with the Prompt Store open (top)",
+      "pass": true,
+      "detail": "{'sw': 390, 'iw': 390}"
+    },
+    {
+      "name": "mobile v4: 10 top-category chips scroll inside their own strip (no page overflow)",
+      "pass": true,
+      "detail": "{'sw': 1455, 'cw': 332}"
+    },
+    {
+      "name": "mobile v4: top category drill-down shows 6 sub chips + 17 Characters prompts, overflow 0",
+      "pass": true,
+      "detail": "subs=7 cards=17 {'sw': 390, 'iw': 390}"
+    },
+    {
+      "name": "mobile v4: Free samples filter = 10 cards with full-width Copy buttons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile v4: prompt drawer opens full-width on 390px with the copy button enabled",
+      "pass": true,
+      "detail": "{'w': 390, 'h': 844}"
+    },
+    {
+      "name": "mobile v4: no horizontal overflow after closing the prompt drawer",
+      "pass": true,
+      "detail": "{'sw': 390, 'iw': 390}"
+    },
+    {
+      "name": "mobile v4: AI Indie Games mega tab returns to the 36-card games view",
+      "pass": true,
+      "detail": "36"
+    },
+    {
+      "name": "mobile: 0 external requests",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile: 0 console errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile: 0 page errors",
+      "pass": true,
+      "detail": "[]"
+    }
+  ]
+}

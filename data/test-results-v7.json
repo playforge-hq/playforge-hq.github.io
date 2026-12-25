@@ -1,0 +1,212 @@
+{
+ "generated_at": "2026-12-25T07:51:29Z",
+ "passed": 40,
+ "total": 41,
+ "results": [
+  {
+   "name": "KPI = 953 · 494 · 318 · 25 · 116",
+   "pass": true,
+   "detail": "{'kpiEntries': '953', 'kpiGames': '494', 'kpiPrompts': '318', 'kpiGuides': '25', 'kpiResources': '116'}"
+  },
+  {
+   "name": "06a6943 hero banner image present + loaded (1344×756)",
+   "pass": true,
+   "detail": "{'src': 'assets/playforge-hero-banner.webp', 'w': 1344, 'h': 756, 'shown': True}"
+  },
+  {
+   "name": "hero h1 = Build Games with AI. / Ship Faster.",
+   "pass": true,
+   "detail": "Build Games with AI. Ship Faster."
+  },
+  {
+   "name": "hero CTAs = Open Prompt Store → · Explore 494 AI Games → · Build your own →",
+   "pass": true,
+   "detail": "['Open Prompt Store →', 'Explore 494 AI Games →', 'Build your own →']"
+  },
+  {
+   "name": "hero trust line has 953 / 494 / 318 / 25 / 116",
+   "pass": true,
+   "detail": "953 verified · 494 AI games · 318 prompts · 25 pro guides · 116 resources · 0 trackers"
+  },
+  {
+   "name": "header brand mark = pf-icon-v9.webp loaded",
+   "pass": false,
+   "detail": "{'src': 'assets/pf-icon-v9.webp', 'w': 512, 'h': 512}"
+  },
+  {
+   "name": "favicon = pf-icon-v9-64.png · apple-touch = pf-icon-v9-180.png",
+   "pass": true,
+   "detail": "('assets/pf-icon-v9-64.png', 'assets/pf-icon-v9-180.png')"
+  },
+  {
+   "name": "0 references to old playforge-logo.svg / favicon.svg in DOM",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "v8 traces (pf-v8-*, Cinzel) absent from DOM",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "4 mega tabs = AI Indie Games 494 · Prompt Store 318 · Pro Guides 25 · Build Your Own 116",
+   "pass": true,
+   "detail": "['AI Indie Games 494', 'Prompt Store 318', 'Pro Guides 25', 'Build Your Own 116']"
+  },
+  {
+   "name": "default grid = Showing 36 of 494 entries",
+   "pass": true,
+   "detail": "Showing 36 of 494 entries"
+  },
+  {
+   "name": "platform chips: All 494 · Steam 248 · itch.io 199",
+   "pass": true,
+   "detail": "['All platforms 494', 'Steam 248', 'itch.io 199', 'Mobile 12']"
+  },
+  {
+   "name": "AI Games filter: Steam → Showing 36 of 248 entries",
+   "pass": true,
+   "detail": "Showing 36 of 248 entries"
+  },
+  {
+   "name": "Prompt Store visible + Showing 24 of 318 prompts",
+   "pass": true,
+   "detail": "Showing 24 of 318 prompts"
+  },
+  {
+   "name": "prompt stats = 318 prompts · 60 categories · 122 previews · 10 free",
+   "pass": true,
+   "detail": "['318 PROMPTS', '60 CATEGORIES', '122 RESULT PREVIEWS', '10 FREE SAMPLES']"
+  },
+  {
+   "name": "PS notice keeps Payhip live + Stripe pending",
+   "pass": true,
+   "detail": "Payhip store live · Stripe payout activation pending — Free Sample 10 ($0), Pack 01 · Starter $9, Pack 02 · Art & UI $19"
+  },
+  {
+   "name": "Payhip pack links intact (PlayForgeHQ · NzGsu · PTIcu · zLbO6 · pOawm)",
+   "pass": true,
+   "detail": "['https://payhip.com/b/NzGsu', 'https://payhip.com/b/PTIcu', 'https://payhip.com/b/zLbO6', 'https://payhip.com/b/pOawm']"
+  },
+  {
+   "name": "PS top chips start All prompts 318 + 10 categories",
+   "pass": true,
+   "detail": "['All prompts 318', 'VFX 32', 'Characters 35']"
+  },
+  {
+   "name": "PS category filter VFX → 24 of 32 prompts",
+   "pass": true,
+   "detail": "Showing 24 of 32 prompts"
+  },
+  {
+   "name": "PS free filter → Showing 10 of 10 prompts",
+   "pass": true,
+   "detail": "Showing 10 of 10 prompts"
+  },
+  {
+   "name": "PS image filter → Showing 24 of 122 prompts",
+   "pass": true,
+   "detail": "Showing 24 of 122 prompts"
+  },
+  {
+   "name": "PS search 'telegraph' finds v3 prompt VFX-013",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "name": "v3 paid prompt drawer: locked preview (≤240 chars), copy disabled, no full prompt shipped",
+   "pass": true,
+   "detail": "len=238 pack=VFX Expansion Pack v3 (20 prompts) — $19.99\nNew in v7 · this expansion pack is p"
+  },
+  {
+   "name": "v3 paid prompt drawer has no Payhip link (planned pack honesty)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "free sample VFX-001 drawer: full prompt + copy enabled",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Pro Guides panel visible + 25 guides",
+   "pass": true,
+   "detail": "Showing 25 of 25 guides"
+  },
+  {
+   "name": "guide category chips A–E with counts (5/4/4/4/8)",
+   "pass": true,
+   "detail": "['All guides 25', 'A · End-to-end pipelines 5', 'B · Art consistency (advanced) 4', 'C · Code · AI NPC · shaders 4', 'D · Sound · store · legal 4', 'E · Real postmortems & interviews 8']"
+  },
+  {
+   "name": "guide category A → Showing 5 of 25 guides",
+   "pass": true,
+   "detail": "Showing 5 of 25 guides"
+  },
+  {
+   "name": "guide level beginner → Showing 3 of 25 guides",
+   "pass": true,
+   "detail": "Showing 3 of 25 guides"
+  },
+  {
+   "name": "guide search 'suno' includes guide-suno-bgm-loop-lufs",
+   "pass": true,
+   "detail": "Showing 2 of 25 guides"
+  },
+  {
+   "name": "guide accordion opens + step accordion shows detail",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "guide prompt template copy button present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "guide sources are real links with HTTP 200 badge",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "name": "Build Your Own → Showing 36 of 116 entries",
+   "pass": true,
+   "detail": "Showing 36 of 116 entries"
+  },
+  {
+   "name": "Build tabs include Dev Toolkits 68",
+   "pass": true,
+   "detail": "['AI Indie Games & Demos 494', 'All 610', 'AI Game Platforms 14', 'Dev Toolkits & Hubs 68', 'Asset Stores & Packs 18', 'YouTube Creators 16']"
+  },
+  {
+   "name": "EN mode: 0 Hangul in rendered text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "KO toggle: hero eyebrow shows 953",
+   "pass": true,
+   "detail": "검증 항목 953개 · 100% 오리지널 프롬프트"
+  },
+  {
+   "name": "mobile 390px: horizontal overflow 0 on all tabs",
+   "pass": true,
+   "detail": "{'hero': 0, 'guides': 0, 'prompts': 0, 'build': 0, 'games': 0}"
+  },
+  {
+   "name": "console errors 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "page errors 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "failed requests 0",
+   "pass": true,
+   "detail": "[]"
+  }
+ ]
+}

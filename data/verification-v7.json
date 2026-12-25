@@ -1,0 +1,107 @@
+{
+ "generated_at": "2026-12-25T08:03:57Z",
+ "passed": 20,
+ "total": 20,
+ "checks": [
+  {
+   "name": "catalog 610 = 494 games + 116 resources (14 platforms · 68 tools · 18 assets · 16 creators)",
+   "pass": true,
+   "detail": "{'ai_games': 494, 'ai_platforms': 14, 'tools': 68, 'assets': 18, 'creators': 16}"
+  },
+  {
+   "name": "platform counts: Steam 248 · itch.io 199 · Mobile 12 · Roblox 10 · Browser 20 · YouTube 5",
+   "pass": true,
+   "detail": "{'Steam': 248, 'itch.io': 199, 'Browser': 20, 'YouTube': 5, 'Mobile': 12, 'Roblox': 10}"
+  },
+  {
+   "name": "prompts 318 · free 10 · locked 308 · images 122",
+   "pass": true,
+   "detail": "(318, 10, 122)"
+  },
+  {
+   "name": "10 top categories balanced 30–35 (primary)",
+   "pass": true,
+   "detail": "{'vfx': 32, 'characters': 35, 'items': 32, 'world': 32, 'textures-3d': 32, 'ui': 35, 'code': 30, 'design': 30, 'audio': 30, 'marketing': 30}"
+  },
+  {
+   "name": "10 top × 6 sub = 60 categories",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "guides 25 · 155 steps · 33 prompt templates · 86 pitfalls · 86 unique sources",
+   "pass": true,
+   "detail": "(25, 155, 33)"
+  },
+  {
+   "name": "verified total 953 = 610 catalog + 318 prompts + 25 guides",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "catalog duplicates 0 (id / URL)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "prompts duplicates 0 (id / title_en)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "guides duplicates 0 (id)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "paid prompt_en leakage 0 (prompt_en only on the 10 free samples)",
+   "pass": true,
+   "detail": "{'leak': [], 'shipped': 10}"
+  },
+  {
+   "name": "every paid prompt has prompt_locked + preview ≤ 240 chars",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "paid prompt bodies not shipped in 51 v3-free / v3 expansion items (prompt_en null)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "catalog EN fields Hangul 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "prompts EN fields Hangul 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "guides EN fields Hangul 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "122 prompt image paths exist locally (73 v6 + 49 v7 webp)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "index.html local refs exist (css/js/assets/data)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "styles.css url() refs exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "app.js fetch data files exist (catalog · prompts · guides)",
+   "pass": true,
+   "detail": "['data/catalog.json', 'data/guides.json', 'data/prompts.json']"
+  }
+ ]
+}

@@ -1,0 +1,813 @@
+{
+  "summary": {
+    "checked_at": "2026-12-25T02:25:25Z",
+    "catalog_verified_date": "2026-12-24",
+    "total": 100,
+    "ok": 100,
+    "failed": 0,
+    "http_200": 97,
+    "browser_verified": 3
+  },
+  "results": [
+    {
+      "url": "https://store.steampowered.com/app/4983150/NULL/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4983150/NULL/",
+      "title": "NULL on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4982260/Loop_9/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4982260/Loop_9/",
+      "title": "Save 50% on Loop 9 on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4783310/Recollect/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4783310/Recollect/",
+      "title": "Re:collect on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/2772070/In_Waiting/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/2772070/In_Waiting/",
+      "title": "In Waiting on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4929020/Exos_CYOA/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4929020/Exos_CYOA/",
+      "title": "Save 20% on Exo's CYOA on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/5056520/RLGOrigins/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/5056520/RLGOrigins/",
+      "title": "Save 20% on RLG:Origins on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4447940/Neon_Angora_The_Cabaret_Club/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4447940/Neon_Angora_The_Cabaret_Club/",
+      "title": "Save 45% on Neon Angora: The Cabaret Club on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4957110/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4957110/",
+      "title": "群侠传：幸存者 on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4927490/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4927490/",
+      "title": "Save 20% on Cleaning Up The Puzzle Gallery on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/5101960/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/5101960/",
+      "title": "Save 11% on Dungeons & Dynasties on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/5475960/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/5475960/",
+      "title": "Save 30% on Incremental Traffic on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/5118570/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/5118570/",
+      "title": "Save 13% on MOGA TD on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://nonala.itch.io/my-sweet-pets-demo",
+      "status": 200,
+      "final_url": "https://nonala.itch.io/my-sweet-pets-demo",
+      "title": "MY SWEET PETS[Demo] by Nonala",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://actualfoo.itch.io/nightmary-rhymes",
+      "status": 200,
+      "final_url": "https://actualfoo.itch.io/nightmary-rhymes",
+      "title": "Nightmary Rhymes by ActualFoo, guitarana",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://blackrosestudiosbr.itch.io/astra-the-twelve-of-the-eclipse",
+      "status": 200,
+      "final_url": "https://blackrosestudiosbr.itch.io/astra-the-twelve-of-the-eclipse",
+      "title": "ASTRA: The Twelve of the Eclipse by BlackRoseStudiosBR",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.taipei-rush.app/",
+      "status": 200,
+      "final_url": "https://www.taipei-rush.app/",
+      "title": "臺北狂飆 TAIPEI RUSH 官方網站 · 免費開放世界臺北遊戲，瀏覽器直接玩",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://capybara-vibejam26.leocoout.dev/",
+      "status": 200,
+      "final_url": "https://capybara-vibejam26.leocoout.dev/",
+      "title": "A Game About Capybaras Delivering Food",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://deepmind.google/models/genie/",
+      "status": 200,
+      "final_url": "https://deepmind.google/models/genie/",
+      "title": "Genie 4 — Google DeepMind",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+      "status": 200,
+      "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+      "title": "Project Genie: AI world model now available for Ultra users in U.S.",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://over.world/waypoint-1.5",
+      "status": 200,
+      "final_url": "https://over.world/waypoint-1.5",
+      "title": "Waypoint-1.5 - Overworld",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/3730100/Whispers_from_the_Star/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/3730100/Whispers_from_the_Star/",
+      "title": "Whispers from the Star on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/2726370/Suck_Up/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/2726370/Suck_Up/",
+      "title": "Suck Up! on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/2240920/Vaudeville/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/2240920/Vaudeville/",
+      "title": "Save 75% on Vaudeville on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/3224380/Retail_Mage/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/3224380/Retail_Mage/",
+      "title": "Retail Mage on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4084120/CODEX_MORTIS/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4084120/CODEX_MORTIS/",
+      "title": "Save 35% on CODEX MORTIS on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4615680/The_Last_Voyage_of_the_SS_Aurelia/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4615680/The_Last_Voyage_of_the_SS_Aurelia/",
+      "title": "The Last Voyage of the SS Aurelia on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4731130/Gospel_Snow_Town/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4731130/Gospel_Snow_Town/",
+      "title": "Save 40% on Gospel Snow Town on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
+      "title": "The Industrial Council on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4295120/sTORYtelling_Closed_Loop/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4295120/sTORYtelling_Closed_Loop/",
+      "title": "Save 30% on s[TOR-Y]telling: Closed Loop on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/app/4596790/Hostage_Down/",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/app/4596790/Hostage_Down/",
+      "title": "Hostage Down on Steam",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://neal.fun/infinite-craft/",
+      "status": "browser",
+      "final_url": "https://neal.fun/infinite-craft/",
+      "title": "",
+      "ok": true,
+      "note": "HTTP 403 Cloudflare bot challenge for scripted clients; page fetched live (title: Infinite Craft, Daily Challenge prompt present)"
+    },
+    {
+      "url": "https://fly.pieter.com",
+      "status": 200,
+      "final_url": "https://fly.pieter.com",
+      "title": "fly.pieter.com",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PDKhUknuQDg",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=PDKhUknuQDg",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/articles/whamm-real-time-world-modelling-of-interactive-environments/",
+      "status": 200,
+      "final_url": "https://www.microsoft.com/en-us/research/articles/whamm-real-time-world-modelling-of-interactive-environments/",
+      "title": "WHAMM! Real-time world modelling of interactive environments. - Microsoft Research",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://oasis-model.github.io/",
+      "status": 200,
+      "final_url": "https://oasis-model.github.io/",
+      "title": "Oasis",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://gamengen.github.io/",
+      "status": 200,
+      "final_url": "https://gamengen.github.io/",
+      "title": "GameNGen",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://rosebud.ai",
+      "status": 200,
+      "final_url": "https://rosebud.ai",
+      "title": "Rosebud AI | Create Games with AI",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://websim.com",
+      "status": 200,
+      "final_url": "https://websim.com",
+      "title": "Websim",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.scenario.com",
+      "status": "browser",
+      "final_url": "https://www.scenario.com",
+      "title": "",
+      "ok": true,
+      "note": "HTTP 429 Vercel checkpoint; page rendered in Chromium (title: Scenario | AI for Creative Production)"
+    },
+    {
+      "url": "https://www.tripo3d.ai",
+      "status": 200,
+      "final_url": "https://www.tripo3d.ai",
+      "title": "Tripo AI 3D model Generator | Text & Images to 3D in Seconds",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.sloyd.ai",
+      "status": 200,
+      "final_url": "https://www.sloyd.ai",
+      "title": "Unlimited AI 3D Model Generator: Text and Image to 3D | Sloyd",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://marble.worldlabs.ai",
+      "status": 200,
+      "final_url": "https://marble.worldlabs.ai",
+      "title": "Marble",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://inworld.ai",
+      "status": 200,
+      "final_url": "https://inworld.ai",
+      "title": "Inworld AI | AI built for people",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://elevenlabs.io",
+      "status": 200,
+      "final_url": "https://elevenlabs.io",
+      "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://suno.com",
+      "status": 200,
+      "final_url": "https://suno.com",
+      "title": "Suno | AI Music Generator",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://ludo.ai",
+      "status": 200,
+      "final_url": "https://ludo.ai",
+      "title": "AI Game Asset Generator for 2D, 3D & Audio | Ludo.ai",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://layer.ai",
+      "status": 200,
+      "final_url": "https://layer.ai",
+      "title": "Layer | AI for Game Studios and E-commerce",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://itch.io/games/tag-ai",
+      "status": 200,
+      "final_url": "https://itch.io/games/tag-ai",
+      "title": "Top games tagged ai - itch.io",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://store.steampowered.com/news/group/4145017/view/3862463747997849618",
+      "status": 200,
+      "final_url": "https://store.steampowered.com/news/group/4145017/view/3862463747997849618",
+      "title": "Steamworks Development - AI Content on Steam - Steam News",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.astrocade.com",
+      "status": 200,
+      "final_url": "https://www.astrocade.com",
+      "title": "Play Free Online Games and Make Your Own | Astrocade",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://godotengine.org",
+      "status": 200,
+      "final_url": "https://godotengine.org",
+      "title": "Godot Engine - Free and open source 2D and 3D game engine",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://unity.com",
+      "status": 200,
+      "final_url": "https://unity.com",
+      "title": "Unity: Develop, Deploy, and Grow | The World's Leading Game Engine",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine",
+      "status": 200,
+      "final_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation",
+      "title": "Unreal Engine 5.9 Documentation | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://github.com/phaserjs/phaser",
+      "status": 200,
+      "final_url": "https://github.com/phaserjs/phaser",
+      "title": "GitHub - phaserjs/phaser: Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers. · GitHub",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://bevy.org",
+      "status": 200,
+      "final_url": "https://bevy.org",
+      "title": "Bevy Engine",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://gdevelop.io",
+      "status": 200,
+      "final_url": "https://gdevelop.io",
+      "title": "GDevelop: Free, Fast, Easy Game Engine - No-code, AI-assisted, Lightweight, Super Powerful | GDevelop",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://defold.com",
+      "status": 200,
+      "final_url": "https://defold.com",
+      "title": "Defold - Official Homepage - Free, small and truly cross platform game engine",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://docs.blender.org",
+      "status": 200,
+      "final_url": "https://docs.blender.org",
+      "title": "Blender Documentation - blender.org",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://blockbench.net",
+      "status": 200,
+      "final_url": "https://blockbench.net",
+      "title": "Blockbench",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://aseprite.org",
+      "status": 200,
+      "final_url": "https://aseprite.org",
+      "title": "Aseprite - Animated sprite editor & pixel art tool",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.mapeditor.org",
+      "status": 200,
+      "final_url": "https://www.mapeditor.org",
+      "title": "Tiled | Flexible level editor",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://ldtk.io",
+      "status": 200,
+      "final_url": "https://ldtk.io",
+      "title": "LDtk – 2D level editor from the director of Dead Cells",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.audacityteam.org",
+      "status": 200,
+      "final_url": "https://www.audacityteam.org",
+      "title": "Audacity | Free, Open Source Audio Editor and Recorder",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://lmms.io",
+      "status": 200,
+      "final_url": "https://lmms.io",
+      "title": "LMMS | Home",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://editor.construct.net",
+      "status": 200,
+      "final_url": "https://editor.construct.net",
+      "title": "Game Making Software - Construct 3",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://github.com/Calinou/awesome-gamedev",
+      "status": 200,
+      "final_url": "https://github.com/Calinou/awesome-gamedev",
+      "title": "GitHub - Calinou/awesome-gamedev: A collection of free software and free culture resources for making amazing games. (mirror) · GitHub",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.fab.com",
+      "status": 200,
+      "final_url": "https://www.fab.com",
+      "title": "Fab",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://assetstore.unity.com",
+      "status": 200,
+      "final_url": "https://assetstore.unity.com",
+      "title": "The Best Assets for Game Making | Unity Asset Store",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://itch.io/game-assets",
+      "status": 200,
+      "final_url": "https://itch.io/game-assets",
+      "title": "Top game assets - itch.io",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://create.roblox.com/store/models",
+      "status": 200,
+      "final_url": "https://create.roblox.com/store/models",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://kenney.nl",
+      "status": 200,
+      "final_url": "https://kenney.nl",
+      "title": "Home · Kenney",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://opengameart.org",
+      "status": 200,
+      "final_url": "https://opengameart.org",
+      "title": "OpenGameArt.org |",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://polyhaven.com",
+      "status": 200,
+      "final_url": "https://polyhaven.com",
+      "title": "Poly Haven",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://ambientcg.com",
+      "status": 200,
+      "final_url": "https://ambientcg.com",
+      "title": "ambientCG - Free Textures, HDRIs and Models",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://sketchfab.com",
+      "status": "browser",
+      "final_url": "https://sketchfab.com",
+      "title": "",
+      "ok": true,
+      "note": "HTTP 202 challenge; page rendered in Chromium (title: Sketchfab - The best 3D viewer on the web)"
+    },
+    {
+      "url": "https://superhivemarket.com",
+      "status": 200,
+      "final_url": "https://superhivemarket.com",
+      "title": "Superhive (formerly Blender Market) | A Unique Market for Creators that love Blender",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://craftpix.net",
+      "status": 200,
+      "final_url": "https://craftpix.net",
+      "title": "2D Game Assets Store & Free - CraftPix.net",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://quaternius.com",
+      "status": 200,
+      "final_url": "https://quaternius.com",
+      "title": "Quaternius • Free Game Assets",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://kaylousberg.itch.io",
+      "status": 200,
+      "final_url": "https://kaylousberg.itch.io",
+      "title": "Kay Lousberg - itch.io",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://freesound.org",
+      "status": 200,
+      "final_url": "https://freesound.org",
+      "title": "Freesound",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://sonniss.com/gameaudiogdc",
+      "status": 200,
+      "final_url": "https://sonniss.com/gameaudiogdc/",
+      "title": "Royalty Free Sound Effects Archive: GameAudioGDC - SONNISS",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.mixamo.com",
+      "status": 200,
+      "final_url": "https://www.mixamo.com",
+      "title": "Mixamo",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.textures.com",
+      "status": 200,
+      "final_url": "https://www.textures.com",
+      "title": "Textures for 3D, graphic design and Photoshop! - Textures.com",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://studio.blender.org",
+      "status": 200,
+      "final_url": "https://studio.blender.org/welcome/",
+      "title": "Blender Studio",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@Brackeys",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@Brackeys",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@GMTK",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@GMTK",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@CodeMonkeyUnity",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@CodeMonkeyUnity",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@SebastianLague",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@SebastianLague",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@BlenderGuru",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@BlenderGuru",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@TheRoyalSkies",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@TheRoyalSkies",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@Acerola_t",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@Acerola_t",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@ThomasBrush",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@ThomasBrush",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@Gdquest",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@Gdquest",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@JonasTyroller",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@JonasTyroller",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@TwoMinutePapers",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@Fireship",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@Fireship",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@Danidev",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@Danidev",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@MixandJam",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@MixandJam",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@FreyaHolmer",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@FreyaHolmer",
+      "title": "",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/@simondev758",
+      "status": 200,
+      "final_url": "https://www.youtube.com/@simondev758",
+      "title": "",
+      "ok": true,
+      "note": ""
+    }
+  ]
+}

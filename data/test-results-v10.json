@@ -1,0 +1,189 @@
+{
+ "platforms": {
+  "Steam": {
+   "cards": 248,
+   "thumbs": 248,
+   "imgs": 248,
+   "ok": 248,
+   "brokenClass": 0,
+   "fallback": 0,
+   "pending": 0,
+   "zero": 0,
+   "bad": 0
+  },
+  "itch.io": {
+   "cards": 199,
+   "thumbs": 199,
+   "imgs": 198,
+   "ok": 198,
+   "brokenClass": 0,
+   "fallback": 1,
+   "pending": 0,
+   "zero": 0,
+   "bad": 0
+  },
+  "Mobile": {
+   "cards": 12,
+   "thumbs": 12,
+   "imgs": 12,
+   "ok": 12,
+   "brokenClass": 0,
+   "fallback": 0,
+   "pending": 0,
+   "zero": 0,
+   "bad": 0
+  },
+  "Roblox": {
+   "cards": 10,
+   "thumbs": 10,
+   "imgs": 10,
+   "ok": 10,
+   "brokenClass": 0,
+   "fallback": 0,
+   "pending": 0,
+   "zero": 0,
+   "bad": 0
+  },
+  "Browser": {
+   "cards": 20,
+   "thumbs": 20,
+   "imgs": 14,
+   "ok": 14,
+   "brokenClass": 0,
+   "fallback": 6,
+   "pending": 0,
+   "zero": 0,
+   "bad": 0
+  },
+  "YouTube": {
+   "cards": 5,
+   "thumbs": 5,
+   "imgs": 5,
+   "ok": 5,
+   "brokenClass": 0,
+   "fallback": 0,
+   "pending": 0,
+   "zero": 0,
+   "bad": 0
+  }
+ },
+ "checks": [
+  {
+   "name": "KPI 953 · 494 · 318 · 25 · 116",
+   "pass": true,
+   "detail": "{'kpiEntries': '953', 'kpiGames': '494', 'kpiPrompts': '318', 'kpiGuides': '25', 'kpiResources': '116'}"
+  },
+  {
+   "name": "directory heading = AI Indie Games",
+   "pass": true,
+   "detail": "AI Indie Games"
+  },
+  {
+   "name": "default grid first page = 36 cards, all with 16:9 thumb",
+   "pass": true,
+   "detail": "(36, 36)"
+  },
+  {
+   "name": "card thumb aspect ≈ 16:9",
+   "pass": true,
+   "detail": "1.78"
+  },
+  {
+   "name": "first 36: loaded images + fallbacks = 36, 0 broken-image icons",
+   "pass": true,
+   "detail": "{'cards': 36, 'thumbs': 36, 'imgs': 33, 'ok': 33, 'brokenClass': 0, 'fallback': 3, 'pending': 0, 'zero': 0}"
+  },
+  {
+   "name": "Steam: all cards loaded — images 248, fallback 0, broken 0",
+   "pass": true,
+   "detail": "{'cards': 248, 'thumbs': 248, 'imgs': 248, 'ok': 248, 'brokenClass': 0, 'fallback': 0, 'pending': 0, 'zero': 0, 'bad': 0}"
+  },
+  {
+   "name": "itch.io: all cards loaded — images 198, fallback 1, broken 0",
+   "pass": true,
+   "detail": "{'cards': 199, 'thumbs': 199, 'imgs': 198, 'ok': 198, 'brokenClass': 0, 'fallback': 1, 'pending': 0, 'zero': 0, 'bad': 0}"
+  },
+  {
+   "name": "Mobile: all cards loaded — images 12, fallback 0, broken 0",
+   "pass": true,
+   "detail": "{'cards': 12, 'thumbs': 12, 'imgs': 12, 'ok': 12, 'brokenClass': 0, 'fallback': 0, 'pending': 0, 'zero': 0, 'bad': 0}"
+  },
+  {
+   "name": "Roblox: all cards loaded — images 10, fallback 0, broken 0",
+   "pass": true,
+   "detail": "{'cards': 10, 'thumbs': 10, 'imgs': 10, 'ok': 10, 'brokenClass': 0, 'fallback': 0, 'pending': 0, 'zero': 0, 'bad': 0}"
+  },
+  {
+   "name": "Browser: all cards loaded — images 14, fallback 6, broken 0",
+   "pass": true,
+   "detail": "{'cards': 20, 'thumbs': 20, 'imgs': 14, 'ok': 14, 'brokenClass': 0, 'fallback': 6, 'pending': 0, 'zero': 0, 'bad': 0}"
+  },
+  {
+   "name": "YouTube: all cards loaded — images 5, fallback 0, broken 0",
+   "pass": true,
+   "detail": "{'cards': 5, 'thumbs': 5, 'imgs': 5, 'ok': 5, 'brokenClass': 0, 'fallback': 0, 'pending': 0, 'zero': 0, 'bad': 0}"
+  },
+  {
+   "name": "drawer shows large thumb + credit",
+   "pass": true,
+   "detail": "{'hidden': False, 'hasSrc': True, 'w': 616, 'h': 353, 'credit': 'Image from official store page'}"
+  },
+  {
+   "name": "Featured section copy (eyebrow/title/sub/sponsor/note)",
+   "pass": true,
+   "detail": "('Featured ecosystem', 'Featured Tools & Packs', 'Selected tools, utilities, and starter packs for indie game creators.', {'text': 'Sponsor a slot →', 'href': 'mailto:imloveleejoy@gmail.com?subject=PlayForge%20featured%20slot%20inquiry'}, 'Includes house products operated by PlayForge.')"
+  },
+  {
+   "name": "5 field badges (MCP Tool · Starter Pack · Free App · Compliance · Prompt Pack), no MADE BY US",
+   "pass": true,
+   "detail": "['MCP Tool', 'Starter Pack', 'Free App', 'Compliance', 'Prompt Pack']"
+  },
+  {
+   "name": "Receipt Ledger desc clean (no Joyleestudio BGM) · Prompt Packs 318 prompts (122 renders)",
+   "pass": true,
+   "detail": "('FTC, Google & Yelp review-request compliance MCP.', '318 game-dev prompts (122 renders) — 4 packs on Payhip, from a free sample to the complete library.')"
+  },
+  {
+   "name": "5 promo thumbnails loaded (mcplix · flopdesk · receipt-ledger · review-collector · playforge)",
+   "pass": true,
+   "detail": "['assets/promo-mcplix.webp', 'assets/promo-flopdesk.webp', 'assets/promo-receipt-ledger.webp', 'assets/promo-review-collector.webp', 'assets/promo-playforge.webp']"
+  },
+  {
+   "name": "slim native strip: MCPlix + FlopDesk banners with thumbs & CTAs",
+   "pass": true,
+   "detail": "[{'thumb': {'src': 'assets/promo-mcplix.webp', 'w': 1200}, 'title': 'Deterministic MCP tools for AI agents', 'cta': 'Explore MCP Tools →', 'href': 'https://imloveleejoy-code.github.io/joyleestudio-tools/'}, {'thumb': {'src': 'assets/promo-flopdesk.webp', 'w': 1200}, 'title': 'Retro toolkits & starter packs for creators', 'cta': 'Preview Packs · Coming soon →', 'href': 'https://imloveleejoy-code.gi"
+  },
+  {
+   "name": "console errors 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "page errors 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "KO mode: AI 인디게임 · 주요 도구 & 스타터 팩 · 자사 제품 고지",
+   "pass": true,
+   "detail": "{'title': 'AI 인디게임', 'sTitle': '주요 도구 & 스타터 팩', 'note': 'PlayForge 운영 자사 제품 포함', 'sponsor': '슬롯 후원 →'}"
+  },
+  {
+   "name": "mobile 390: horizontal overflow 0",
+   "pass": true,
+   "detail": "{'sw': 390, 'iw': 390, 'thumbsOk': 33, 'broken': 0, 'fallback': 3, 'slim': [{'l': 18, 'r': 372}, {'l': 18, 'r': 372}], 'featured': {'l': 0, 'r': 390}}"
+  },
+  {
+   "name": "mobile 390: first 36 thumbs loaded/fallback, 0 broken-image icons",
+   "pass": true,
+   "detail": "{'sw': 390, 'iw': 390, 'thumbsOk': 33, 'broken': 0, 'fallback': 3, 'slim': [{'l': 18, 'r': 372}, {'l': 18, 'r': 372}], 'featured': {'l': 0, 'r': 390}}"
+  },
+  {
+   "name": "mobile console errors 0",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "passed": 23,
+ "failed": 0
+}
