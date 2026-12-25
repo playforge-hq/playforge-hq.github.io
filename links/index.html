@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="PlayForge — official links. AI Game Creation Hub, Prompt Packs Store, MCPlix MCP Hub, Receipt Ledger, PlayForge MCP Server and FlopDesk.">
+  <meta name="theme-color" content="#050B18">
+  <link rel="icon" type="image/png" href="../assets/pf-icon-v9-64.png">
+  <link rel="apple-touch-icon" href="../assets/pf-icon-v9-180.png">
+  <link rel="canonical" href="https://playforge-hq.github.io/links/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PlayForge">
+  <meta property="og:title" content="PlayForge — Links">
+  <meta property="og:description" content="Official PlayForge links: AI Game Creation Hub, Prompt Packs Store, MCPlix MCP Hub, Receipt Ledger, PlayForge MCP Server, FlopDesk.">
+  <meta property="og:url" content="https://playforge-hq.github.io/links/">
+  <meta property="og:image" content="https://playforge-hq.github.io/assets/playforge-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PlayForge — Links">
+  <meta name="twitter:description" content="Official PlayForge links: Hub, Prompt Packs, MCPlix MCP Hub, Receipt Ledger, MCP Server, FlopDesk.">
+  <meta name="twitter:image" content="https://playforge-hq.github.io/assets/playforge-og.png">
+  <title>PlayForge — Links</title>
+  <style>
+    @font-face { font-family: "Chakra Petch"; font-weight: 700; font-style: normal; font-display: swap; src: url("../assets/fonts/ChakraPetch-Bold.woff2") format("woff2"); }
+    @font-face { font-family: "Chakra Petch"; font-weight: 600; font-style: normal; font-display: swap; src: url("../assets/fonts/ChakraPetch-SemiBold.woff2") format("woff2"); }
+    @font-face { font-family: "Inter"; font-weight: 100 900; font-style: normal; font-display: swap; src: url("../assets/fonts/Inter-Variable.woff2") format("woff2"); }
+    @font-face { font-family: "JetBrains Mono"; font-weight: 100 800; font-style: normal; font-display: swap; src: url("../assets/fonts/JetBrainsMono-Variable.woff2") format("woff2"); }
+
+    :root {
+      --bg: #050B18;
+      --bg-deep: #030712;
+      --panel: #0B1730;
+      --panel-2: #081224;
+      --line: rgba(125, 211, 252, .16);
+      --line-strong: rgba(56, 189, 248, .38);
+      --text: #F3F8FF;
+      --text-2: #C7D6EC;
+      --muted: #8FA9CB;
+      --cyan: #22D3EE;
+      --sky: #38BDF8;
+      --royal: #2563EB;
+      --radius: 18px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      position: relative;
+    }
+    /* ambient background: navy glow + blueprint grid (no images, no external requests) */
+    .ambient {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(58% 42% at 50% -6%, rgba(37, 99, 235, .38) 0%, rgba(5, 11, 24, 0) 70%),
+        radial-gradient(42% 30% at 92% 12%, rgba(34, 211, 238, .16) 0%, rgba(5, 11, 24, 0) 72%),
+        radial-gradient(46% 32% at 6% 82%, rgba(56, 189, 248, .11) 0%, rgba(5, 11, 24, 0) 72%);
+    }
+    .ambient::before {
+      content: ""; position: absolute; inset: 0; opacity: .5;
+      background-image:
+        linear-gradient(to right, rgba(125, 211, 252, .06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(125, 211, 252, .06) 1px, transparent 1px);
+      background-size: 52px 52px;
+      -webkit-mask-image: radial-gradient(80% 62% at 50% 20%, #000 0%, transparent 100%);
+      mask-image: radial-gradient(80% 62% at 50% 20%, #000 0%, transparent 100%);
+    }
+    .topline {
+      position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 2;
+      background: linear-gradient(90deg, transparent, var(--royal) 18%, var(--cyan) 52%, var(--royal) 82%, transparent);
+    }
+
+    .wrap {
+      position: relative; z-index: 1;
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto;
+      padding: clamp(28px, 7vw, 56px) clamp(16px, 5vw, 24px) 36px;
+    }
+
+    /* ── Header ── */
+    .head { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .avatar {
+      position: relative;
+      width: 88px; height: 88px;
+      border-radius: 24px;
+      padding: 0;
+      border: 1px solid rgba(125, 211, 252, .32);
+      background: linear-gradient(150deg, #10224A 0%, #071126 100%);
+      box-shadow: 0 22px 44px -18px rgba(34, 211, 238, .55), 0 0 0 1px rgba(255, 255, 255, .04) inset;
+      overflow: hidden;
+      flex: 0 0 auto;
+    }
+    .avatar img { width: 100%; height: 100%; display: block; object-fit: cover; }
+    .avatar::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .10);
+      pointer-events: none;
+    }
+    .brand {
+      margin: 16px 0 0;
+      font-family: "Chakra Petch", "Inter", sans-serif;
+      font-weight: 700;
+      font-size: clamp(30px, 8vw, 36px);
+      line-height: 1.05;
+      letter-spacing: .005em;
+      color: #fff;
+    }
+    .kicker {
+      margin-top: 9px;
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(8, 22, 46, .74);
+      border: 1px solid rgba(56, 189, 248, .4);
+      color: #BAE6FD;
+      font-family: "Chakra Petch", sans-serif;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .kicker .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 0 3px rgba(34, 211, 238, .18), 0 0 10px rgba(34, 211, 238, .9); }
+    .tagline {
+      margin: 14px 0 0;
+      max-width: 380px;
+      color: var(--text-2);
+      font-size: 14.5px;
+      line-height: 1.5;
+      text-wrap: balance;
+    }
+    .tagline b { color: #fff; font-weight: 600; }
+
+    /* ── Links ── */
+    .links {
+      list-style: none;
+      margin: clamp(24px, 6vw, 34px) 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 16px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      color: inherit;
+      background: linear-gradient(135deg, rgba(17, 36, 74, .88) 0%, rgba(8, 18, 36, .92) 100%);
+      border: 1px solid var(--line);
+      box-shadow: 0 14px 30px -22px rgba(2, 6, 23, .9), inset 0 1px 0 rgba(255, 255, 255, .04);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease, background .18s ease;
+      -webkit-tap-highlight-color: transparent;
+      overflow: hidden;
+    }
+    .card::before {
+      content: ""; position: absolute; inset: 0;
+      background: radial-gradient(120% 160% at 0% 0%, var(--c1, rgba(56, 189, 248, .16)) 0%, transparent 46%);
+      opacity: .8; pointer-events: none;
+    }
+    .card:hover, .card:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--line-strong);
+      box-shadow: 0 22px 40px -22px rgba(34, 211, 238, .42), inset 0 1px 0 rgba(255, 255, 255, .06);
+      outline: none;
+    }
+    .card:focus-visible { box-shadow: 0 0 0 3px rgba(56, 189, 248, .5); }
+    .card:active { transform: translateY(0) scale(.992); }
+
+    .ico {
+      position: relative; flex: 0 0 auto;
+      width: 46px; height: 46px;
+      border-radius: 13px;
+      display: grid; place-items: center;
+      background: linear-gradient(160deg, var(--c1, rgba(56, 189, 248, .26)) 0%, rgba(8, 17, 34, .9) 100%);
+      border: 1px solid var(--line);
+      color: var(--c2, #7DD3FC);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+    }
+    .ico svg { width: 23px; height: 23px; display: block; }
+
+    .txt { position: relative; min-width: 0; flex: 1 1 auto; display: flex; flex-direction: column; gap: 3px; }
+    .title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .title {
+      font-weight: 700;
+      font-size: 15.5px;
+      line-height: 1.25;
+      letter-spacing: -.005em;
+      color: #fff;
+    }
+    .badge {
+      flex: 0 0 auto;
+      padding: 2.5px 7px;
+      border-radius: 999px;
+      font-family: "Chakra Petch", sans-serif;
+      font-weight: 600;
+      font-size: 9.5px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--c2, #7DD3FC);
+      background: rgba(8, 22, 46, .7);
+      border: 1px solid var(--line-strong);
+      line-height: 1.35;
+      white-space: nowrap;
+    }
+    .badge.soon { color: #FCD34D; border-color: rgba(252, 211, 77, .42); background: rgba(48, 32, 6, .5); }
+    .sub {
+      font-size: 12.8px;
+      line-height: 1.42;
+      color: var(--muted);
+    }
+    .sub .sep { color: rgba(143, 169, 203, .55); padding: 0 2px; }
+
+    .go {
+      position: relative; flex: 0 0 auto;
+      width: 28px; height: 28px;
+      display: grid; place-items: center;
+      color: #9CC4EA;
+      border-radius: 50%;
+      border: 1px solid rgba(125, 211, 252, .16);
+      background: rgba(8, 22, 46, .55);
+      transition: color .18s ease, border-color .18s ease, transform .18s ease;
+    }
+    .go svg { width: 14px; height: 14px; }
+    .card:hover .go, .card:focus-visible .go { color: #fff; border-color: var(--line-strong); transform: translateX(2px); }
+
+    /* per-card accents */
+    .c-hub      { --c1: rgba(56, 189, 248, .26); --c2: #7DD3FC; }
+    .c-store    { --c1: rgba(129, 140, 248, .26); --c2: #A5B4FC; }
+    .c-mcplix   { --c1: rgba(34, 211, 238, .24); --c2: #67E8F9; }
+    .c-receipt  { --c1: rgba(52, 211, 153, .22); --c2: #6EE7B7; }
+    .c-server   { --c1: rgba(96, 165, 250, .26); --c2: #93C5FD; }
+    .c-flopdesk { --c1: rgba(244, 114, 182, .20); --c2: #F9A8D4; }
+
+    /* ── Footer ── */
+    .foot {
+      margin-top: 26px;
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      text-align: center;
+    }
+    .foot-line {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: .06em;
+      color: #6F8BAF;
+    }
+    .foot-line .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--cyan); opacity: .9; }
+    .foot-link {
+      font-family: "Chakra Petch", sans-serif;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #9CC4EA;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(125, 211, 252, .28);
+      padding-bottom: 2px;
+    }
+    .foot-link:hover, .foot-link:focus-visible { color: #fff; border-color: var(--cyan); }
+
+    /* ── Desktop: bento 2-column ── */
+    @media (min-width: 760px) {
+      .wrap { max-width: 780px; padding-top: 64px; }
+      .links { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .links li.feature, .links li:last-child { grid-column: 1 / -1; }
+      .links li.feature .card { padding: 20px 22px; }
+      .links li.feature .ico { width: 52px; height: 52px; border-radius: 15px; }
+      .links li.feature .ico svg { width: 26px; height: 26px; }
+      .links li.feature .title { font-size: 18px; }
+      .links li.feature .sub { font-size: 13.5px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .card, .go { transition: none; }
+      .card:hover { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="head">
+      <div class="avatar">
+        <img src="../assets/pf-icon-v9.webp" alt="PlayForge icon" width="88" height="88">
+      </div>
+      <h1 class="brand">PlayForge</h1>
+      <span class="kicker"><span class="dot" aria-hidden="true"></span>AI Game Creation Hub</span>
+      <p class="tagline"><b>AI Game Creation Hub</b> · Tools, Prompts &amp; Packs — every official PlayForge link in one place.</p>
+    </header>
+
+    <ul class="links">
+      <li class="feature">
+        <a class="card c-hub" href="https://playforge-hq.github.io/" aria-label="PlayForge Hub — 494 AI indie games, 318 prompts, 25 guides">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4"/><path d="M8 9v4"/><line x1="15" y1="12" x2="15.01" y2="12"/><line x1="18" y1="10" x2="18.01" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>
+          </span>
+          <span class="txt">
+            <span class="title-row"><span class="title">PlayForge Hub</span><span class="badge">Live</span></span>
+            <span class="sub">494 AI Indie Games<span class="sep">·</span>318 Prompts<span class="sep">·</span>25 Guides</span>
+          </span>
+          <span class="go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </span>
+        </a>
+      </li>
+
+      <li>
+        <a class="card c-store" href="https://payhip.com/PlayForgeHQ" target="_blank" rel="noopener noreferrer" aria-label="Prompt Packs Store on Payhip — free 10 prompts, $9, $19 and $39 packs">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </span>
+          <span class="txt">
+            <span class="title-row"><span class="title">Prompt Packs Store (Payhip)</span><span class="badge">Store</span></span>
+            <span class="sub">Free 10 Prompts<span class="sep">·</span>$9 / $19 / $39 Packs</span>
+          </span>
+          <span class="go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </span>
+        </a>
+      </li>
+
+      <li>
+        <a class="card c-mcplix" href="https://imloveleejoy-code.github.io/joyleestudio-tools/" target="_blank" rel="noopener noreferrer" aria-label="MCPlix MCP Hub — 11 deterministic MCP tools for AI agents">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+          </span>
+          <span class="txt">
+            <span class="title-row"><span class="title">MCPlix MCP Hub</span><span class="badge">MCP</span></span>
+            <span class="sub">11 Deterministic MCP Tools for AI Agents</span>
+          </span>
+          <span class="go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </span>
+        </a>
+      </li>
+
+      <li>
+        <a class="card c-receipt" href="https://imloveleejoy-code.github.io/receipt-ledger/" target="_blank" rel="noopener noreferrer" aria-label="Receipt Ledger — private U.S. receipt and tax organizer in 6 languages">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1-2-1z"/><path d="M8 8h8"/><path d="M8 12h8"/><path d="M8 16h5"/></svg>
+          </span>
+          <span class="txt">
+            <span class="title-row"><span class="title">Receipt Ledger (Free App)</span><span class="badge">Free</span></span>
+            <span class="sub">Private U.S. Receipt &amp; Tax Organizer (6 Languages)</span>
+          </span>
+          <span class="go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </span>
+        </a>
+      </li>
+
+      <li>
+        <a class="card c-server" href="https://ai-game-atlas-mcp.onrender.com/mcp" target="_blank" rel="noopener noreferrer" aria-label="PlayForge MCP Server — OpenAPI 3.1, 20 free calls per day">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/><path d="M11 6.5h6"/><path d="M11 17.5h6"/></svg>
+          </span>
+          <span class="txt">
+            <span class="title-row"><span class="title">PlayForge MCP Server</span><span class="badge">API</span></span>
+            <span class="sub">OpenAPI 3.1<span class="sep">·</span>20 Free Calls/Day</span>
+          </span>
+          <span class="go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </span>
+        </a>
+      </li>
+
+      <li>
+        <a class="card c-flopdesk" href="https://imloveleejoy-code.github.io/flopdesk/" target="_blank" rel="noopener noreferrer" aria-label="FlopDesk — retro pixel creator packs, coming soon">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          </span>
+          <span class="txt">
+            <span class="title-row"><span class="title">FlopDesk</span><span class="badge soon">Coming Soon</span></span>
+            <span class="sub">Retro Pixel Creator Packs</span>
+          </span>
+          <span class="go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </span>
+        </a>
+      </li>
+    </ul>
+
+    <footer class="foot">
+      <a class="foot-link" href="https://playforge-hq.github.io/">← Back to PlayForge Hub</a>
+      <span class="foot-line"><span class="dot" aria-hidden="true"></span>© 2026 PlayForge · 0 trackers · no ads</span>
+    </footer>
+  </main>
+</body>
+</html>
