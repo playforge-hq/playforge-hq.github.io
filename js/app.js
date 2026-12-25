@@ -614,7 +614,7 @@ const CAT_ICONS = {
 };
 
 const STUDIO = [
-  { key: "p1", url: "https://imloveleejoy-code.github.io/joyleestudio-tools/", status: "live", img: "assets/promo-mcplix.webp" },
+  { key: "p1", url: "https://mcplix.github.io/", status: "live", img: "assets/promo-mcplix.webp" },
   { key: "p2", url: "https://imloveleejoy-code.github.io/flopdesk/", status: "soon", img: "assets/promo-flopdesk.webp" },
   { key: "p3", url: "https://imloveleejoy-code.github.io/receipt-ledger/", status: "live", img: "assets/promo-receipt-ledger.webp" },
   { key: "p4", url: "https://github.com/imloveleejoy-code/review-collector-guard-mcp", status: "live", img: "assets/promo-review-collector.webp" },
