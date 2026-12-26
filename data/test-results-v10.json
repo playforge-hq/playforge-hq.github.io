@@ -131,7 +131,7 @@
   {
    "name": "Featured section copy (eyebrow/title/sub/sponsor/note)",
    "pass": true,
-   "detail": "('Featured ecosystem', 'Featured Tools & Packs', 'Selected tools, utilities, and starter packs for indie game creators.', {'text': 'Sponsor a slot →', 'href': 'mailto:imloveleejoy@gmail.com?subject=PlayForge%20featured%20slot%20inquiry'}, 'Includes house products operated by PlayForge.')"
+   "detail": "('Featured ecosystem', 'Featured Tools & Packs', 'Selected tools, utilities, and starter packs for indie game creators.', {'text': 'Sponsor a slot →', 'href': 'mailto:apps.playforge@gmail.com?subject=PlayForge%20featured%20slot%20inquiry'}, 'Includes house products operated by PlayForge.')"
   },
   {
    "name": "5 field badges (MCP Tool · Starter Pack · Free App · Compliance · Prompt Pack), no MADE BY US",
