@@ -798,6 +798,9 @@ function renderKPI() {
   set("#heroChipResources", resources);
 }
 
+/* Fiverr-style 16:9 category thumbnails (800×450 WebP) for the four Build Your Own shelves */
+const CAT_THUMB = { ai_platforms: "ai-platforms", tools: "tools", assets: "assets", creators: "creators" };
+
 function renderCatCards() {
   const grid = $("#catGrid");
   // "Build Your Own" shelves only: AI indie games live in the directory as the default first tab.
@@ -805,12 +808,17 @@ function renderCatCards() {
   grid.innerHTML = buildCats
     .map((c, idx) => {
       const n = state.data.items.filter((i) => i.category === c.id).length;
+      const slug = CAT_THUMB[c.id] || c.id.replace(/_/g, "-");
       return `<button type="button" class="cat-card" data-cat="${c.id}">
-        <span class="cat-step">${esc(t("cat.step" + (idx + 1)))}</span>
-        <span class="cat-ico" aria-hidden="true">${CAT_ICONS[c.id] || ""}</span>
-        <h3>${esc(catName(c.id))}</h3>
-        <p>${esc(t("cat." + c.id + ".desc"))}</p>
-        <span class="cat-foot"><span class="cat-count">${esc(t("cat.count", { n }))}</span><span class="cat-go">${esc(t("cat.go"))}</span></span>
+        <span class="cat-thumb">
+          <img src="assets/cat-thumb-${slug}.webp" alt="" width="800" height="450" loading="lazy" decoding="async">
+          <span class="cat-step">${esc(t("cat.step" + (idx + 1)))}</span>
+        </span>
+        <span class="cat-body">
+          <h3>${esc(catName(c.id))}</h3>
+          <p>${esc(t("cat." + c.id + ".desc"))}</p>
+          <span class="cat-foot"><span class="cat-count">${esc(t("cat.count", { n }))}</span><span class="cat-go">${esc(t("cat.go"))}</span></span>
+        </span>
       </button>`;
     })
     .join("");
