@@ -1,15 +1,15 @@
 {
  "meta": {
-  "title_en": "Game Prompt Store — 318 prompts across 60 categories",
-  "title_ko": "게임 프롬프트 스토어 — 60개 카테고리 318종",
-  "verified_date": "2026-12-24",
-  "synced_at": "2026-12-25T22:36:50Z",
-  "total": 318,
+  "title_en": "Game Prompt Store — 323 prompts across 61 categories",
+  "title_ko": "게임 프롬프트 스토어 — 61개 카테고리 323종",
+  "verified_date": "2026-12-25",
+  "synced_at": "2026-12-27T18:30:00Z",
+  "total": 323,
   "free_count": 10,
-  "single_count": 308,
+  "single_count": 313,
   "image_count": 128,
   "top_count": 10,
-  "category_count": 60,
+  "category_count": 61,
   "price_range_usd": [
    2.99,
    5.99
@@ -23,7 +23,7 @@
   "paid_prompt_bodies_included": false,
   "source_type_counts": {
    "original_template": 291,
-   "original_upgraded": 27
+   "original_upgraded": 32
   },
   "source_type_labels": {
    "original_template": {
@@ -208,6 +208,13 @@
     "price_usd": 59.99,
     "count": 213,
     "v3": true
+   },
+   "pack_expansion_2026_12": {
+    "title_ko": "2026년 12월 확장 팩 (5종)",
+    "title_en": "December 2026 Expansion Pack (5 prompts)",
+    "price_usd": 12.99,
+    "count": 5,
+    "v3": true
    }
   },
   "single_prices_usd": [
@@ -257,7 +264,24 @@
    },
    "paid_bodies_shipped": 0
   },
-  "v7_data_hash": "9e68fc2daedd6eba"
+  "v7_data_hash": "9e68fc2daedd6eba",
+  "batch_2026_12_25": {
+   "total": 5,
+   "ids": [
+    "CODE-031",
+    "CODE-032",
+    "AUD-031",
+    "DES-031",
+    "ENV-036"
+   ],
+   "verified_date": "2026-12-25",
+   "pack_id": "pack_expansion_2026_12",
+   "new_subcategory": "audio/interaction-sfx",
+   "source_type": "original_upgraded",
+   "image_pending": [
+    "ENV-036"
+   ]
+  }
  },
  "top_categories": [
   {
@@ -504,7 +528,7 @@
    "desc_ko": "배경·맵 제작에 바로 쓰는 타일셋, 패럴랙스 레이어, 모듈러 키트, 월드맵 스탬프.",
    "icon": "map",
    "color": "#34d399",
-   "count": 32,
+   "count": 33,
    "subcategories": [
     {
      "id": "seamless-tilesets",
@@ -513,7 +537,7 @@
      "title_ko": "심리스 타일셋",
      "desc_en": "32px tile atlases and biome-by-biome tiles",
      "desc_ko": "32px 타일 아틀라스, 바이옴별 타일",
-     "count": 6,
+     "count": 7,
      "seed_count": 2
     },
     {
@@ -658,7 +682,7 @@
    "desc_ko": "엔진에 바로 넣는 PBR 머티리얼, 로우폴리/모듈러/하드서피스 3D 에셋.",
    "icon": "box",
    "color": "#fb923c",
-   "count": 36,
+   "count": 32,
    "subcategories": [
     {
      "id": "pbr-materials",
@@ -697,7 +721,7 @@
      "title_ko": "3D 캐릭터 · 리그/턴어라운드",
      "desc_en": "3D character turnarounds and model sheets",
      "desc_ko": "3D 캐릭터 턴어라운드/모델 시트",
-     "count": 7,
+     "count": 5,
      "seed_count": 2
     },
     {
@@ -707,7 +731,7 @@
      "title_ko": "지형 · 자연 (바위·나무·타일)",
      "desc_en": "Terrain blocks, rocks, trees and cliffs",
      "desc_ko": "지형 블록, 바위, 나무, 클리프",
-     "count": 4,
+     "count": 3,
      "seed_count": 1
     },
     {
@@ -717,7 +741,7 @@
      "title_ko": "하드서피스 · SF · 무기 3D",
      "desc_en": "Sci-fi weapons, modules and machine 3D",
      "desc_ko": "SF 무기/모듈/기계 3D",
-     "count": 7,
+     "count": 6,
      "seed_count": 1
     }
    ]
@@ -735,7 +759,7 @@
    "desc_ko": "플레이 가능한 게임 전체 빌드, 시스템 구현, 셰이더 레시피까지 코드 프롬프트.",
    "icon": "code",
    "color": "#60a5fa",
-   "count": 30,
+   "count": 32,
    "subcategories": [
     {
      "id": "unity-unreal",
@@ -754,7 +778,7 @@
      "title_ko": "Godot 4 (GDScript)",
      "desc_en": "State-machine AI and node-based systems",
      "desc_ko": "상태머신 AI·노드 기반 시스템",
-     "count": 4,
+     "count": 5,
      "seed_count": 1
     },
     {
@@ -764,7 +788,7 @@
      "title_ko": "Roblox · Luau",
      "desc_en": "DataStore, leaderboards and RemoteEvent security",
      "desc_ko": "DataStore·리더보드·RemoteEvent 보안",
-     "count": 3,
+     "count": 4,
      "seed_count": 1
     },
     {
@@ -812,7 +836,7 @@
    "desc_ko": "LLM(Claude·GPT·Gemini)과 함께 쓰는 기획/서사/밸런스 프롬프트. 변수만 바꿔 재사용.",
    "icon": "clipboard-list",
    "color": "#c084fc",
-   "count": 30,
+   "count": 31,
    "subcategories": [
     {
      "id": "gdd-coreloop",
@@ -871,7 +895,7 @@
      "title_ko": "플레이테스트 · 온보딩 · 운영",
      "desc_en": "5-minute tutorial scripts and turning feedback into tickets",
      "desc_ko": "튜토리얼 5분 스크립트, 피드백 티켓화",
-     "count": 5,
+     "count": 6,
      "seed_count": 2
     }
    ]
@@ -889,7 +913,7 @@
    "desc_ko": "BPM·조성·악기·구조·루프 규칙을 명시한 오디오 프롬프트. 보이스는 TTS 연기 디렉션 포함.",
    "icon": "music",
    "color": "#fbbf24",
-   "count": 30,
+   "count": 31,
    "subcategories": [
     {
      "id": "bgm-loop-theme",
@@ -950,6 +974,16 @@
      "desc_ko": "NPC 보이스 연기 디렉션",
      "count": 4,
      "seed_count": 1
+    },
+    {
+     "id": "interaction-sfx",
+     "slug": "interaction-sfx",
+     "title_en": "Interaction & Prop SFX",
+     "title_ko": "상호작용 · 오브젝트 SFX",
+     "desc_en": "Doors, gates, chests and levers",
+     "desc_ko": "문·철문·상자·레버 사운드",
+     "count": 1,
+     "seed_count": 0
     }
    ]
   },
@@ -1036,37 +1070,37 @@
    "id": "gpt-image-2",
    "label": "GPT Image 2 / 2.5",
    "badge": "GPT 이미지 2",
-   "count": 228
+   "count": 229
   },
   {
    "id": "flux",
    "label": "Flux 2",
    "badge": "Flux",
-   "count": 204
+   "count": 205
   },
   {
    "id": "nano-banana",
    "label": "Nano Banana Pro / 2.1",
    "badge": "Nano Banana",
-   "count": 203
+   "count": 204
   },
   {
    "id": "midjourney",
    "label": "Midjourney v7",
    "badge": "Midjourney",
-   "count": 155
+   "count": 156
   },
   {
    "id": "claude",
    "label": "Claude Opus 5.5 / Claude Code",
    "badge": "Claude",
-   "count": 60
+   "count": 63
   },
   {
    "id": "gpt-astra",
    "label": "GPT-6 Astra / GPT-6",
    "badge": "GPT-6",
-   "count": 60
+   "count": 63
   },
   {
    "id": "qwen-image",
@@ -1075,15 +1109,15 @@
    "count": 55
   },
   {
-   "id": "codex",
-   "label": "Codex",
-   "badge": "Codex",
-   "count": 30
-  },
-  {
    "id": "gemini",
    "label": "Gemini 3 Pro",
    "badge": "Gemini 3 Pro",
+   "count": 33
+  },
+  {
+   "id": "codex",
+   "label": "Codex",
+   "badge": "Codex",
    "count": 30
   },
   {
@@ -1096,7 +1130,7 @@
    "id": "elevenlabs-sfx",
    "label": "ElevenLabs SFX",
    "badge": "ElevenLabs SFX",
-   "count": 14
+   "count": 15
   },
   {
    "id": "udio",
@@ -34430,6 +34464,573 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-155",
+   "queue_status": "pending_external"
+  },
+  {
+   "id": "CODE-031",
+   "slug": "code-031",
+   "category": "game_code_shader",
+   "top": "code",
+   "top_ids": [
+    "code"
+   ],
+   "sub": "godot",
+   "subs": [
+    "godot"
+   ],
+   "sub_fallback": false,
+   "title_en": "Godot 4 Physics Interpolation — Smooth Camera Rig & Character Controller",
+   "title_ko": "Godot 4 물리 보간 — 부드러운 카메라 리그 & 캐릭터 컨트롤러",
+   "desc_en": "State-machine AI and node-based systems",
+   "desc_ko": "상태머신 AI·노드 기반 시스템",
+   "modality": "code",
+   "modality_label": {
+    "en": "Code",
+    "ko": "코드"
+   },
+   "media_type": "text_demo",
+   "model_badge": "Claude Opus 5.5",
+   "target_models": [
+    "Claude Opus 5.5",
+    "GPT-6",
+    "Gemini 3 Pro"
+   ],
+   "model_groups": [
+    "claude",
+    "gpt-astra",
+    "gemini"
+   ],
+   "art_style": "n/a",
+   "engine_hint": [
+    "Godot"
+   ],
+   "aspect_ratio": "n/a",
+   "suggested_resolution": "GDScript files (Godot 4.6+)",
+   "tags": [
+    "code",
+    "godot",
+    "gdscript",
+    "physics-interpolation",
+    "camera",
+    "character-controller"
+   ],
+   "negative_rules": [
+    "TODO",
+    "placeholder functions",
+    "Godot 3 syntax",
+    "yield",
+    "movement in _process",
+    "untyped GDScript",
+    "autoload singleton",
+    "camera jitter"
+   ],
+   "variables": [
+    "GAME_TITLE",
+    "GAME_TYPE",
+    "ENGINE_VERSION",
+    "TICK_RATE",
+    "WALK_SPEED",
+    "SPRINT_SPEED",
+    "CAMERA_DISTANCE",
+    "CAMERA_DAMPING",
+    "TELEPORT_KEY"
+   ],
+   "variable_defaults": {
+    "GAME_TITLE": "Hollow Lantern",
+    "GAME_TYPE": "third-person 3D exploration game",
+    "ENGINE_VERSION": "4.6",
+    "TICK_RATE": "60",
+    "WALK_SPEED": "4.2",
+    "SPRINT_SPEED": "7.0",
+    "CAMERA_DISTANCE": "4.5",
+    "CAMERA_DAMPING": "8.0",
+    "TELEPORT_KEY": "T"
+   },
+   "free_sample": false,
+   "price_tier": "single",
+   "price_usd": 3.99,
+   "pack_id": "pack_expansion_2026_12",
+   "pack_title_ko": "2026년 12월 확장 팩 (5종)",
+   "pack_title_en": "December 2026 Expansion Pack (5 prompts)",
+   "pack_price_usd": 12.99,
+   "pack_ids": [
+    "pack_expansion_2026_12",
+    "pack_expansion_v3_all"
+   ],
+   "mega_bundle_price_usd": 59.99,
+   "source_type": "original_upgraded",
+   "verified_date": "2026-12-25",
+   "prompt_words": 274,
+   "prompt_chars": 1980,
+   "prompt_locked": true,
+   "prompt_en": null,
+   "prompt_preview": "You are a senior Godot 4 GDScript engineer. Build a complete, drop-in physics-interpolated movement and camera setup for a [GAME_TYPE: third-person 3D exploration game] called [GAME_TITLE: Hollow…",
+   "image": null,
+   "image_original": null,
+   "image_w": null,
+   "image_h": null,
+   "image_bytes": null,
+   "notes_ko": "Godot 4 물리 보간을 켠 3인칭 컨트롤러와 감쇠 카메라 리그. 텔레포트 시 reset_physics_interpolation() 호출까지 포함.",
+   "v3": true,
+   "license_type": "Original",
+   "license_en": "Original template — fully re-authored by us from a public pattern. Commercial use allowed; don't resell the prompt text itself.",
+   "license_ko": "오리지널 템플릿 — 공개 패턴을 참고해 전면 새로 작성. 상업 이용 가능 (프롬프트 원문 재판매 제외)",
+   "source_url": null,
+   "source_repo": null,
+   "source_name": "Original template (re-authored)",
+   "inspired_url": "https://docs.godotengine.org/en/stable/tutorials/physics/interpolation/index.html",
+   "sample_queue_id": null,
+   "queue_status": "not_applicable_text_demo"
+  },
+  {
+   "id": "CODE-032",
+   "slug": "code-032",
+   "category": "game_code_shader",
+   "top": "code",
+   "top_ids": [
+    "code"
+   ],
+   "sub": "roblox-luau",
+   "subs": [
+    "roblox-luau"
+   ],
+   "sub_fallback": false,
+   "title_en": "Roblox Luau NPC Patrol & Chase — PathfindingService + Line-of-Sight",
+   "title_ko": "Roblox Luau NPC 순찰·추격 AI — PathfindingService + 시야 판정",
+   "desc_en": "DataStore, leaderboards and RemoteEvent security",
+   "desc_ko": "DataStore·리더보드·RemoteEvent 보안",
+   "modality": "code",
+   "modality_label": {
+    "en": "Code",
+    "ko": "코드"
+   },
+   "media_type": "text_demo",
+   "model_badge": "Claude Opus 5.5",
+   "target_models": [
+    "Claude Opus 5.5",
+    "GPT-6",
+    "Gemini 3 Pro"
+   ],
+   "model_groups": [
+    "claude",
+    "gpt-astra",
+    "gemini"
+   ],
+   "art_style": "n/a",
+   "engine_hint": [
+    "Roblox"
+   ],
+   "aspect_ratio": "n/a",
+   "suggested_resolution": "ModuleScript + Script (Luau)",
+   "tags": [
+    "code",
+    "roblox",
+    "luau",
+    "pathfinding",
+    "npc",
+    "ai"
+   ],
+   "negative_rules": [
+    "deprecated wait()",
+    "spawn()",
+    "Delayed",
+    "client-side pathfinding",
+    "infinite re-path loop",
+    "hard-coded part names",
+    "TODO",
+    "placeholder functions"
+   ],
+   "variables": [
+    "NPC_NAME",
+    "NPC_ROLE",
+    "SIGHT_RANGE",
+    "HEARING_RANGE",
+    "WALK_SPEED",
+    "CHASE_SPEED",
+    "ATTACK_RANGE",
+    "REPATH_INTERVAL",
+    "WATER_COST"
+   ],
+   "variable_defaults": {
+    "NPC_NAME": "NightGuard",
+    "NPC_ROLE": "museum night-guard robot",
+    "SIGHT_RANGE": "45",
+    "HEARING_RANGE": "20",
+    "WALK_SPEED": "12",
+    "CHASE_SPEED": "18",
+    "ATTACK_RANGE": "6",
+    "REPATH_INTERVAL": "0.5",
+    "WATER_COST": "20"
+   },
+   "free_sample": false,
+   "price_tier": "single",
+   "price_usd": 3.99,
+   "pack_id": "pack_expansion_2026_12",
+   "pack_title_ko": "2026년 12월 확장 팩 (5종)",
+   "pack_title_en": "December 2026 Expansion Pack (5 prompts)",
+   "pack_price_usd": 12.99,
+   "pack_ids": [
+    "pack_expansion_2026_12",
+    "pack_expansion_v3_all"
+   ],
+   "mega_bundle_price_usd": 59.99,
+   "source_type": "original_upgraded",
+   "verified_date": "2026-12-25",
+   "prompt_words": 255,
+   "prompt_chars": 1846,
+   "prompt_locked": true,
+   "prompt_en": null,
+   "prompt_preview": "You are a Roblox Luau gameplay engineer. Write a server-authoritative NPC brain for [NPC_NAME: NightGuard], a [NPC_ROLE: museum night-guard robot], as one ModuleScript plus one Script.\n\n1) States…",
+   "image": null,
+   "image_original": null,
+   "image_w": null,
+   "image_h": null,
+   "image_bytes": null,
+   "notes_ko": "서버 권위 Roblox NPC 순찰·추격 AI. PathfindingService·경로 차단 재계산·레이캐스트 시야/청각·RemoteEvent까지.",
+   "v3": true,
+   "license_type": "Original",
+   "license_en": "Original template — fully re-authored by us from a public pattern. Commercial use allowed; don't resell the prompt text itself.",
+   "license_ko": "오리지널 템플릿 — 공개 패턴을 참고해 전면 새로 작성. 상업 이용 가능 (프롬프트 원문 재판매 제외)",
+   "source_url": null,
+   "source_repo": null,
+   "source_name": "Original template (re-authored)",
+   "inspired_url": "https://create.roblox.com/docs/characters/pathfinding",
+   "sample_queue_id": null,
+   "queue_status": "not_applicable_text_demo"
+  },
+  {
+   "id": "AUD-031",
+   "slug": "aud-031",
+   "category": "audio_bgm_sfx",
+   "top": "audio",
+   "top_ids": [
+    "audio"
+   ],
+   "sub": "interaction-sfx",
+   "subs": [
+    "interaction-sfx"
+   ],
+   "sub_fallback": false,
+   "title_en": "Interactable Prop SFX Set — Door, Gate, Chest & Lever (12 One-Shots)",
+   "title_ko": "상호작용 오브젝트 SFX 세트 — 문·철문·상자·레버 (원샷 12종)",
+   "desc_en": "Doors, gates, chests and levers",
+   "desc_ko": "문·철문·상자·레버 사운드",
+   "modality": "audio",
+   "modality_label": {
+    "en": "Audio",
+    "ko": "오디오"
+   },
+   "media_type": "text_demo",
+   "model_badge": "ElevenLabs SFX",
+   "target_models": [
+    "ElevenLabs SFX v3",
+    "ElevenLabs SFX v2"
+   ],
+   "model_groups": [
+    "elevenlabs-sfx"
+   ],
+   "art_style": "n/a",
+   "engine_hint": [
+    "Unity",
+    "Godot",
+    "Unreal",
+    "Web"
+   ],
+   "aspect_ratio": "n/a",
+   "suggested_resolution": "12 WAV one-shots, 48 kHz (4 props × 3 variations)",
+   "tags": [
+    "audio",
+    "sfx",
+    "interaction",
+    "door",
+    "chest",
+    "lever"
+   ],
+   "negative_rules": [
+    "music",
+    "vocals",
+    "speech",
+    "long reverb tail",
+    "clipping",
+    "ambient bed",
+    "multiple sequential events in one clip",
+    "pitch drift between variations"
+   ],
+   "variables": [
+    "MATERIAL_THEME",
+    "ROOM_ACOUSTIC",
+    "VARIATION_COUNT",
+    "LOUDNESS_LUFS",
+    "PROMPT_INFLUENCE"
+   ],
+   "variable_defaults": {
+    "MATERIAL_THEME": "weathered dark-fantasy stone-and-oak dungeon",
+    "ROOM_ACOUSTIC": "small stone room, close and dry",
+    "VARIATION_COUNT": "3",
+    "LOUDNESS_LUFS": "-16",
+    "PROMPT_INFLUENCE": "0.35"
+   },
+   "free_sample": false,
+   "price_tier": "single",
+   "price_usd": 3.99,
+   "pack_id": "pack_expansion_2026_12",
+   "pack_title_ko": "2026년 12월 확장 팩 (5종)",
+   "pack_title_en": "December 2026 Expansion Pack (5 prompts)",
+   "pack_price_usd": 12.99,
+   "pack_ids": [
+    "pack_expansion_2026_12",
+    "pack_expansion_v3_all"
+   ],
+   "mega_bundle_price_usd": 59.99,
+   "source_type": "original_upgraded",
+   "verified_date": "2026-12-25",
+   "prompt_words": 222,
+   "prompt_chars": 1437,
+   "prompt_locked": true,
+   "prompt_en": null,
+   "prompt_preview": "You are a game audio designer generating one-shot sound effects with ElevenLabs Sound Effects (model `eleven_text_to_sound_v3`). Build a cohesive set for a [MATERIAL_THEME: weathered dark-fantasy…",
+   "image": null,
+   "image_original": null,
+   "image_w": null,
+   "image_h": null,
+   "image_bytes": null,
+   "notes_ko": "문·철문·상자·레버 상호작용 원샷 12종(4종×3변형). -16 LUFS 정규화·48 kHz WAV 내보내기 포함.",
+   "v3": true,
+   "license_type": "Original",
+   "license_en": "Original template — fully re-authored by us from a public pattern. Commercial use allowed; don't resell the prompt text itself.",
+   "license_ko": "오리지널 템플릿 — 공개 패턴을 참고해 전면 새로 작성. 상업 이용 가능 (프롬프트 원문 재판매 제외)",
+   "source_url": null,
+   "source_repo": null,
+   "source_name": "Original template (re-authored)",
+   "inspired_url": "https://elevenlabs.io/docs/overview/capabilities/sound-effects",
+   "sample_queue_id": null,
+   "queue_status": "not_applicable_text_demo"
+  },
+  {
+   "id": "DES-031",
+   "slug": "des-031",
+   "category": "design_narrative",
+   "top": "design",
+   "top_ids": [
+    "design"
+   ],
+   "sub": "playtest-liveops",
+   "subs": [
+    "playtest-liveops"
+   ],
+   "sub_fallback": false,
+   "title_en": "Steam Next Fest Demo Launch Checklist — 6-Week Workback Plan",
+   "title_ko": "스팀 넥스트 페스트 데모 출시 체크리스트 — 6주 역산 계획",
+   "desc_en": "5-minute tutorial scripts and turning feedback into tickets",
+   "desc_ko": "튜토리얼 5분 스크립트, 피드백 티켓화",
+   "modality": "text",
+   "modality_label": {
+    "en": "Text",
+    "ko": "텍스트"
+   },
+   "media_type": "text_demo",
+   "model_badge": "Claude Opus 5.5",
+   "target_models": [
+    "Claude Opus 5.5",
+    "GPT-6",
+    "Gemini 3 Pro"
+   ],
+   "model_groups": [
+    "claude",
+    "gpt-astra",
+    "gemini"
+   ],
+   "art_style": "n/a",
+   "engine_hint": [],
+   "aspect_ratio": "n/a",
+   "suggested_resolution": "n/a (text, Markdown table)",
+   "tags": [
+    "design",
+    "steam",
+    "next-fest",
+    "demo",
+    "launch",
+    "checklist"
+   ],
+   "negative_rules": [
+    "vague tasks",
+    "tasks without owner",
+    "total hours above cap",
+    "invented Steam deadlines",
+    "no measurable done-when",
+    "wall of text"
+   ],
+   "variables": [
+    "GAME_TITLE",
+    "GENRE",
+    "RELEASE_WINDOW",
+    "NEXT_FEST_EDITION",
+    "DEMO_LENGTH_MIN",
+    "TEAM_SIZE",
+    "WISHLIST_GOAL",
+    "HOUR_CAP"
+   ],
+   "variable_defaults": {
+    "GAME_TITLE": "Hollow Lantern",
+    "GENRE": "cozy 3D platformer",
+    "RELEASE_WINDOW": "Q3 2027",
+    "NEXT_FEST_EDITION": "June 2027",
+    "DEMO_LENGTH_MIN": "25",
+    "TEAM_SIZE": "solo",
+    "WISHLIST_GOAL": "7,000",
+    "HOUR_CAP": "60"
+   },
+   "free_sample": false,
+   "price_tier": "single",
+   "price_usd": 3.99,
+   "pack_id": "pack_expansion_2026_12",
+   "pack_title_ko": "2026년 12월 확장 팩 (5종)",
+   "pack_title_en": "December 2026 Expansion Pack (5 prompts)",
+   "pack_price_usd": 12.99,
+   "pack_ids": [
+    "pack_expansion_2026_12",
+    "pack_expansion_v3_all"
+   ],
+   "mega_bundle_price_usd": 59.99,
+   "source_type": "original_upgraded",
+   "verified_date": "2026-12-25",
+   "prompt_words": 274,
+   "prompt_chars": 1776,
+   "prompt_locked": true,
+   "prompt_en": null,
+   "prompt_preview": "You are a launch producer for an indie game called [GAME_TITLE: Hollow Lantern], a [GENRE: cozy 3D platformer] planned for [RELEASE_WINDOW: Q3 2027]. Build a 6-week workback plan that finishes 3…",
+   "image": null,
+   "image_original": null,
+   "image_w": null,
+   "image_h": null,
+   "image_bytes": null,
+   "notes_ko": "스팀 넥스트 페스트 데모 6주 역산 작업표. 스토어·데모 빌드·업로드 예행·프레스·페스트 주간·후속까지 시간 상한 포함.",
+   "v3": true,
+   "license_type": "Original",
+   "license_en": "Original template — fully re-authored by us from a public pattern. Commercial use allowed; don't resell the prompt text itself.",
+   "license_ko": "오리지널 템플릿 — 공개 패턴을 참고해 전면 새로 작성. 상업 이용 가능 (프롬프트 원문 재판매 제외)",
+   "source_url": null,
+   "source_repo": null,
+   "source_name": "Original template (re-authored)",
+   "inspired_url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest",
+   "sample_queue_id": null,
+   "queue_status": "not_applicable_text_demo"
+  },
+  {
+   "id": "ENV-036",
+   "slug": "env-036",
+   "category": "environment_tileset",
+   "top": "world",
+   "top_ids": [
+    "world"
+   ],
+   "sub": "seamless-tilesets",
+   "subs": [
+    "seamless-tilesets"
+   ],
+   "sub_fallback": false,
+   "title_en": "Pixel-Art Water Autotile Kit — 47-Tile Blob Set + Shoreline Variants",
+   "title_ko": "픽셀 아트 물 오토타일 키트 — 47타일 블롭 세트 + 해안선 변형",
+   "desc_en": "32px tile atlases and biome-by-biome tiles",
+   "desc_ko": "32px 타일 아틀라스, 바이옴별 타일",
+   "modality": "image",
+   "modality_label": {
+    "en": "Image",
+    "ko": "이미지"
+   },
+   "media_type": "image",
+   "model_badge": "GPT Image 2",
+   "target_models": [
+    "GPT Image 2",
+    "Flux 2",
+    "Nano Banana Pro",
+    "Midjourney v7"
+   ],
+   "model_groups": [
+    "gpt-image-2",
+    "flux",
+    "nano-banana",
+    "midjourney"
+   ],
+   "art_style": "pixel",
+   "engine_hint": [
+    "Godot",
+    "Unity",
+    "Web",
+    "Roblox"
+   ],
+   "aspect_ratio": "4:3",
+   "suggested_resolution": "1536x1024 (4:3, 8x6 grid)",
+   "tags": [
+    "image",
+    "world",
+    "pixel-art",
+    "water",
+    "autotile",
+    "tileset",
+    "4:3"
+   ],
+   "negative_rules": [
+    "text",
+    "numbers",
+    "labels",
+    "UI",
+    "characters",
+    "anti-aliased blur",
+    "3D render",
+    "watermark",
+    "inconsistent palette",
+    "different pixel density between tiles",
+    "perspective change"
+   ],
+   "variables": [
+    "TILE_SIZE",
+    "GRID_LAYOUT",
+    "PALETTE",
+    "SHORE_STYLE",
+    "BACKGROUND"
+   ],
+   "variable_defaults": {
+    "TILE_SIZE": "16",
+    "GRID_LAYOUT": "8 x 6",
+    "PALETTE": "8 colours — deep teal #0B3B4C, mid teal #16697A, light cyan #4FB3BF, foam white #EAF6F6, sand #D9C27A, wet sand #A98F55, dark rock #3D4A52, grass #4C7A46",
+    "SHORE_STYLE": "sandy shoreline on top and left edges, rock edge on bottom and right",
+    "BACKGROUND": "flat neutral dark grey #1A1D22"
+   },
+   "free_sample": false,
+   "price_tier": "single",
+   "price_usd": 3.99,
+   "pack_id": "pack_expansion_2026_12",
+   "pack_title_ko": "2026년 12월 확장 팩 (5종)",
+   "pack_title_en": "December 2026 Expansion Pack (5 prompts)",
+   "pack_price_usd": 12.99,
+   "pack_ids": [
+    "pack_expansion_2026_12",
+    "pack_expansion_v3_all"
+   ],
+   "mega_bundle_price_usd": 59.99,
+   "source_type": "original_upgraded",
+   "verified_date": "2026-12-25",
+   "prompt_words": 192,
+   "prompt_chars": 1188,
+   "prompt_locked": true,
+   "prompt_en": null,
+   "prompt_preview": "Top-down 2D game tileset reference sheet for a 47-tile blob-style water automap, drawn as crisp pixel art at [TILE_SIZE: 16]x[TILE_SIZE: 16] pixels per tile, arranged on a neat [GRID_LAYOUT: 8 x…",
+   "image": null,
+   "image_original": null,
+   "image_w": null,
+   "image_h": null,
+   "image_bytes": null,
+   "notes_ko": "47타일 블롭 물 오토타일 키트(해안선 변형). 팔레트·광원·픽셀 밀도·코너 규칙을 고정. 결과 이미지는 아직 생성 전(대기).",
+   "v3": true,
+   "license_type": "Original",
+   "license_en": "Original template — fully re-authored by us from a public pattern. Commercial use allowed; don't resell the prompt text itself.",
+   "license_ko": "오리지널 템플릿 — 공개 패턴을 참고해 전면 새로 작성. 상업 이용 가능 (프롬프트 원문 재판매 제외)",
+   "source_url": null,
+   "source_repo": null,
+   "source_name": "Original template (re-authored)",
+   "inspired_url": "https://docs.godotengine.org/en/stable/tutorials/2d/using_tilesets.html",
+   "sample_queue_id": null,
    "queue_status": "pending_external"
   }
  ]
