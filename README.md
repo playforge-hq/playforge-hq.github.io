@@ -1,20 +1,23 @@
-# PlayForge (v10) — AI Game Creation Hub & Game-Dev Prompt Store
+# PlayForge (v12) — AI Game Creation Hub & Game-Dev Prompt Store
 
 **Live:** https://playforge-hq.github.io/ · **Repo:** https://github.com/playforge-hq/playforge-hq.github.io
 
+> **995 expansion + Storefront (2026-12-27 HST):** the hub now carries **995 verified items** — 647 catalog entries (505 AI indie games · 142 resources) + 323 prompts (61 subcategories) + 25 Pro Guides — plus a new **#storefront** section that wires all **7 Payhip packs** (HUD Complete $17.99 · Godot 4 HUD Theme Pack $7.99 · Game UI & HUD Starter Kit $12 · AI prompt packs $0 / $9 / $19 / $39) and both **itch.io free starters** ($0). See “v12” below; older changelog sections quoting 953 / 494 / 318 / 116 / 60 describe the site before this date.
+
 > **Payment notice update (2026-12-25):** Payhip checkout is now live — Stripe live checkout, card + Google Pay (verified on https://payhip.com/PlayForgeHQ). The site now reads `Payhip Stripe live checkout · card + Google Pay`; the production notice and both the EN/KO prompt-drawer copy were updated on this date. Earlier changelog entries below that quote the previous “Stripe payout activation pending” notice describe the site before this date.
 
-“Build Games with AI. Ship Faster.” A static, pro studio site in one folder — **953 verified items**:
-**494 AI Indie Games & Demos** (AI-native / AI-disclosed, across Steam · itch.io · Mobile · Roblox · Browser · YouTube),
-a **Prompt Store** of **318 game-dev prompts** across **10 top × 6 sub = 60 categories** with **128 real result renders** and 10 free samples that copy in one click,
+“Build Games with AI. Ship Faster.” A static, pro studio site in one folder — **995 verified items**:
+**505 AI Indie Games & Demos** (AI-native / AI-disclosed, across Steam · itch.io · Mobile · Roblox · Browser · YouTube),
+a **Prompt Store** of **323 game-dev prompts** across **10 top categories · 61 subcategories** with **128 real result renders** and 10 free samples that copy in one click,
 **25 deep Pro Guides** (155 steps · 33 copyable prompt templates · 86 pitfalls · 86 source links all HTTP 200) in five tracks A–E,
-and **116 Build Your Own resources** — AI game platforms 14, dev toolkits 68 (incl. 52 advanced open-source MCP servers / agent stacks / art pipelines), asset stores 18, YouTube creators 16.
+and **142 Build Your Own resources** — AI game platforms 14, dev toolkits 79 (incl. 52 advanced open-source MCP servers / agent stacks / art pipelines), asset stores 29, YouTube creators 20.
 
 - `index.html` — single-page app (no build step); deep-navy header, **original 06a6943 key-art hero** (wireframe-anvil banner `assets/playforge-hero-banner.webp` + scrim + grid, `Build Games with AI. Ship Faster.`, hero search, `Open Prompt Store →` / `Explore 494 AI Games →` / `Build your own →`), 5-cell dynamic KPI strip, 4 mega tabs, OG/Twitter meta, `assets/pf-icon-v9-64.png` favicon
 - `css/styles.css` — 06a6943 dark-navy/cyan hero + v5–v7 white & blue directory (white `#FFFFFF` · ice `#F4F7FC`/`#EEF4FF` · royal blue `#2563EB` · deep navy `#0B1221`); 4 mega tabs · 5 KPI cells · Pro Guides · Payhip pack cards; local OFL fonts via `@font-face` (Chakra Petch · Inter · JetBrains Mono); zero external requests
 - `js/app.js` — **four mega tabs** (AI Indie Games · Prompt Store · **Pro Guides** · Build Your Own), search, platform/pricing/tag filters, sort, grid/compact view, `Load 36 more`, favourites (`localStorage`), detail drawer (platform badge + AI disclosure excerpt), **Prompt Store** (category drill-down, filters, model dropdown, prompt drawer, 1-click copy for free samples), **Pro Guides** (A–E category chips, level chips, search, step-by-step accordion, prompt-template copy buttons, verified source links with HTTP 200 badges), EN/KO toggle (default EN), brand constant `BRAND`, hero/KPI numbers computed live from JSON
-- `data/catalog.json` — 610 items: 494 AI games + 116 resources (`meta.platform_counts`, `meta.v7`)
-- `data/prompts.json` — 318 prompts (105 v2 + 213 v3 originals; balanced 30–35 per category; 128 images; 10 free samples; 308 paid prompts locked — `prompt_en: null`, only a ≤240-char preview ships)
+- `data/catalog.json` — 647 items: 505 AI games + 142 resources (`meta.platform_counts`, `meta.v7`, `meta.v12`)
+- `data/prompts.json` — 323 prompts (105 v2 + 213 v3 + 5 Dec-25 originals; 10 top categories · 61 subcategories; 128 images; 10 free samples; 313 paid prompts locked — `prompt_en: null`, only a ≤240-char preview ships)
+- `assets/sf-*.webp` — 9 local storefront covers (1280×720 for the 7 Payhip packs, 1008×800 for the 2 itch.io free starters), converted from the existing official covers (no generation). `#storefront` in `index.html` + `.sf-*` block in `css/styles.css` + `sf.*` / `strip.*` keys in `js/app.js` (EN + KO)
 - `data/guides.json` — 25 Pro Guides from `playforge_pro_library/guides_pro.json` (A–E categories, 155 steps, 33 prompt templates, 86 pitfalls, 86 facts, 86 unique sources)
 - `assets/prompt-samples/*.webp` (73 v6) + `assets/prompts/*.webp` (49 v7) — web-optimised result renders (max 1024px, q=86)
 - `assets/pf-icon-v9.png` (1024², transparent corners) + `pf-icon-v9-{512,180,64,32}.png` + `pf-icon-v9.webp` — the PlayForge v9 icon: bright royal-blue → cyan gradient rounded square, bold white geometric anvil silhouette + one small diamond spark (no play button, no text, no ornament) — header/footer/drawer logo, PNG favicon (`pf-icon-v9-64.png`), apple-touch (`pf-icon-v9-180.png`), OG mark and 512 Payhip profile. Legacy `playforge-logo.svg`, `playforge-logo-512.png`, `favicon.svg` stay in the folder unreferenced; the v8 crest files were removed
@@ -55,13 +58,26 @@ and **116 Build Your Own resources** — AI game platforms 14, dev toolkits 68 (
 
 | Shelf | Entries | What it is |
 |---|---|---|
-| **AI Indie Games & Demos** (`ai_games`) — default tab | **494** | Steam 248 · itch.io 199 · Browser 20 · Mobile 12 · Roblox 10 · YouTube 5. Every entry is AI-native or AI-disclosed; disclosure excerpts preserved |
+| **AI Indie Games & Demos** (`ai_games`) — default tab | **505** | Steam 250 · itch.io 208 · Browser 20 · Mobile 12 · Roblox 10 · YouTube 5. Every entry is AI-native or AI-disclosed; disclosure excerpts preserved |
 | AI Game Platforms (`ai_platforms`) | 14 | 01 · Make it — prompt-to-game tools, AI asset generators, platform rules |
-| Dev Toolkits & Hubs (`tools`) | 68 | 02 · Build it — 16 v6 tools + 52 advanced open-source MCP servers, agent stacks, ComfyUI/pixel/3D/audio pipelines |
-| Asset Stores & Packs (`assets`) | 18 | 03 · Dress it — marketplaces and free packs |
-| YouTube Creators (`creators`) | 16 | 04 · Learn it — game-dev, engine, 3D and AI channels |
-| **Prompt Store** — mega tab 02 | **318** | 60 categories (10 top × 6 sub) · 128 result images · 10 free samples · 308 paid singles ($2.99 / $3.99 / $4.99) · v3 expansion packs planned |
+| Dev Toolkits & Hubs (`tools`) | 79 | 02 · Build it — 16 v6 tools + 52 advanced open-source MCP servers, agent stacks, ComfyUI/pixel/3D/audio pipelines + 11 Dec-25 additions |
+| Asset Stores & Packs (`assets`) | 29 | 03 · Dress it — marketplaces and free packs |
+| YouTube Creators (`creators`) | 20 | 04 · Learn it — game-dev, engine, 3D and AI channels |
+| **Prompt Store** — mega tab 02 | **323** | 61 subcategories (10 top categories; audio adds `interaction-sfx`) · 128 result images · 10 free samples · 313 paid singles ($2.99 / $3.99 / $4.99) · planned packs incl. `pack_expansion_2026_12` (5 prompts) |
 | **Pro Guides** — mega tab 03 | **25** | 5 tracks A–E · 155 steps · 33 prompt templates · 86 pitfalls · 88 measured facts · 86 verified sources |
+| **Storefront** (`#storefront`) | **7 Payhip + 2 itch.io** | HUD Complete $17.99 · Godot 4 HUD Theme Pack v1.2 $7.99 (launch) · Game UI & HUD Starter Kit $12 · AI prompt packs $0 / $9 / $19 / $39 · itch.io free: Cozy Fantasy Free Lite v1.2, Free Sample 10 |
+
+### v12 — 995 expansion + Storefront (2026-12-27 HST, $0, `images` calls: 0)
+
+- **42 staged items merged** (`scripts/merge_batch_995.py`, idempotent, backups `data/catalog.pre-995.backup.json` · `data/prompts.pre-995.backup.json`): 23 from `data/research-batch-2026-12-25.json` + 19 from `data/sales-muse-batch-2026-12-25.json` (normalized from the sales-muse list, re-verified HTTP 200 on 2026-12-27 HST).
+  - catalog **610 → 647**: ai_games 494 → **505** (Steam +2 · itch.io +9) · tools 68 → **79** · assets 18 → **29** · creators 16 → **20** · ai_platforms 14 → resources 116 → **142**.
+  - prompts **318 → 323**: `CODE-031` (Godot 4 physics interpolation), `CODE-032` (Roblox Luau NPC pathfinding), `AUD-031` (interactable prop SFX — new subcategory **audio/interaction-sfx**), `DES-031` (Steam Next Fest workback plan), `ENV-036` (water autotile kit; render queued). All re-authored originals (`source_type: original_upgraded`, `inspired_url` = public reference), locked, single $3.99, planned pack `pack_expansion_2026_12` — no Payhip link. Subcategories 60 → **61**.
+  - guides 25 (unchanged). **Verified total = 647 + 323 + 25 = 995.**
+  - Sales-muse prompt-idea repos/pack (Game-Prompt-Codex, Learning-Games-prompts, make-it-a-game, roblox-dev-skills, japanmountainfuji Prompt Pack) are third-party reference material → indexed as Resources (tools/assets), not as PlayForge prompts (0 paid prompt bodies copied).
+- **Storefront funnel** — new `#storefront` section between the slim studio strip and Build Your Own: 3 featured HUD cards (HUD Complete Bundle $17.99 / list $21.99 · Godot 4 HUD Theme Pack v1.2 $7.99 / list $9.99 launch · Game UI & HUD Starter Kit $12.00), 4 AI prompt pack cards ($9 / $19 / $39 / $0), then a navy itch.io panel with both $0 starters (Cozy Fantasy Free Lite v1.2 · Free Sample 10) and closing CTAs to payhip.com/PlayForgeHQ and playforgehq.itch.io. Subtle top strip above the hero + nav `Storefront` link + footer link.
+- **AI keywording** — Prompt Store pack cards and prompt-drawer pack names now say `AI` (e.g. `AI Game-Art Starter — VFX & Characters`, `Complete AI Game-Dev Mega-Pack`, `PlayForge AI Game-Dev Prompt Packs on Payhip`); storefront kickers use `AI Game-Dev · …`.
+- **Copy/counters** — 995 · 505 · 323 · 142 · 61 in index.html meta/OG/Twitter, hero, KPI, mega tabs, Prompt Store banner/notice, footer, EN + KO i18n, `links/index.html` (Hub card + Payhip 7-pack store card + new itch.io free card). Verification date copy → Dec 25, 2026.
+- **Tests**: `scripts/smoke_995.py` **58/58 PASS** (local) · `scripts/live_995_check.py` (live) · `scripts/live_pay_notice_check.py --local` 28/28 · `scripts/smoke_batch12.py` 25/25.
 
 ### Rebuild / verify locally
 
@@ -75,6 +91,10 @@ python3 scripts/smoke_v9.py           # Playwright smoke → data/test-results-v
 python3 scripts/fetch_game_thumbs.py collect|validate|report|apply   # v10 official thumbnails (resumable cache in /workspace/tmp/pfthumbs)
 python3 scripts/render_v10_promo.py   # v10 promo banners → assets/promo-*.webp
 python3 scripts/smoke_v10.py          # Playwright smoke → data/test-results-v10.json (23/23)
+python3 scripts/merge_batch_995.py    # 995 expansion: 42 staged items → catalog 647 · prompts 323
+python3 scripts/smoke_995.py          # Playwright smoke → screenshots/local-995-report.json (58/58)
+python3 scripts/live_pay_notice_check.py --local   # payment wording (28/28)
+python3 scripts/live_995_check.py     # live checks → screenshots/live-995-report.json + 01/02/03-live-*.png
 ```
 
 `merge_v7.py` reads only the research folder (`projects/ai-game-atlas-research/playforge_pro_library/` and `prompts/expansion_v3/`), writes once to `scripts/catalog.v6.backup.json` + `data/prompts.v6.backup.json`, then rebuilds deterministically (re-running changes 0 bytes). It never calls the `images` CLI.
