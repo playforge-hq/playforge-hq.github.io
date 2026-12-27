@@ -1425,3 +1425,148 @@ h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.015em; }
   border-radius: 50%; object-fit: cover; display: block; padding: 0;
   box-shadow: 0 0 0 4px rgba(125, 211, 252, .40), 0 22px 36px -18px rgba(2, 6, 23, .88);
 }
+
+/* ══════════════════════════════════════════════════════════════
+   v12 — Storefront (7 Payhip packs + 2 itch.io free starters) · top strip
+         clean token gradients only — no decorative shapes
+   ══════════════════════════════════════════════════════════════ */
+
+/* ── Top storefront strip (subtle, above the hero) ── */
+.sf-strip {
+  background: linear-gradient(90deg, #050B18 0%, #0A1A3C 52%, #0B3B5E 100%);
+  border-bottom: 1px solid rgba(56, 189, 248, .22);
+  color: #CBD5E1;
+}
+.sf-strip-inner { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; padding-top: 9px; padding-bottom: 9px; }
+.sf-strip-badge {
+  font-family: var(--font-display); font-size: 10px; font-weight: 700; letter-spacing: .14em;
+  color: #67E8F9; background: rgba(6, 182, 212, .14); border: 1px solid rgba(103, 232, 249, .45);
+  padding: 3px 8px; border-radius: 6px; line-height: 1.3;
+}
+.sf-strip-text { font-size: 12.5px; line-height: 1.45; color: #CBD5E1; }
+.sf-strip-link {
+  margin-left: auto; font-family: var(--font-display); font-size: 12.5px; font-weight: 700;
+  letter-spacing: .03em; color: #67E8F9; white-space: nowrap;
+}
+.sf-strip-link:hover { color: #fff; text-decoration: underline; }
+
+/* ── Storefront section ── */
+.sf-section { background: linear-gradient(180deg, #F7FAFF 0%, #FFFFFF 46%); border-top: 1px solid var(--line-soft); }
+.sf-head { max-width: none; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; }
+.sf-head > div { max-width: 720px; min-width: 0; }
+.sf-trust { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.sf-trust li {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-display); font-size: 12px; font-weight: 600; letter-spacing: .02em;
+  color: #1E3A8A; background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 999px; padding: 6px 12px; white-space: nowrap;
+}
+.sf-trust li::before { content: "✓"; color: var(--blue); font-weight: 700; }
+
+/* ── Cards ── */
+.sf-card {
+  position: relative; display: flex; flex-direction: column; min-width: 0; word-break: keep-all;
+  background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+  text-decoration: none; color: var(--ink); box-shadow: var(--shadow-sm);
+  transition: transform .18s, border-color .18s, box-shadow .18s;
+}
+.sf-card:hover { transform: translateY(-3px); border-color: #60A5FA; box-shadow: 0 24px 50px -26px rgba(37, 99, 235, .5), 0 6px 16px rgba(8, 16, 34, .06); }
+.sf-cover { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: linear-gradient(135deg, #081226 0%, #0F2557 55%, #123B7A 100%); }
+.sf-cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s cubic-bezier(.2, .7, .2, 1); }
+.sf-card:hover .sf-cover img { transform: scale(1.035); }
+.sf-body { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; flex: 1; min-width: 0; }
+.sf-kicker { font-family: var(--font-display); font-size: 10.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); }
+.sf-name { font-family: var(--font-display); font-weight: 700; font-size: 18px; letter-spacing: -.015em; line-height: 1.22; color: var(--ink); }
+.sf-desc { font-size: 13.5px; line-height: 1.55; color: var(--slate); flex: 1; }
+.sf-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin-top: 8px; padding-top: 10px; border-top: 1px solid var(--line-soft); }
+.sf-price { font-family: var(--font-display); font-weight: 700; font-size: 22px; letter-spacing: -.02em; color: var(--ink); white-space: nowrap; }
+.sf-price s { font-size: 12.5px; font-weight: 600; color: var(--muted); margin-left: 4px; letter-spacing: 0; }
+.sf-price-free { color: #059669; }
+.sf-launch { font-size: 11px; font-weight: 700; color: #92400E; background: #FFFBEB; border: 1px solid #FDE68A; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+.sf-cta { margin-left: auto; font-family: var(--font-display); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; color: var(--blue); white-space: nowrap; }
+.sf-card:hover .sf-cta { color: var(--blue-d); }
+
+/* Featured row: HUD Complete bundle + Godot 4 HUD + UI & HUD Starter Kit (3 × 16:9 cards) */
+.sf-featured { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+.sf-hero { border-color: #BFDBFE; box-shadow: 0 20px 44px -30px rgba(37, 99, 235, .5), var(--shadow-sm); }
+.sf-hero .sf-name { font-size: clamp(20px, 1.9vw, 24px); }
+.sf-hero .sf-kicker { color: #1D4ED8; }
+
+/* Prompt packs grid (4) */
+.sf-packs-head { display: flex; align-items: center; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap; margin: 30px 0 12px; }
+.sf-packs-title { font-family: var(--font-display); font-weight: 700; font-size: 18px; letter-spacing: -.01em; color: var(--ink); }
+.sf-more { font-family: var(--font-display); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; color: var(--blue); white-space: nowrap; }
+.sf-more:hover { text-decoration: underline; }
+.sf-more-light { color: #67E8F9; }
+.sf-more-light:hover { color: #fff; }
+.sf-pack-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.sf-pack .sf-name { font-size: 16px; }
+.sf-pack .sf-desc { font-size: 12.5px; line-height: 1.5; }
+.sf-pack .sf-price { font-size: 19px; }
+.sf-pack.is-free { border-color: #A7F3D0; }
+.sf-pack.is-free .sf-cta { color: #059669; }
+
+/* itch.io free starters panel (navy gradient, no decoration) */
+.sf-itch {
+  margin-top: 26px; padding: 22px; border-radius: 22px; color: #E2E8F0;
+  background: linear-gradient(120deg, #050B18 0%, #0A1A3C 46%, #0E3A78 82%, #0B6E8A 132%);
+  border: 1px solid rgba(56, 189, 248, .26); box-shadow: 0 30px 60px -36px rgba(11, 18, 33, .7);
+}
+.sf-itch-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px 20px; flex-wrap: wrap; margin-bottom: 16px; }
+.sf-itch-head > div { min-width: 0; }
+.sf-itch-badge {
+  display: inline-flex; font-family: var(--font-display); font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: #A5F3FC; background: rgba(6, 182, 212, .14); border: 1px solid rgba(103, 232, 249, .42);
+  padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+}
+.sf-itch h3 { color: #fff; font-family: var(--font-display); font-size: clamp(20px, 2.2vw, 26px); letter-spacing: -.02em; }
+.sf-itch-head p { margin-top: 6px; color: #B6C6E2; font-size: 13.5px; }
+.sf-itch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.sf-itch-card {
+  display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr); gap: 0; align-items: start; padding: 14px;
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(125, 211, 252, .24);
+  box-shadow: none; color: #E2E8F0; border-radius: 16px;
+}
+.sf-itch-card:hover { border-color: rgba(103, 232, 249, .6); box-shadow: 0 22px 44px -26px rgba(6, 182, 212, .7); }
+.sf-itch-card .sf-cover { width: 100%; height: auto; aspect-ratio: 1260 / 1000; border-radius: 12px; align-self: start; }
+.sf-itch-card .sf-body { padding: 4px 4px 4px 16px; }
+.sf-itch-card .sf-kicker { color: #67E8F9; }
+.sf-itch-card .sf-name { color: #fff; font-size: 17px; }
+.sf-itch-card .sf-desc { color: #B6C6E2; font-size: 12.5px; line-height: 1.5; }
+.sf-itch-card .sf-foot { border-top-color: rgba(125, 211, 252, .18); }
+.sf-itch-card .sf-cta { color: #67E8F9; }
+.sf-itch-card:hover .sf-cta { color: #A5F3FC; }
+.sf-itch-card .sf-price-free { color: #6EE7B7; }
+
+/* Closing row */
+.sf-outro { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 22px; }
+.sf-outro-note { font-size: 12.5px; color: var(--muted); }
+
+/* Header nav breathing room now that Storefront is the 6th link */
+.site-nav a { white-space: nowrap; }
+@media (max-width: 1120px) {
+  .header-inner { gap: 12px; }
+  .site-nav { gap: 12px; margin-left: 0; }
+  .site-nav a { font-size: 12px; letter-spacing: .01em; }
+}
+
+/* Storefront responsive */
+@media (max-width: 1080px) {
+  .sf-featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sf-featured .sf-hero { grid-column: 1 / -1; }
+  .sf-pack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sf-itch-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .sf-itch { padding: 16px; border-radius: 18px; }
+  .sf-itch-card { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); }
+  .sf-strip-badge { display: none; }
+  .sf-strip-text { font-size: 12px; }
+  .sf-strip-link { margin-left: 0; }
+}
+@media (max-width: 620px) {
+  .sf-featured { grid-template-columns: 1fr; }
+  .sf-pack-grid { grid-template-columns: 1fr; }
+  .sf-itch-card { grid-template-columns: 1fr; }
+  .sf-itch-card .sf-body { padding: 12px 4px 4px; }
+  .sf-trust li { white-space: normal; }
+}
