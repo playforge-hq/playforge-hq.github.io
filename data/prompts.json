@@ -3,11 +3,11 @@
   "title_en": "Game Prompt Store — 323 prompts across 61 categories",
   "title_ko": "게임 프롬프트 스토어 — 61개 카테고리 323종",
   "verified_date": "2026-12-25",
-  "synced_at": "2026-12-27T18:30:00Z",
+  "synced_at": "2026-12-27T20:38:24Z",
   "total": 323,
   "free_count": 10,
   "single_count": 313,
-  "image_count": 128,
+  "image_count": 138,
   "top_count": 10,
   "category_count": 61,
   "price_range_usd": [
@@ -69,7 +69,7 @@
    "IMAGE_GEN_QUEUE.json",
    "IMAGE_GEN_QUEUE_V2.json",
    "expansion_v3/new_prompts_v3.json",
-   "expansion_v3/samples/*.png (55 → webp)"
+   "expansion_v3/samples/*.png (65 → webp)"
   ],
   "packs": {
    "pack_vfx_starter": {
@@ -230,13 +230,13 @@
    "total": 318,
    "added": 213,
    "v6_total": 105,
-   "images_total": 128,
+   "images_total": 138,
    "images_v6": 73,
-   "images_v3": 55,
+   "images_v3": 65,
    "image_queue_v3": {
     "total_visual": 155,
-    "done": 55,
-    "pending_external": 100
+    "done": 65,
+    "pending_external": 90
    },
    "top_balance": {
     "vfx": 32,
@@ -264,7 +264,7 @@
    },
    "paid_bodies_shipped": 0
   },
-  "v7_data_hash": "9e68fc2daedd6eba",
+  "v7_data_hash": "97b7edad194f6969",
   "batch_2026_12_25": {
    "total": 5,
    "ids": [
@@ -14141,11 +14141,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Square 1:1 sci-fi dialogue portrait set on a dark teal-black background (#0A1518), split into a 2x2 grid of four bust shots of the same character: [CHARACTER: a sharp-eyed hacker with an undercut, neon-teal ear cuff, translucent visor and…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/char-021-cyberpunk-hacker-dialogue-portrait-four-cut.webp",
+   "image_original": "char-021-cyberpunk-hacker-dialogue-portrait-four-cut.png",
+   "image_w": 1024,
+   "image_h": 1024,
+   "image_bytes": 127532,
    "notes_ko": "SF 대화·컷씬용 4분할 초상. 네온 림라이트로 배경과 분리.",
    "v3": true,
    "license_type": "Original",
@@ -14156,7 +14156,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-074",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "CHAR-022",
@@ -15270,11 +15270,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 boss turnaround sheet on a clean neutral grey studio backdrop: three views of the same mechanical dragon — [VIEW_ORDER: front view, side view, top-down view] — wings folded in a resting pose. Design: [BOSS: a heavy…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/char-031-mecha-dragon-boss-three-view-turnaround.webp",
+   "image_original": "char-031-mecha-dragon-boss-three-view-turnaround.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 63618,
    "notes_ko": "하드서피스 보스 3면도. 3D 모델링 외주·콘셉트 발주용 레퍼런스.",
    "v3": true,
    "license_type": "Original",
@@ -15285,7 +15285,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-081",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "CHAR-032",
@@ -15942,11 +15942,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Square 1:1 game item icon sheet on a dark forest-green background (#132018), a clean 3x3 grid of nine separated icons: [ITEM_LIST: short hunting bow, recurve elven bow, heavy war bow, iron-stirrup crossbow, repeating hand crossbow…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/item-012-bows-crossbows-and-quivers-nine-icon-set.webp",
+   "image_original": "item-012-bows-crossbows-and-quivers-nine-icon-set.png",
+   "image_w": 1024,
+   "image_h": 1024,
+   "image_bytes": 105412,
    "notes_ko": "원거리 무기 9종 3×3. 활·석궁·화살통 세트.",
    "v3": true,
    "license_type": "Original",
@@ -15957,7 +15957,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-084",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ITEM-013",
@@ -18339,11 +18339,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Square 1:1 pixel-art tileset sheet on a flat dark slate background (#1B2230), arranged in a clean 4x4 grid of sixteen equally sized terrain tiles: [TILE_LIST: smooth snow, snowy grass tuft, frozen lake ice, cracked ice sheet, snow-covered…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-016-seamless-32px-pixel-tileset-snow-and-ice-bio.webp",
+   "image_original": "env-016-seamless-32px-pixel-tileset-snow-and-ice-bio.png",
+   "image_w": 1024,
+   "image_h": 1024,
+   "image_bytes": 169172,
    "notes_ko": "설원·빙하 16타일. 한랭 팔레트 고정.",
    "v3": true,
    "license_type": "Original",
@@ -18354,7 +18354,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-099",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-017",
@@ -18775,11 +18775,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 isometric farm diorama on a soft cream background: a cozy farm plot built on a compact grid — [SCENE: four neat crop fields with different planted rows, a red-roofed barn, a small windmill, a fenced chicken pen, a pond with lily…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-020-isometric-farm-map-fields-barn-and-windmill.webp",
+   "image_original": "env-020-isometric-farm-map-fields-barn-and-windmill.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 154362,
    "notes_ko": "아이소메트릭 농장. 경영·생활 시뮬레이션 맵 기준.",
    "v3": true,
    "license_type": "Original",
@@ -18790,7 +18790,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-102",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-021",
@@ -18884,11 +18884,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 isometric cyberpunk city block diorama on a dark teal-black backdrop: a dense neon alley block viewed at 45 degrees — [SCENE: a rain-slick street with puddle reflections, stacked noodle stalls with fabric awnings, a vending…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-021-isometric-cyberpunk-street-neon-alley-block.webp",
+   "image_original": "env-021-isometric-cyberpunk-street-neon-alley-block.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 151344,
    "notes_ko": "사이버펑크 거리 블록. 간판은 추상 발광 형태만.",
    "v3": true,
    "license_type": "Original",
@@ -18899,7 +18899,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-051",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-022",
@@ -19647,11 +19647,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 dark-fantasy boss arena environment viewed from a high three-quarter camera on a plain dark backdrop framing the chamber: a circular stone chamber — [ARENA: a worn circular stone floor with an inlaid ring pattern, four cracked…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/env-028-boss-arena-circular-altar-dungeon-room.webp",
+   "image_original": "env-028-boss-arena-circular-altar-dungeon-room.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 118452,
    "notes_ko": "보스 아레나. 중앙 전투 공간을 비워 두는 구도.",
    "v3": true,
    "license_type": "Original",
@@ -19662,7 +19662,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-054",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "ENV-029",
@@ -21831,11 +21831,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 anime gacha summon UI on a deep violet-gold starry background: a large ornate summon frame with [BANNER_LAYOUT: one tall featured-character window on the left, two medium windows in the middle and a 2x3 grid of six small result…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/ui-023-gacha-10-pull-banner-frame-summon-showcase-u.webp",
+   "image_original": "ui-023-gacha-10-pull-banner-frame-summon-showcase-u.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 97084,
    "notes_ko": "가챠 10연차 결과·배너 프레임. 모든 창은 빈 유리 상태.",
    "v3": true,
    "license_type": "Original",
@@ -21846,7 +21846,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-119",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "UI-024",
@@ -25135,11 +25135,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Wide 16:9 sci-fi modular corridor kit board on a dark neutral gallery backdrop: [MODULE_COUNT: 12] isolated corridor modules at consistent scale in two rows — [MODULE_LIST: straight floor panel, floor with cable trench, wall panel plain…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/3d-025-sci-fi-space-station-corridor-module-kit.webp",
+   "image_original": "3d-025-sci-fi-space-station-corridor-module-kit.png",
+   "image_w": 1024,
+   "image_h": 576,
+   "image_bytes": 69646,
    "notes_ko": "SF 정거장 복도 모듈 12종. 3인칭 SF 호러·탐험용.",
    "v3": true,
    "license_type": "Original",
@@ -25150,7 +25150,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-135",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "3D-026",
@@ -32587,11 +32587,11 @@
    "prompt_locked": true,
    "prompt_en": null,
    "prompt_preview": "Tall 2:3 (600x900) Steam vertical capsule for a sci-fi horror game on a dark gradient background: [HERO_SHOT: a lone engineer in a weathered hazard suit standing in a dark station corridor, helmet lamp cutting a cone of white light through…",
-   "image": null,
-   "image_original": null,
-   "image_w": null,
-   "image_h": null,
-   "image_bytes": null,
+   "image": "assets/prompts/mkt-013-steam-vertical-capsule-600x900-sci-fi-horror.webp",
+   "image_original": "mkt-013-steam-vertical-capsule-600x900-sci-fi-horror.png",
+   "image_w": 683,
+   "image_h": 1024,
+   "image_bytes": 55432,
    "notes_ko": "버티컬 캡슐 600×900. 상단 1/3 로고 여백.",
    "v3": true,
    "license_type": "Original",
@@ -32602,7 +32602,7 @@
    "source_name": "Original template",
    "inspired_url": null,
    "sample_queue_id": "V3-Q-056",
-   "queue_status": "pending_external"
+   "queue_status": "done"
   },
   {
    "id": "MKT-014",
