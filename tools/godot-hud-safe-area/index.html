@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Godot 4 Mobile HUD Safe-Area &amp; Notch Simulator — Free Tool | PlayForge</title>
+  <meta name="description" content="Free Godot 4 safe-area tool: preview your mobile HUD against iPhone Dynamic Island, Pixel punch-hole, Galaxy and iPad safe-area insets, drop in your own screenshot to spot notch overlap, and copy ready-to-paste MarginContainer GDScript using DisplayServer.get_display_safe_area(). 100% in your browser — no sign-up, no uploads.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#081022">
+  <link rel="canonical" href="https://playforge-hq.github.io/tools/godot-hud-safe-area/">
+  <link rel="icon" type="image/png" href="../../assets/pf-icon-v9-64.png">
+  <link rel="apple-touch-icon" href="../../assets/pf-icon-v9-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PlayForge">
+  <meta property="og:title" content="Godot 4 Mobile HUD Safe-Area &amp; Notch Simulator — Free Tool | PlayForge">
+  <meta property="og:description" content="Check your mobile HUD against real device safe-area insets (iPhone 16 Pro Dynamic Island, iPhone SE, Pixel 9 Pro, Galaxy S24 Ultra, iPad mini) in portrait and landscape — then copy a ready-to-paste Godot 4 MarginContainer script.">
+  <meta property="og:url" content="https://playforge-hq.github.io/tools/godot-hud-safe-area/">
+  <meta property="og:image" content="https://playforge-hq.github.io/assets/playforge-og.png?v=20261227v13">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PlayForge — Build Games with AI. Ship Faster.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Godot 4 Mobile HUD Safe-Area &amp; Notch Simulator — Free Tool">
+  <meta name="twitter:description" content="Free browser tool: preview Godot 4 HUD safe areas for notched phones, spot notch overlap with your own screenshot, copy the DisplayServer.get_display_safe_area() MarginContainer script.">
+  <meta name="twitter:image" content="https://playforge-hq.github.io/assets/playforge-og.png?v=20261227v13">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://playforge-hq.github.io/tools/godot-hud-safe-area/#app",
+        "name": "Godot 4 Mobile HUD Safe-Area & Notch Simulator",
+        "url": "https://playforge-hq.github.io/tools/godot-hud-safe-area/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "description": "Free client-side simulator for Godot 4 mobile HUD safe areas: device presets with real reference insets, screenshot overlay, and a copy-ready MarginContainer GDScript using DisplayServer.get_display_safe_area().",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "PlayForge", "url": "https://playforge-hq.github.io/" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://playforge-hq.github.io/tools/godot-hud-safe-area/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I get the safe area in Godot 4?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Call DisplayServer.get_display_safe_area(). It returns a Rect2i in physical screen pixels describing the part of the display that is not covered by a notch, camera cutout, rounded corner or system bar. It is implemented on Android and iOS only; on desktop it falls back to the usable screen rectangle, so gate the call with OS.has_feature(\"mobile\")." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my mobile HUD overlap the notch in landscape?",
+            "acceptedAnswer": { "@type": "Answer", "text": "In landscape the notch or camera cutout moves to the left or right edge. On an iPhone 16 Pro the portrait top inset of 62 pt becomes 62 pt on BOTH sides, plus a 21 pt home-indicator inset at the bottom. Any HUD element anchored to the left or right edge — minimaps, pause buttons, skill buttons — will sit under the cutout unless the layout is inset on all four sides." }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I hard-code iPhone safe-area values in Godot?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Insets change with the device model, orientation, OS version, navigation mode (gesture vs 3-button), display zoom and status-bar visibility. Read DisplayServer.get_display_safe_area() at runtime and re-apply the margins whenever the viewport size changes, for example after rotation. Preset numbers are only useful as an editor preview." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the Godot stretch mode affect the safe-area math?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. With stretch/mode = canvas_items and stretch/aspect = expand, the visible canvas is not 1:1 with device pixels — a 19.5:9 phone shows more canvas than your reference resolution. Convert the safe-area insets from physical screen pixels to canvas units by multiplying by visible_rect.size / screen_get_size(), otherwise the margins are wrong by the density scale." }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I test a notch without a physical phone?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Use this simulator: pick a device preset and orientation, toggle the safe-area overlay and HUD guide boxes, then drop in a screenshot of your game or HUD. The screenshot is read locally in your browser and is never uploaded. The generated GDScript still reads the live safe area on the real device." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do HUD elements go inside the safe area in Godot?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Wrap every on-screen HUD element in one full-rect MarginContainer placed under your CanvasLayer, and let a small script set its four margin theme constants from the safe-area insets. Full-bleed visuals such as screen fades, modal dimmers and parallax art stay outside that container so they still reach the edge of the display." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    @font-face { font-family: "Chakra Petch"; font-style: normal; font-weight: 600; font-display: swap; src: url("../../assets/fonts/ChakraPetch-SemiBold.woff2") format("woff2"); }
+    @font-face { font-family: "Chakra Petch"; font-style: normal; font-weight: 700; font-display: swap; src: url("../../assets/fonts/ChakraPetch-Bold.woff2") format("woff2"); }
+    @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../../assets/fonts/Inter-Variable.woff2") format("woff2"); }
+    @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../../assets/fonts/JetBrainsMono-Variable.woff2") format("woff2"); }
+
+    :root {
+      --white: #FFFFFF;
+      --ice: #F4F7FC;
+      --ice-2: #EEF4FF;
+      --blue: #2563EB;
+      --blue-d: #1D4ED8;
+      --cyan: #06B6D4;
+      --cyan-l: #67E8F9;
+      --navy: #081022;
+      --navy-2: #0B1B3F;
+      --navy-3: #0B1120;
+      --ink: #0B1221;
+      --slate: #475569;
+      --muted: #64748B;
+      --line: #DCE5F2;
+      --line-soft: #E9EFF7;
+      --warn: #F87171;
+      --ok: #34D399;
+      --radius: 16px;
+      --shadow-sm: 0 1px 2px rgba(11, 18, 33, .05), 0 1px 1px rgba(11, 18, 33, .03);
+      --shadow-md: 0 8px 24px -12px rgba(11, 18, 33, .16), 0 2px 6px rgba(11, 18, 33, .04);
+      --shadow-lg: 0 24px 60px -24px rgba(37, 99, 235, .28), 0 8px 24px -16px rgba(11, 18, 33, .18);
+      --font-display: "Chakra Petch", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Liberation Sans", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      --container: 1160px;
+      --header-h: 62px;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--white);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); line-height: 1.14; letter-spacing: -0.015em; font-weight: 700; }
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    select, input { font-family: inherit; }
+    img { display: block; max-width: 100%; }
+    :focus-visible { outline: 3px solid rgba(37, 99, 235, .45); outline-offset: 2px; border-radius: 6px; }
+
+    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 28px; }
+    .mono { font-family: var(--mono); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-display); font-size: 11.5px; font-weight: 700; letter-spacing: .16em;
+      text-transform: uppercase; color: var(--blue); margin-bottom: 14px;
+    }
+    .eyebrow-light { color: #7DD3FC; }
+    .pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: #22D3EE; box-shadow: 0 0 0 4px rgba(34, 211, 238, .18); }
+
+    /* ───────────── Header: deep navy command bar (matches playforge-hq.github.io) ───────────── */
+    .site-header {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(6, 12, 28, .92);
+      backdrop-filter: saturate(160%) blur(16px);
+      -webkit-backdrop-filter: saturate(160%) blur(16px);
+      border-bottom: 1px solid rgba(56, 189, 248, .16);
+      box-shadow: 0 14px 34px -24px rgba(2, 6, 23, .9);
+    }
+    .site-header::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; pointer-events: none;
+      background: linear-gradient(90deg, transparent 0%, rgba(37, 99, 235, .9) 22%, rgba(34, 211, 238, .95) 50%, rgba(37, 99, 235, .9) 78%, transparent 100%);
+    }
+    .header-inner { display: flex; align-items: center; gap: 18px; height: var(--header-h); }
+    .brand { display: inline-flex; align-items: center; gap: 11px; color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 19px; letter-spacing: .015em; }
+    .brand img { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 8px 18px -8px rgba(6, 182, 212, .75); }
+    .header-tag {
+      font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+      color: #7DD3FC; border: 1px solid rgba(56, 189, 248, .34); border-radius: 999px; padding: 4px 10px; white-space: nowrap;
+    }
+    .header-back {
+      margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
+      font-family: var(--font-display); font-weight: 600; font-size: 14px; letter-spacing: .04em; color: #B6C4DC;
+      padding: 7px 12px; border: 1px solid rgba(148, 163, 184, .28); border-radius: 9px; background: rgba(255, 255, 255, .04);
+      transition: color .18s, border-color .18s, background .18s; white-space: nowrap;
+    }
+    .header-back:hover { color: #fff; border-color: rgba(34, 211, 238, .6); background: rgba(34, 211, 238, .08); }
+
+    /* ───────────── Hero ───────────── */
+    .hero {
+      position: relative; overflow: hidden;
+      background: linear-gradient(135deg, #060C1C 0%, #0B1B3F 52%, #0E2A5C 100%);
+      border-bottom: 1px solid rgba(56, 189, 248, .22);
+      color: #fff;
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(103, 232, 249, .07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(103, 232, 249, .07) 1px, transparent 1px);
+      background-size: 52px 52px;
+      -webkit-mask-image: radial-gradient(ellipse 74% 90% at 18% 40%, #000 16%, transparent 76%);
+      mask-image: radial-gradient(ellipse 74% 90% at 18% 40%, #000 16%, transparent 76%);
+    }
+    .hero::after {
+      content: ""; position: absolute; right: -160px; top: -180px; width: 520px; height: 520px; pointer-events: none;
+      background: radial-gradient(circle, rgba(37, 99, 235, .38) 0%, rgba(6, 182, 212, .12) 45%, transparent 70%);
+      filter: blur(8px);
+    }
+    .hero-inner { position: relative; z-index: 2; padding-top: 58px; padding-bottom: 54px; max-width: 880px; }
+    .hero h1 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.05; letter-spacing: -0.02em; }
+    .hero h1 .accent { background: linear-gradient(100deg, #67E8F9 0%, #60A5FA 60%, #A78BFA 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-sub { margin-top: 18px; font-size: 17.5px; line-height: 1.6; color: #C7D4EC; max-width: 720px; }
+    .hero-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+    .hero-chip {
+      display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-display); font-size: 12.5px; font-weight: 600; letter-spacing: .04em;
+      color: #DBEAFE; padding: 7px 12px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(148, 163, 184, .24);
+    }
+    .hero-chip b { color: #67E8F9; font-weight: 700; }
+
+    /* ───────────── Workbench ───────────── */
+    .section { padding: 54px 0; }
+    .section-ice { background: linear-gradient(180deg, #FFFFFF 0%, var(--ice) 100%); border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); }
+    .section-head { margin-bottom: 26px; }
+    .section-head h2 { font-size: clamp(24px, 3vw, 34px); }
+    .section-sub { margin-top: 10px; color: var(--slate); font-size: 15.5px; max-width: 720px; }
+
+    .workbench { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 24px; align-items: start; }
+
+    /* Stage card */
+    .stage-card {
+      position: relative; border-radius: 22px; padding: 18px;
+      background: radial-gradient(120% 120% at 20% 0%, #10254E 0%, #0B1120 58%, #070C1A 100%);
+      border: 1px solid rgba(56, 189, 248, .2);
+      box-shadow: 0 30px 60px -30px rgba(8, 16, 34, .7);
+    }
+    .stage-card.is-drag { border-color: rgba(103, 232, 249, .85); box-shadow: 0 0 0 3px rgba(34, 211, 238, .25), 0 30px 60px -30px rgba(8, 16, 34, .7); }
+    .stage-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 2px 4px 12px; }
+    .stage-title { font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #7DD3FC; }
+    .stage-zoom { font-family: var(--mono); font-size: 11.5px; color: #93A4C3; }
+
+    .stage { display: flex; overflow: auto; padding: 12px; border-radius: 16px; background: rgba(2, 6, 23, .42); border: 1px solid rgba(148, 163, 184, .14); height: min(68vh, 620px); min-height: 440px; }
+    .device-sizer { position: relative; margin: auto; flex: 0 0 auto; }
+
+    .device {
+      position: absolute; left: 0; top: 0; transform-origin: top left;
+      background: linear-gradient(155deg, #24365C 0%, #0C1730 46%, #1B2B4E 100%);
+      border-radius: calc(var(--radius) + var(--bezel));
+      padding: var(--bezel);
+      box-shadow: 0 34px 70px -24px rgba(0, 0, 0, .75), inset 0 0 0 1px rgba(148, 163, 184, .3), inset 0 1px 0 rgba(255, 255, 255, .12);
+    }
+    .screen {
+      position: relative; width: 100%; height: 100%; overflow: hidden;
+      border-radius: var(--radius); background: #0D1730;
+    }
+    .screen-empty {
+      position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+      text-align: center; padding: 24px;
+      background:
+        radial-gradient(80% 55% at 22% 14%, rgba(37, 99, 235, .5) 0%, transparent 70%),
+        radial-gradient(70% 50% at 82% 88%, rgba(6, 182, 212, .34) 0%, transparent 70%),
+        linear-gradient(165deg, #12254D 0%, #0E1B3A 52%, #0B1428 100%);
+      color: #A9BCD9;
+    }
+    .screen-empty-kicker { font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: .22em; color: #67E8F9; }
+    .screen-empty-text { font-size: 13px; line-height: 1.5; max-width: 230px; }
+    .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+    .unsafe { position: absolute; pointer-events: none; background: repeating-linear-gradient(135deg, rgba(248, 113, 113, .26) 0 7px, rgba(248, 113, 113, .08) 7px 14px); }
+    .unsafe-top { left: 0; right: 0; top: 0; height: 0; }
+    .unsafe-right { top: 0; bottom: 0; right: 0; width: 0; }
+    .unsafe-bottom { left: 0; right: 0; bottom: 0; height: 0; }
+    .unsafe-left { top: 0; bottom: 0; left: 0; width: 0; }
+
+    .safe-outline { position: absolute; pointer-events: none; border: 2px dashed rgba(103, 232, 249, .95); border-radius: 2px; }
+
+    .cutout { position: absolute; background: #000; border-radius: 999px; box-shadow: 0 0 0 1px rgba(148, 163, 184, .32); pointer-events: none; }
+    .indicator { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); background: rgba(255, 255, 255, .86); border-radius: 999px; pointer-events: none; height: 5px; width: 134px; }
+
+    .safe-area { position: absolute; pointer-events: none; }
+
+    /* HUD guide boxes (sizes in logical pt, scaled with the device frame) */
+    .hud { position: absolute; display: flex; align-items: center; gap: 6px; font-family: var(--font-display); font-weight: 700; letter-spacing: .06em; }
+    .hud-tl { left: 0; top: 0; }
+    .hud-tr { right: 0; top: 0; gap: 6px; }
+    .hud-bc { left: 50%; bottom: 0; transform: translateX(-50%); flex-direction: column; gap: 4px; }
+    .hud-chip { background: rgba(8, 16, 34, .82); color: #fff; border: 1px solid rgba(103, 232, 249, .55); border-radius: 5px; padding: 4px 7px; font-size: 12px; line-height: 1; white-space: nowrap; }
+    .hud-score { border-color: rgba(250, 204, 21, .6); color: #FDE68A; }
+    .hud-bar { width: 96px; height: 15px; border-radius: 5px; background: rgba(8, 16, 34, .82); border: 1px solid rgba(103, 232, 249, .55); overflow: hidden; display: block; }
+    .hud-bar i { display: block; height: 100%; background: linear-gradient(90deg, #22C55E, #86EFAC); }
+    .hud-btn { width: 34px; height: 34px; border-radius: 8px; background: rgba(8, 16, 34, .82); border: 1px solid rgba(103, 232, 249, .55); display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+    .hud-btn i { display: block; background: #67E8F9; border-radius: 1px; }
+    .hud-pause i { width: 4px; height: 14px; }
+    .hud-menu { flex-direction: column; gap: 3px; }
+    .hud-menu i { width: 14px; height: 3px; }
+    .hud-hotbar { display: flex; align-items: center; gap: 6px; }
+    .hud-slot { width: 38px; height: 38px; border-radius: 8px; background: rgba(8, 16, 34, .82); border: 1px solid rgba(103, 232, 249, .55); }
+    .hud-slot.is-active { border-color: #FACC15; box-shadow: 0 0 0 1px rgba(250, 204, 21, .65) inset; }
+    .hud-tag { font-size: 9px; color: #67E8F9; background: rgba(8, 16, 34, .78); padding: 2px 6px; border-radius: 3px; letter-spacing: .14em; }
+
+    /* Controls card */
+    .panel { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 20px; box-shadow: var(--shadow-md); }
+    .panel + .panel { margin-top: 16px; }
+    .field { display: block; margin-bottom: 16px; }
+    .field:last-child { margin-bottom: 0; }
+    .field-label { display: block; font-family: var(--font-display); font-size: 11.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .select-wrap { position: relative; }
+    .select-wrap::after {
+      content: ""; position: absolute; right: 16px; top: 50%; width: 8px; height: 8px; pointer-events: none;
+      border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: translateY(-70%) rotate(45deg); border-radius: 1px;
+    }
+    .select {
+      width: 100%; appearance: none; -webkit-appearance: none;
+      border: 1px solid var(--line); border-radius: 11px; background: var(--white);
+      padding: 11px 38px 11px 13px; font-size: 15px; font-weight: 600; color: var(--ink); cursor: pointer;
+    }
+    .select:hover { border-color: #CBD5E1; }
+
+    .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; padding: 4px; background: var(--ice); border: 1px solid var(--line); border-radius: 12px; }
+    .seg-btn { border: 0; background: transparent; border-radius: 8px; padding: 9px 10px; font-family: var(--font-display); font-weight: 600; font-size: 13.5px; letter-spacing: .03em; color: var(--muted); }
+    .seg-btn:hover { color: var(--ink); }
+    .seg-btn.is-active { background: linear-gradient(135deg, #2563EB 0%, #0891B2 100%); color: #fff; box-shadow: 0 8px 16px -10px rgba(6, 182, 212, .9); }
+
+    .switch { display: flex; align-items: center; gap: 11px; padding: 8px 0; cursor: pointer; user-select: none; }
+    .switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .switch-track { position: relative; flex: 0 0 auto; width: 40px; height: 23px; border-radius: 999px; background: #CBD5E1; transition: background .18s; }
+    .switch-track::after { content: ""; position: absolute; left: 3px; top: 3px; width: 17px; height: 17px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(8, 16, 34, .35); transition: transform .18s; }
+    .switch input:checked + .switch-track { background: linear-gradient(135deg, #2563EB, #06B6D4); }
+    .switch input:checked + .switch-track::after { transform: translateX(17px); }
+    .switch input:focus-visible + .switch-track { outline: 3px solid rgba(37, 99, 235, .45); outline-offset: 2px; }
+    .switch-label { font-size: 14.5px; font-weight: 600; color: var(--ink); }
+    .switch small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+
+    .upload { border: 1.5px dashed #B9C7DC; border-radius: 14px; padding: 14px; background: linear-gradient(180deg, #FBFCFF 0%, #F4F7FC 100%); transition: border-color .18s, background .18s; }
+    .upload.is-drag { border-color: var(--blue); background: var(--ice-2); }
+    .upload-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn-upload { border: 0; border-radius: 10px; padding: 10px 14px; font-family: var(--font-display); font-weight: 600; font-size: 14px; letter-spacing: .03em; color: #fff; background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 52%, #0891B2 128%); box-shadow: 0 10px 24px -12px rgba(37, 99, 235, .8); }
+    .btn-upload:hover { background: linear-gradient(135deg, #1D4ED8 0%, #1E40AF 52%, #0E7490 128%); }
+    .btn-remove { border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 9px 12px; font-size: 13.5px; font-weight: 600; color: var(--slate); }
+    .btn-remove:hover { background: var(--ice); color: var(--ink); }
+    .upload-file { margin-top: 10px; font-family: var(--mono); font-size: 12px; color: var(--ink); word-break: break-all; }
+    .upload-msg { margin-top: 8px; font-size: 12.5px; color: #B91C1C; }
+    .privacy { display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; font-size: 12.5px; line-height: 1.45; color: var(--slate); }
+    .privacy-dot { flex: 0 0 auto; margin-top: 5px; width: 8px; height: 8px; border-radius: 50%; background: #10B981; box-shadow: 0 0 0 3px rgba(16, 185, 129, .18); }
+
+    /* Readout */
+    .readout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .readout-item { border: 1px solid var(--line-soft); background: var(--ice); border-radius: 12px; padding: 10px 12px; min-width: 0; }
+    .readout-k { font-family: var(--font-display); font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+    .readout-v { margin-top: 3px; font-family: var(--mono); font-size: 13px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+    .readout-s { margin-top: 2px; font-family: var(--mono); font-size: 11.5px; color: var(--muted); }
+    .readout-item.is-wide { grid-column: 1 / -1; }
+    .device-note { margin-top: 12px; font-size: 13px; line-height: 1.55; color: var(--slate); }
+    .device-note strong { color: var(--ink); }
+
+    /* ───────────── Code generator ───────────── */
+    .gen-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 24px; align-items: start; }
+    .code-card { background: linear-gradient(165deg, #0C1832 0%, #081022 70%); border: 1px solid rgba(56, 189, 248, .24); border-radius: 18px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(8, 16, 34, .6); }
+    .code-head { display: flex; align-items: center; gap: 10px; flex-wrap: nowrap; padding: 12px 14px; border-bottom: 1px solid rgba(148, 163, 184, .18); background: rgba(255, 255, 255, .03); }
+    .code-dots { display: inline-flex; gap: 5px; margin-right: 4px; }
+    .code-dots i { width: 9px; height: 9px; border-radius: 50%; background: rgba(148, 163, 184, .35); display: block; }
+    .code-file { font-family: var(--mono); font-size: 12.5px; color: #A9BCD9; flex: 1 1 0%; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .code-preset { font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #7DD3FC; border: 1px solid rgba(56, 189, 248, .3); border-radius: 999px; padding: 3px 9px; white-space: nowrap; flex: 0 0 auto; }
+    .code-actions { margin-left: auto; display: inline-flex; gap: 8px; }
+    .btn-copy, .btn-dl { border-radius: 9px; padding: 8px 12px; font-family: var(--font-display); font-weight: 600; font-size: 13px; letter-spacing: .03em; white-space: nowrap; }
+    .btn-copy { border: 0; color: #fff; background: linear-gradient(135deg, #2563EB, #0891B2); box-shadow: 0 10px 20px -12px rgba(6, 182, 212, .9); }
+    .btn-copy:hover { filter: brightness(1.08); }
+    .btn-copy.is-done { background: linear-gradient(135deg, #059669, #10B981); }
+    .btn-dl { border: 1px solid rgba(148, 163, 184, .32); background: rgba(255, 255, 255, .05); color: #C7D4EC; }
+    .btn-dl:hover { color: #fff; border-color: rgba(34, 211, 238, .6); }
+    .code-scroll { max-height: 620px; overflow: auto; }
+    pre.code { margin: 0; padding: 16px 18px 20px; font-family: var(--mono); font-size: 12.5px; line-height: 1.62; color: #D7E3F7; white-space: pre; tab-size: 4; }
+    .code-hint { padding: 10px 16px; border-top: 1px solid rgba(148, 163, 184, .16); font-size: 12px; color: #8FA3C4; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .code-hint .mono { color: #67E8F9; }
+
+    .explain { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px; box-shadow: var(--shadow-md); }
+    .explain h3 { font-size: 19px; }
+    .explain p { margin-top: 8px; color: var(--slate); font-size: 14.5px; }
+    .explain ul { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+    .explain li { position: relative; padding-left: 26px; font-size: 14px; line-height: 1.55; color: var(--slate); }
+    .explain li::before { content: ""; position: absolute; left: 0; top: 5px; width: 14px; height: 14px; border-radius: 4px; background: linear-gradient(135deg, #2563EB, #06B6D4); box-shadow: 0 4px 10px -4px rgba(6, 182, 212, .8); }
+    .explain li strong { color: var(--ink); }
+    .explain code, .guide code, .faq code { font-family: var(--mono); font-size: .9em; background: var(--ice-2); color: #1E40AF; padding: 1px 5px; border-radius: 5px; }
+    .explain .mini-note { margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--ice); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.55; color: var(--slate); }
+
+    /* ───────────── Guide steps ───────────── */
+    .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 6px; }
+    .step { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: var(--shadow-sm); }
+    .step-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 9px; font-family: var(--font-display); font-weight: 700; font-size: 14px; color: #fff; background: linear-gradient(135deg, #2563EB, #06B6D4); }
+    .step h3 { margin-top: 14px; font-size: 17px; }
+    .step p { margin-top: 7px; font-size: 14px; color: var(--slate); }
+
+    /* ───────────── FAQ ───────────── */
+    .faq-list { display: grid; gap: 10px; }
+    .faq-item { background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow-sm); overflow: hidden; }
+    .faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 18px; font-family: var(--font-display); font-weight: 600; font-size: 16px; color: var(--ink); }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: "+"; flex: 0 0 auto; width: 24px; height: 24px; border-radius: 7px; display: inline-flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; color: var(--blue); background: var(--ice-2); line-height: 1; }
+    .faq-item[open] summary::after { content: "–"; }
+    .faq-item .faq-a { padding: 0 18px 18px; font-size: 14.5px; line-height: 1.65; color: var(--slate); }
+    .faq-item .faq-a code { font-family: var(--mono); font-size: .9em; background: var(--ice-2); color: #1E40AF; padding: 1px 5px; border-radius: 5px; }
+
+    /* ───────────── Store strip ───────────── */
+    .store-wrap { padding: 10px 0 70px; }
+    .store {
+      position: relative; overflow: hidden; border-radius: 24px; padding: 32px;
+      background: linear-gradient(140deg, #060C1C 0%, #0B1B3F 55%, #0E2A5C 100%);
+      border: 1px solid rgba(56, 189, 248, .22); color: #fff;
+      box-shadow: 0 30px 70px -34px rgba(8, 16, 34, .75);
+    }
+    .store::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background-image: linear-gradient(to right, rgba(103, 232, 249, .06) 1px, transparent 1px), linear-gradient(to bottom, rgba(103, 232, 249, .06) 1px, transparent 1px);
+      background-size: 46px 46px;
+      -webkit-mask-image: radial-gradient(ellipse 70% 90% at 88% 10%, #000 10%, transparent 72%);
+      mask-image: radial-gradient(ellipse 70% 90% at 88% 10%, #000 10%, transparent 72%);
+    }
+    .store > * { position: relative; z-index: 1; }
+    .store-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    .store h2 { font-size: clamp(23px, 3vw, 32px); }
+    .store-sub { margin-top: 10px; color: #C7D4EC; font-size: 15px; max-width: 640px; }
+    .store-home { font-family: var(--font-display); font-weight: 600; font-size: 13.5px; letter-spacing: .04em; color: #67E8F9; white-space: nowrap; }
+    .store-home:hover { color: #fff; text-decoration: underline; }
+    .store-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+    .product {
+      display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 14px;
+      background: rgba(255, 255, 255, .055); border: 1px solid rgba(148, 163, 184, .24);
+      transition: transform .18s, border-color .18s, background .18s;
+    }
+    .product:hover { transform: translateY(-2px); border-color: rgba(103, 232, 249, .6); background: rgba(255, 255, 255, .085); }
+    .product.is-free { border-color: rgba(52, 211, 153, .42); }
+    .product-price { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: #67E8F9; letter-spacing: .01em; }
+    .product.is-free .product-price { color: #6EE7B7; }
+    .product-price s { font-size: 12px; font-weight: 600; color: #8FA3C4; margin-left: 4px; }
+    .product-name { font-family: var(--font-display); font-weight: 600; font-size: 14.5px; line-height: 1.28; color: #fff; }
+    .product-desc { font-size: 12.5px; line-height: 1.45; color: #A9BCD9; }
+    .product-cta { margin-top: auto; padding-top: 8px; font-family: var(--font-display); font-weight: 600; font-size: 12.5px; letter-spacing: .04em; color: #7DD3FC; }
+    .store-foot { margin-top: 18px; font-size: 12px; color: #8FA3C4; }
+
+    /* ───────────── Footer ───────────── */
+    .site-footer { border-top: 1px solid var(--line-soft); background: var(--ice); padding: 26px 0 34px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--slate); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    .footer-links a { font-weight: 600; color: var(--ink); }
+    .footer-links a:hover { color: var(--blue); }
+
+    @media (max-width: 1080px) {
+      .store-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 980px) {
+      .workbench, .gen-grid { grid-template-columns: 1fr; }
+      .stage { height: min(62vh, 560px); }
+      .steps { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .code-head { flex-wrap: wrap; }
+      .code-actions { margin-left: 0; width: 100%; justify-content: flex-end; }
+      .container { padding: 0 18px; }
+      .section { padding: 42px 0; }
+      .header-tag { display: none; }
+      .brand { font-size: 17px; }
+      .hero-inner { padding-top: 40px; padding-bottom: 40px; }
+      .hero-sub { font-size: 15.5px; }
+      .stage-card { padding: 12px; border-radius: 18px; }
+      .stage { height: min(56vh, 480px); min-height: 380px; padding: 8px; }
+      .store { padding: 22px 18px; border-radius: 20px; }
+      .store-grid { grid-template-columns: 1fr 1fr; }
+      .readout { grid-template-columns: 1fr 1fr; }
+      .panel { padding: 16px; }
+    }
+    @media (max-width: 420px) {
+      .store-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="https://playforge-hq.github.io/" aria-label="PlayForge home">
+        <img src="../../assets/pf-icon-v9.webp" alt="" width="34" height="34">
+        <span>PlayForge</span>
+      </a>
+      <span class="header-tag">Free Tool · Godot 4</span>
+      <a class="header-back" href="https://playforge-hq.github.io/"><span aria-hidden="true">←</span> PlayForge Home</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow eyebrow-light"><span class="pulse-dot" aria-hidden="true"></span> Free tool · no sign-up · 100% in your browser</p>
+      <h1>Godot 4 Mobile HUD <span class="accent">Safe-Area &amp; Notch Simulator</span></h1>
+      <p class="hero-sub">See exactly where an iPhone Dynamic Island, an Android punch-hole or an iPad home indicator eats into your HUD — in portrait and landscape. Drop in a screenshot of your own game to check for overlap, then copy ready-to-paste Godot 4 <span class="mono">MarginContainer</span> GDScript that reads <span class="mono">DisplayServer.get_display_safe_area()</span> at runtime.</p>
+      <div class="hero-chips" aria-label="Tool facts">
+        <span class="hero-chip"><b>6</b> device presets</span>
+        <span class="hero-chip"><b>2</b> orientations</span>
+        <span class="hero-chip"><b>0</b> uploads — image stays local</span>
+        <span class="hero-chip"><b>0</b> external requests</span>
+        <span class="hero-chip">Godot <b>4.x</b> · Android + iOS</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ───────────── WORKBENCH: SIMULATOR ───────────── -->
+    <section class="section" id="simulator" aria-labelledby="simTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The simulator</p>
+          <h2 id="simTitle">Preview the safe area on real device insets</h2>
+          <p class="section-sub">Pick a device, flip orientation, toggle the safe-area overlay and HUD guide boxes. The dashed cyan box is the area your <span class="mono">MarginContainer</span> keeps your HUD inside; the red hatching is what the OS covers.</p>
+        </div>
+
+        <div class="workbench">
+          <!-- Stage -->
+          <div class="stage-card" id="stageCard">
+            <div class="stage-top">
+              <span class="stage-title" id="stageTitle">iPhone 16 Pro · Portrait</span>
+              <span class="stage-zoom" id="stageZoom">Fit · 100%</span>
+            </div>
+            <div class="stage" id="stage">
+              <div class="device-sizer" id="deviceSizer">
+                <div class="device" id="device">
+                  <div class="screen" id="screen">
+                    <div class="screen-empty" id="screenEmpty">
+                      <span class="screen-empty-kicker" id="emptyKicker">GAME FRAME</span>
+                      <span class="screen-empty-text">Drop your HUD screenshot here<br>or press “Upload HUD screenshot”.</span>
+                    </div>
+                    <img class="shot" id="shot" alt="Uploaded HUD screenshot preview" hidden>
+                    <div class="unsafe unsafe-top" id="unsafeTop" aria-hidden="true"></div>
+                    <div class="unsafe unsafe-right" id="unsafeRight" aria-hidden="true"></div>
+                    <div class="unsafe unsafe-bottom" id="unsafeBottom" aria-hidden="true"></div>
+                    <div class="unsafe unsafe-left" id="unsafeLeft" aria-hidden="true"></div>
+                    <div class="safe-outline" id="safeOutline" aria-hidden="true"></div>
+                    <div class="cutout" id="cutout" aria-hidden="true"></div>
+                    <div class="indicator" id="indicator" aria-hidden="true"></div>
+
+                    <div class="safe-area" id="safeArea">
+                      <div class="hud hud-tl" id="hudTL">
+                        <span class="hud-chip">HEALTH</span>
+                        <span class="hud-bar"><i style="width:72%"></i></span>
+                        <span class="hud-chip hud-score">SCORE 12,480</span>
+                      </div>
+                      <div class="hud hud-tr" id="hudTR">
+                        <span class="hud-btn hud-pause" aria-hidden="true"><i></i><i></i></span>
+                        <span class="hud-btn hud-menu" aria-hidden="true"><i></i><i></i><i></i></span>
+                      </div>
+                      <div class="hud hud-bc" id="hudBC">
+                        <span class="hud-tag">HOTBAR · CONTROLS</span>
+                        <span class="hud-hotbar">
+                          <span class="hud-slot is-active"></span>
+                          <span class="hud-slot"></span>
+                          <span class="hud-slot"></span>
+                          <span class="hud-slot"></span>
+                          <span class="hud-slot"></span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls + readout -->
+          <div>
+            <div class="panel" aria-label="Simulator controls">
+              <label class="field">
+                <span class="field-label" for="deviceSelect">Device preset</span>
+                <span class="select-wrap"><select class="select" id="deviceSelect"></select></span>
+              </label>
+
+              <div class="field">
+                <span class="field-label" id="orientLabel">Orientation</span>
+                <div class="seg" role="group" aria-labelledby="orientLabel">
+                  <button type="button" class="seg-btn is-active" data-orient="portrait" aria-pressed="true">Portrait</button>
+                  <button type="button" class="seg-btn" data-orient="landscape" aria-pressed="false">Landscape</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <span class="field-label" id="zoomLabel">Zoom</span>
+                <div class="seg" role="group" aria-labelledby="zoomLabel">
+                  <button type="button" class="seg-btn is-active" data-zoom="fit" aria-pressed="true">Fit to stage</button>
+                  <button type="button" class="seg-btn" data-zoom="actual" aria-pressed="false">100% actual size</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <span class="field-label">Overlays</span>
+                <label class="switch">
+                  <input type="checkbox" id="toggleOverlay" checked>
+                  <span class="switch-track" aria-hidden="true"></span>
+                  <span class="switch-label">Safe-area overlay <small>Unsafe red hatching + cyan safe boundary</small></span>
+                </label>
+                <label class="switch">
+                  <input type="checkbox" id="toggleHud" checked>
+                  <span class="switch-track" aria-hidden="true"></span>
+                  <span class="switch-label">HUD guide boxes <small>Health/score, pause/settings, bottom hotbar</small></span>
+                </label>
+              </div>
+
+              <div class="field">
+                <span class="field-label">Your HUD screenshot</span>
+                <div class="upload" id="dropzone">
+                  <div class="upload-row">
+                    <button type="button" class="btn-upload" id="uploadBtn">Upload HUD screenshot</button>
+                    <button type="button" class="btn-remove" id="removeShot" hidden>Remove</button>
+                    <input type="file" id="shotInput" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+                  </div>
+                  <p class="upload-file" id="uploadFile" hidden></p>
+                  <p class="upload-msg" id="uploadMsg" role="status" hidden></p>
+                  <p class="privacy"><span class="privacy-dot" aria-hidden="true"></span><span><strong>Image never leaves your browser.</strong> Your screenshot is read locally with URL.createObjectURL() — no server, no upload, no tracking.</span></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel" aria-label="Safe-area readout">
+              <span class="field-label">Safe-area readout</span>
+              <div class="readout">
+                <div class="readout-item">
+                  <div class="readout-k">Viewport</div>
+                  <div class="readout-v" id="roViewport">—</div>
+                </div>
+                <div class="readout-item">
+                  <div class="readout-k">Physical screen</div>
+                  <div class="readout-v" id="roPhysical">—</div>
+                </div>
+                <div class="readout-item">
+                  <div class="readout-k">Safe area size</div>
+                  <div class="readout-v" id="roSafe">—</div>
+                </div>
+                <div class="readout-item">
+                  <div class="readout-k">Cutout</div>
+                  <div class="readout-v" id="roCutout">—</div>
+                </div>
+                <div class="readout-item is-wide">
+                  <div class="readout-k">Insets · left · top · right · bottom</div>
+                  <div class="readout-v" id="roInsets">—</div>
+                  <div class="readout-s" id="roInsetsPx">—</div>
+                </div>
+              </div>
+              <p class="device-note" id="deviceNote"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── CODE GENERATOR ───────────── -->
+    <section class="section section-ice" id="generator" aria-labelledby="genTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Copy-ready GDScript</p>
+          <h2 id="genTitle">Godot 4 safe-area <span class="mono">MarginContainer</span> script</h2>
+          <p class="section-sub">The script follows the device and orientation you picked above. On a phone it reads <span class="mono">DisplayServer.get_display_safe_area()</span> live and re-applies the margins on rotate; on desktop or in the editor it previews the preset's insets so you can design without a device attached.</p>
+        </div>
+
+        <div class="gen-grid">
+          <div class="code-card">
+            <div class="code-head">
+              <span class="code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="code-file">res://safe_area.gd</span>
+              <span class="code-preset" id="codePreset">iPhone 16 Pro · Portrait</span>
+              <span class="code-actions">
+                <button type="button" class="btn-dl" id="downloadBtn">Download .gd</button>
+                <button type="button" class="btn-copy" id="copyBtn">Copy GDScript</button>
+              </span>
+            </div>
+            <div class="code-scroll">
+              <pre class="code" id="codeOut" tabindex="0" aria-label="Generated Godot 4 GDScript"></pre>
+            </div>
+            <div class="code-hint">
+              <span>Attach to a full-rect <span class="mono">MarginContainer</span> under a <span class="mono">CanvasLayer</span> · Godot 4.3+</span>
+              <span id="copyStatus" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <aside class="explain">
+            <h3>Why this works</h3>
+            <p>Three lines of math do the job — everything else is wiring.</p>
+            <ul>
+              <li><strong>Read the OS safe area.</strong> <code>DisplayServer.get_display_safe_area()</code> returns a <code>Rect2i</code> in physical screen pixels: the display minus notch, camera cutout, rounded corners and system bars. It is implemented on Android and iOS only, so the call is gated by <code>OS.has_feature("mobile")</code>.</li>
+              <li><strong>Convert to canvas units.</strong> With <code>stretch/mode = canvas_items</code> and <code>aspect = expand</code>, the visible canvas is not 1:1 with device pixels. Multiply the insets by <code>visible_rect.size / screen_get_size()</code> so a 62 pt notch stays 62 pt, not 186 px.</li>
+              <li><strong>One MarginContainer owns the edges.</strong> Every HUD element sits inside <code>SafeArea</code>; your normal anchors (“16 px from the right”) still work, now relative to the safe rectangle. Full-bleed fades and dimmers stay outside it.</li>
+              <li><strong>Re-apply on change.</strong> <code>get_viewport().size_changed</code> fires on rotation, window resize and foldable hinge changes, so the insets follow the phone without a restart.</li>
+            </ul>
+            <div class="mini-note"><strong>Editor preview:</strong> the preset constants at the top of the script only drive the desktop/editor preview (<code>preview_on_desktop</code>). On a real phone the live safe area always wins. Turn the preview off for shipping builds if you prefer zero desktop margins.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── HOW TO USE ───────────── -->
+    <section class="section" id="how-to" aria-labelledby="howTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How to use it</p>
+          <h2 id="howTitle">Three steps, about a minute</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="step-num">1</span>
+            <h3>Match your device &amp; orientation</h3>
+            <p>Choose the phone or tablet closest to your target from six presets — Dynamic Island iPhones, an iPhone SE, a Pixel punch-hole, a Galaxy S24 Ultra and an iPad mini. Flip Portrait / Landscape to see how the notch moves to the side.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">2</span>
+            <h3>Drop in your own screenshot</h3>
+            <p>Drag a PNG, JPG or WebP of your game screen onto the stage. It is read locally in your browser — never uploaded. Toggle the red unsafe hatching and the HUD guide boxes to see what would collide with the cutout.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">3</span>
+            <h3>Copy the script into Godot</h3>
+            <p>Press “Copy GDScript”, attach it to one full-rect <code>MarginContainer</code> named <code>SafeArea</code> under your HUD <code>CanvasLayer</code>, and place your HUD nodes inside it. Set <code>extra_margin</code> to your normal breathing room.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── FAQ ───────────── -->
+    <section class="section section-ice" id="faq" aria-labelledby="faqTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Godot 4 safe-area FAQ</p>
+          <h2 id="faqTitle">Safe area, notch overlap &amp; <span class="mono">get_display_safe_area()</span></h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How do I get the safe area in Godot 4?</summary>
+            <div class="faq-a">Call <code>DisplayServer.get_display_safe_area()</code>. It returns a <code>Rect2i</code> in physical screen pixels describing the part of the display that is not covered by a notch, camera cutout, rounded corner or system bar. It is implemented on Android and iOS only; on desktop it falls back to the usable screen rectangle, so gate the call with <code>OS.has_feature("mobile")</code>.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Why does my mobile HUD overlap the notch in landscape?</summary>
+            <div class="faq-a">In landscape the notch or camera cutout moves to the left or right edge. On an iPhone 16 Pro the portrait top inset of 62 pt becomes 62 pt on <strong>both</strong> sides, plus a 21 pt home-indicator inset at the bottom. Any HUD element anchored to the left or right edge — minimaps, pause buttons, skill buttons — will sit under the cutout unless the layout is inset on all four sides.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Should I hard-code iPhone safe-area values in Godot?</summary>
+            <div class="faq-a">No. Insets change with the device model, orientation, OS version, navigation mode (gesture vs 3-button), display zoom and status-bar visibility. Read <code>DisplayServer.get_display_safe_area()</code> at runtime and re-apply the margins whenever the viewport size changes, for example after rotation. Preset numbers are only useful as an editor preview.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Does the Godot stretch mode affect the safe-area math?</summary>
+            <div class="faq-a">Yes. With <code>stretch/mode = canvas_items</code> and <code>stretch/aspect = expand</code>, the visible canvas is not 1:1 with device pixels — a 19.5:9 phone shows more canvas than your reference resolution. Convert the safe-area insets from physical screen pixels to canvas units by multiplying by <code>visible_rect.size / screen_get_size()</code>, otherwise the margins are wrong by the density scale.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How can I test a notch without a physical phone?</summary>
+            <div class="faq-a">Use this simulator: pick a device preset and orientation, toggle the safe-area overlay and HUD guide boxes, then drop in a screenshot of your game or HUD. The screenshot is read locally in your browser and is never uploaded. The generated GDScript still reads the live safe area on the real device.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Where do HUD elements go inside the safe area in Godot?</summary>
+            <div class="faq-a">Wrap every on-screen HUD element in one full-rect <code>MarginContainer</code> placed under your <code>CanvasLayer</code>, and let a small script set its four margin theme constants from the safe-area insets. Full-bleed visuals such as screen fades, modal dimmers and parallax art stay outside that container so they still reach the edge of the display.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── STORE STRIP ───────────── -->
+    <div class="store-wrap">
+      <div class="container">
+        <section class="store" aria-labelledby="storeTitle">
+          <div class="store-head">
+            <div>
+              <p class="eyebrow eyebrow-light" style="margin-bottom:10px">From the same studio</p>
+              <h2 id="storeTitle">Skip the layout guesswork — ready-made Godot 4 HUD packs</h2>
+              <p class="store-sub">PlayForge ships production-ready HUD themes, 9-slice panels, icons and human HUD reviews for mobile games. Start free on itch.io, or grab a pack on Payhip.</p>
+            </div>
+            <a class="store-home" href="https://playforge-hq.github.io/"><span aria-hidden="true">←</span> Back to PlayForge</a>
+          </div>
+
+          <div class="store-grid">
+            <a class="product is-free" href="https://playforgehq.itch.io/" target="_blank" rel="noopener noreferrer">
+              <span class="product-price">Free</span>
+              <span class="product-name">Cozy Fantasy Free Lite v1.2</span>
+              <span class="product-desc">Drop-in <span class="mono">pf_cozy.tres</span> theme, 35 nine-slice PNGs, 12 icons — free on itch.io.</span>
+              <span class="product-cta">Download on itch.io ↗</span>
+            </a>
+            <a class="product" href="https://payhip.com/b/Gl8pk" target="_blank" rel="noopener noreferrer">
+              <span class="product-price">$7.99 <s>$9.99</s></span>
+              <span class="product-name">Godot 4 HUD Theme Pack v1.2</span>
+              <span class="product-desc">4 complete themes, every control state styled, 35 icons, runnable <span class="mono">.tres</span> demo.</span>
+              <span class="product-cta">View on Payhip ↗</span>
+            </a>
+            <a class="product" href="https://payhip.com/b/ZK64M" target="_blank" rel="noopener noreferrer">
+              <span class="product-price">$12.00</span>
+              <span class="product-name">Game UI &amp; HUD Starter Kit</span>
+              <span class="product-desc">HTML/CSS + SVG components in 4 themes, 35 icons, 30 prompts, engine guides.</span>
+              <span class="product-cta">View on Payhip ↗</span>
+            </a>
+            <a class="product" href="https://payhip.com/b/m24IP" target="_blank" rel="noopener noreferrer">
+              <span class="product-price">$17.99 <s>$21.99</s></span>
+              <span class="product-name">HUD Complete Bundle</span>
+              <span class="product-desc">Both HUD packs in one download — Godot 4 theme pack plus the UI &amp; HUD starter kit.</span>
+              <span class="product-cta">Get the bundle ↗</span>
+            </a>
+            <a class="product" href="https://payhip.com/b/x7jF8" target="_blank" rel="noopener noreferrer">
+              <span class="product-price">$35.00</span>
+              <span class="product-name">Mobile Game HUD Express Review</span>
+              <span class="product-desc">Send 1–3 screens: top 5 fixes, a Godot 4 checklist and one re-review within 24 h.</span>
+              <span class="product-cta">Book a review ↗</span>
+            </a>
+          </div>
+
+          <p class="store-foot">Payhip checkout runs on Stripe (card + Google Pay) · itch.io downloads are $0 · Links open in a new tab.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 PlayForge · Free Godot 4 tools · No trackers, no external scripts.</span>
+      <span class="footer-links">
+        <a href="https://playforge-hq.github.io/">PlayForge Home</a>
+        <a href="https://playforge-hq.github.io/#storefront">Storefront</a>
+        <a href="https://playforgehq.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
+        <a href="mailto:apps.playforge@gmail.com">apps.playforge@gmail.com</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    "use strict";
+
+    /* ── Device presets ─────────────────────────────────────────────────────
+       Sizes are logical units (pt on iOS, dp on Android) in portrait.
+       Insets are reference values from published device measurements:
+         iOS  — useyourloaf.com (Apple Simulator readings), safearea.info, screens.guide
+         Android — windowinsets.info captures (gesture navigation; Pixel 9 Pro = Android 17
+                   emulator profile, Galaxy S24 Ultra = One UI 8.5 measured on device)
+       Always verify on device: DisplayServer.get_display_safe_area() is the truth. */
+    var DEVICES = [
+      {
+        id: "iphone-16-pro", name: "iPhone 16 Pro", platform: "iOS", unit: "pt", cutout: "island",
+        size: { w: 402, h: 874 }, px: { w: 1206, h: 2622 }, scale: 3, radius: 55, bezel: 10,
+        indicator: true, indicatorW: 134,
+        insets: {
+          portrait:  { top: 62, right: 0, bottom: 34, left: 0 },
+          landscape: { top: 0, right: 62, bottom: 21, left: 62 }
+        },
+        note: "Dynamic Island. 62 pt top in portrait; in landscape the island moves to the side and iOS insets both left and right by 62 pt, plus 21 pt for the home indicator."
+      },
+      {
+        id: "iphone-16-pro-max", name: "iPhone 16 Pro Max", platform: "iOS", unit: "pt", cutout: "island",
+        size: { w: 440, h: 956 }, px: { w: 1320, h: 2868 }, scale: 3, radius: 55, bezel: 10,
+        indicator: true, indicatorW: 134,
+        insets: {
+          portrait:  { top: 62, right: 0, bottom: 34, left: 0 },
+          landscape: { top: 0, right: 62, bottom: 21, left: 62 }
+        },
+        note: "Dynamic Island, 440 × 956 pt. Same insets as the 16 Pro: 62 / 34 pt portrait, 62 · 62 · 21 pt landscape."
+      },
+      {
+        id: "iphone-se-3", name: "iPhone SE (3rd gen)", platform: "iOS", unit: "pt", cutout: "none",
+        size: { w: 375, h: 667 }, px: { w: 750, h: 1334 }, scale: 2, radius: 0, bezel: 13,
+        indicator: false, indicatorW: 0,
+        insets: {
+          portrait:  { top: 20, right: 0, bottom: 0, left: 0 },
+          landscape: { top: 0, right: 0, bottom: 0, left: 0 }
+        },
+        note: "No notch and no home indicator — only the 20 pt status bar in portrait. A good baseline to compare against a notched phone."
+      },
+      {
+        id: "pixel-9-pro", name: "Pixel 9 Pro", platform: "Android", unit: "dp", cutout: "punch",
+        punch: 36, punchOffset: 10,
+        size: { w: 427, h: 952 }, px: { w: 1280, h: 2856 }, scale: 3, radius: 52, bezel: 10,
+        indicator: true, indicatorW: 108,
+        insets: {
+          portrait:  { top: 52, right: 0, bottom: 24, left: 0 },
+          landscape: { top: 0, right: 0, bottom: 24, left: 52 }
+        },
+        note: "Centered punch-hole. Measured with gesture navigation: 52 dp top + 24 dp bottom in portrait. Landscape is modelled with the cutout on the left edge (90° rotation) — Android reports the cutout on one side only."
+      },
+      {
+        id: "galaxy-s24-ultra", name: "Galaxy S24 Ultra", platform: "Android", unit: "dp", cutout: "punch",
+        punch: 18, punchOffset: 8,
+        size: { w: 384, h: 832 }, px: { w: 1080, h: 2340 }, scale: 2.81, radius: 3, bezel: 8,
+        indicator: true, indicatorW: 108,
+        insets: {
+          portrait:  { top: 34.5, right: 0, bottom: 14.9, left: 0 },
+          landscape: { top: 29.9, right: 0, bottom: 14.9, left: 34.1 }
+        },
+        note: "Measured on One UI 8.5 with gesture navigation: 34.5 dp top, 14.9 dp bottom in portrait; 29.9 / 14.9 / 34.1 dp (top / bottom / cutout side) in landscape. Logical window 384 × 832 dp at FHD+ 1080 × 2340 px (450 dpi, 2.81×); the panel is 1440 × 3120."
+      },
+      {
+        id: "ipad-mini-6", name: "iPad mini (6th gen)", platform: "iPadOS", unit: "pt", cutout: "none",
+        size: { w: 744, h: 1133 }, px: { w: 1488, h: 2266 }, scale: 2, radius: 21.5, bezel: 14,
+        indicator: true, indicatorW: 134,
+        insets: {
+          portrait:  { top: 24, right: 0, bottom: 20, left: 0 },
+          landscape: { top: 24, right: 0, bottom: 20, left: 0 }
+        },
+        note: "No notch or camera cutout: just a 24 pt status bar and a 20 pt home indicator on both orientations."
+      }
+    ];
+
+    var state = {
+      deviceId: "iphone-16-pro",
+      orientation: "portrait",
+      zoom: "fit",
+      overlay: true,
+      hud: true,
+      imageUrl: null,
+      imageName: ""
+    };
+
+    function $(id) { return document.getElementById(id); }
+
+    var els = {
+      select: $("deviceSelect"),
+      stage: $("stage"),
+      stageCard: $("stageCard"),
+      sizer: $("deviceSizer"),
+      device: $("device"),
+      screen: $("screen"),
+      title: $("stageTitle"),
+      zoomLabel: $("stageZoom"),
+      shot: $("shot"),
+      screenEmpty: $("screenEmpty"),
+      unsafeTop: $("unsafeTop"), unsafeRight: $("unsafeRight"), unsafeBottom: $("unsafeBottom"), unsafeLeft: $("unsafeLeft"),
+      safeOutline: $("safeOutline"), safeArea: $("safeArea"),
+      cutout: $("cutout"), indicator: $("indicator"),
+      hudTL: $("hudTL"), hudTR: $("hudTR"), hudBC: $("hudBC"),
+      roViewport: $("roViewport"), roPhysical: $("roPhysical"), roSafe: $("roSafe"), roCutout: $("roCutout"),
+      roInsets: $("roInsets"), roInsetsPx: $("roInsetsPx"), deviceNote: $("deviceNote"),
+      codeOut: $("codeOut"), codePreset: $("codePreset"), copyBtn: $("copyBtn"), downloadBtn: $("downloadBtn"), copyStatus: $("copyStatus"),
+      toggleOverlay: $("toggleOverlay"), toggleHud: $("toggleHud"),
+      uploadBtn: $("uploadBtn"), removeShot: $("removeShot"), shotInput: $("shotInput"),
+      uploadFile: $("uploadFile"), uploadMsg: $("uploadMsg"), dropzone: $("dropzone")
+    };
+
+    function currentDevice() {
+      for (var i = 0; i < DEVICES.length; i++) if (DEVICES[i].id === state.deviceId) return DEVICES[i];
+      return DEVICES[0];
+    }
+
+    function dims(device, orientation) {
+      var p = orientation === "portrait";
+      return {
+        w: p ? device.size.w : device.size.h,
+        h: p ? device.size.h : device.size.w,
+        pw: p ? device.px.w : device.px.h,
+        ph: p ? device.px.h : device.px.w,
+        ins: device.insets[orientation]
+      };
+    }
+
+    function fmt(n) {
+      return (Math.round(n * 10) / 10).toString();
+    }
+
+    /* ── Device preset <select> ── */
+    (function buildSelect() {
+      for (var i = 0; i < DEVICES.length; i++) {
+        var d = DEVICES[i];
+        var o = document.createElement("option");
+        o.value = d.id;
+        o.textContent = d.name + " · " + d.size.w + "×" + d.size.h + " " + d.unit;
+        els.select.appendChild(o);
+      }
+      els.select.value = state.deviceId;
+    })();
+
+    /* ── Render the simulator ── */
+    function render() {
+      var device = currentDevice();
+      var orientation = state.orientation;
+      var d = dims(device, orientation);
+      var ins = d.ins;
+      var bezel = device.bezel;
+
+      els.title.textContent = device.name + " · " + (orientation === "portrait" ? "Portrait" : "Landscape");
+
+      els.device.style.setProperty("--bezel", bezel + "px");
+      els.device.style.setProperty("--radius", device.radius + "px");
+      els.device.style.width = (d.w + bezel * 2) + "px";
+      els.device.style.height = (d.h + bezel * 2) + "px";
+
+      /* Overlay strips + safe boundary */
+      var showOverlay = state.overlay;
+      els.unsafeTop.hidden = !showOverlay;
+      els.unsafeRight.hidden = !showOverlay;
+      els.unsafeBottom.hidden = !showOverlay;
+      els.unsafeLeft.hidden = !showOverlay;
+      els.safeOutline.hidden = !showOverlay;
+      els.unsafeTop.style.height = ins.top + "px";
+      els.unsafeBottom.style.height = ins.bottom + "px";
+      els.unsafeLeft.style.width = ins.left + "px";
+      els.unsafeRight.style.width = ins.right + "px";
+
+      els.safeOutline.style.top = ins.top + "px";
+      els.safeOutline.style.right = ins.right + "px";
+      els.safeOutline.style.bottom = ins.bottom + "px";
+      els.safeOutline.style.left = ins.left + "px";
+
+      els.safeArea.style.top = ins.top + "px";
+      els.safeArea.style.right = ins.right + "px";
+      els.safeArea.style.bottom = ins.bottom + "px";
+      els.safeArea.style.left = ins.left + "px";
+      els.safeArea.hidden = !state.hud;
+
+      /* Cutout geometry (logical units) */
+      var cut = els.cutout;
+      if (device.cutout === "none") {
+        cut.hidden = true;
+      } else {
+        cut.hidden = false;
+        cut.style.left = cut.style.top = cut.style.right = cut.style.bottom = "auto";
+        if (device.cutout === "island") {
+          var iw = 126, ih = 37, off = 11;
+          cut.style.borderRadius = "999px";
+          if (orientation === "portrait") {
+            cut.style.width = iw + "px"; cut.style.height = ih + "px";
+            cut.style.left = ((d.w - iw) / 2) + "px"; cut.style.top = off + "px";
+          } else {
+            cut.style.width = ih + "px"; cut.style.height = iw + "px";
+            cut.style.left = off + "px"; cut.style.top = ((d.h - iw) / 2) + "px";
+          }
+        } else {
+          var pd = device.punch || 32, poff = device.punchOffset || 10;
+          cut.style.borderRadius = "50%";
+          cut.style.width = pd + "px"; cut.style.height = pd + "px";
+          if (orientation === "portrait") {
+            cut.style.left = ((d.w - pd) / 2) + "px"; cut.style.top = poff + "px";
+          } else {
+            cut.style.left = poff + "px"; cut.style.top = ((d.h - pd) / 2) + "px";
+          }
+        }
+      }
+
+      /* Home indicator / gesture bar */
+      if (device.indicator && device.indicatorW > 0) {
+        els.indicator.hidden = false;
+        els.indicator.style.width = device.indicatorW + "px";
+        els.indicator.style.height = (device.platform === "Android" ? 4 : 5) + "px";
+        els.indicator.style.bottom = (device.platform === "Android" ? 8 : 8) + "px";
+      } else {
+        els.indicator.hidden = true;
+      }
+
+      /* Readout */
+      var safeW = d.w - ins.left - ins.right;
+      var safeH = d.h - ins.top - ins.bottom;
+      els.roViewport.textContent = fmt(d.w) + " × " + fmt(d.h) + " " + device.unit;
+      els.roPhysical.textContent = d.pw + " × " + d.ph + " px · @" + device.scale + "×";
+      els.roSafe.textContent = fmt(safeW) + " × " + fmt(safeH) + " " + device.unit;
+      els.roCutout.textContent = device.cutout === "island" ? "Dynamic Island" : device.cutout === "punch" ? "Punch-hole camera" : "None";
+      els.roInsets.textContent = fmt(ins.left) + " · " + fmt(ins.top) + " · " + fmt(ins.right) + " · " + fmt(ins.bottom) + " " + device.unit;
+      els.roInsetsPx.textContent = "= " + Math.round(ins.left * device.scale) + " · " + Math.round(ins.top * device.scale) + " · " +
+        Math.round(ins.right * device.scale) + " · " + Math.round(ins.bottom * device.scale) + " px";
+      els.deviceNote.innerHTML = "<strong>" + device.name + " (" + device.platform + "):</strong> " + device.note +
+        " Reference values only — always read <span class=\"mono\">DisplayServer.get_display_safe_area()</span> on the device.";
+
+      /* Generated script + preset chips */
+      els.codePreset.textContent = device.name + " · " + (orientation === "portrait" ? "Portrait" : "Landscape");
+      els.codeOut.textContent = buildScript(device, orientation);
+
+      layout();
+    }
+
+    /* ── Fit / actual size scaling ── */
+    function layout() {
+      var device = currentDevice();
+      var d = dims(device, state.orientation);
+      var bezel = device.bezel;
+      var frameW = d.w + bezel * 2;
+      var frameH = d.h + bezel * 2;
+
+      var cs = getComputedStyle(els.stage);
+      var padX = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+      var padY = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+      var availW = Math.max(60, els.stage.clientWidth - padX);
+      var availH = Math.max(60, els.stage.clientHeight - padY);
+
+      var scale;
+      if (state.zoom === "actual") {
+        scale = 1;
+      } else {
+        scale = Math.min(availW / frameW, availH / frameH, 1.15);
+      }
+
+      els.sizer.style.width = (frameW * scale) + "px";
+      els.sizer.style.height = (frameH * scale) + "px";
+      els.device.style.transform = "scale(" + scale + ")";
+      els.zoomLabel.textContent = state.zoom === "actual"
+        ? "Actual size · 1 CSS px = 1 " + device.unit
+        : "Fit · " + Math.round(scale * 100) + "%";
+    }
+
+    /* ── GDScript generator ── */
+    function buildScript(device, orientation) {
+      var d = dims(device, orientation);
+      var i = d.ins;
+      var ori = orientation === "portrait" ? "Portrait" : "Landscape";
+      var L = [];
+      L.push("extends MarginContainer");
+      L.push("## PlayForge - Godot 4 HUD Safe-Area guard (free tool)");
+      L.push("## https://playforge-hq.github.io/tools/godot-hud-safe-area/");
+      L.push("## Preset: " + device.name + " - " + ori + " (" + fmt(d.w) + " x " + fmt(d.h) + " " + device.unit + ", " + d.pw + " x " + d.ph + " px @" + device.scale + "x)");
+      L.push("## Reference insets (" + device.unit + "): left " + fmt(i.left) + ", top " + fmt(i.top) + ", right " + fmt(i.right) + ", bottom " + fmt(i.bottom));
+      L.push("##");
+      L.push("## Scene setup");
+      L.push("##   CanvasLayer (HUD)");
+      L.push("##   +- MarginContainer \"SafeArea\"   <- Full Rect anchors, this script attached");
+      L.push("##      +- TopBar / Objective / TouchControls ...   (every HUD element lives here)");
+      L.push("##   Full-bleed art (screen fades, modal dimmers, parallax) stays OUTSIDE SafeArea.");
+      L.push("##");
+      L.push("## Project Settings -> Display -> Window");
+      L.push("##   stretch/mode   = canvas_items");
+      L.push("##   stretch/aspect = expand");
+      L.push("##   The visible canvas is then not 1:1 with device pixels - safe_insets() converts for you.");
+      L.push("");
+      L.push("## Normal breathing room on every side, in canvas px.");
+      L.push("@export var extra_margin: float = 16.0");
+      L.push("## Preview the preset insets in the editor / on desktop windows of the same orientation.");
+      L.push("@export var preview_on_desktop: bool = true");
+      L.push("");
+      L.push("const PRESET_NAME := \"" + device.name + "\"");
+      L.push("const PRESET_ORIENTATION := \"" + orientation + "\"");
+      L.push("const PRESET_SIZE := Vector2(" + fmt(d.w) + ".0, " + fmt(d.h) + ".0)");
+      L.push("const PRESET_INSETS := Vector4(" + fmt(i.left) + ".0, " + fmt(i.top) + ".0, " + fmt(i.right) + ".0, " + fmt(i.bottom) + ".0)  # left, top, right, bottom");
+      L.push("");
+      L.push("func _ready() -> void:");
+      L.push("\t# Fires on rotation, window resize, foldable hinge change and app resume.");
+      L.push("\tget_viewport().size_changed.connect(_refresh)");
+      L.push("\t_refresh()");
+      L.push("");
+      L.push("func _refresh() -> void:");
+      L.push("\tvar canvas := get_viewport().get_visible_rect().size");
+      L.push("\tvar insets := Vector4.ZERO");
+      L.push("\tif OS.has_feature(\"mobile\"):");
+      L.push("\t\t# DisplayServer.get_display_safe_area() is implemented on Android and iOS only.");
+      L.push("\t\t# It returns the unobscured display rect in physical screen pixels.");
+      L.push("\t\tinsets = safe_insets(");
+      L.push("\t\t\tDisplayServer.get_display_safe_area(),");
+      L.push("\t\t\tVector2(DisplayServer.screen_get_size()),");
+      L.push("\t\t\tcanvas");
+      L.push("\t\t)");
+      L.push("\telif preview_on_desktop and _preset_matches(canvas):");
+      L.push("\t\tinsets = PRESET_INSETS");
+      L.push("\t_apply(insets)");
+      L.push("");
+      L.push("func _preset_matches(canvas: Vector2) -> bool:");
+      L.push("\tvar is_portrait := canvas.y >= canvas.x");
+      L.push("\treturn is_portrait == (PRESET_ORIENTATION == \"portrait\")");
+      L.push("");
+      L.push("func _apply(insets: Vector4) -> void:");
+      L.push("\tadd_theme_constant_override(\"margin_left\", roundi(insets.x + extra_margin))");
+      L.push("\tadd_theme_constant_override(\"margin_top\", roundi(insets.y + extra_margin))");
+      L.push("\tadd_theme_constant_override(\"margin_right\", roundi(insets.z + extra_margin))");
+      L.push("\tadd_theme_constant_override(\"margin_bottom\", roundi(insets.w + extra_margin))");
+      L.push("");
+      L.push("## Physical screen px -> canvas px per side (x, y, z, w = left, top, right, bottom).");
+      L.push("## Pure function: unit-test it with a fake Rect2i to verify the conversion.");
+      L.push("static func safe_insets(safe: Rect2i, screen_px: Vector2, canvas_size: Vector2) -> Vector4:");
+      L.push("\tif screen_px.x <= 0.0 or screen_px.y <= 0.0:");
+      L.push("\t\treturn Vector4.ZERO");
+      L.push("\tvar k := canvas_size / screen_px");
+      L.push("\tvar s := Rect2(safe)");
+      L.push("\treturn Vector4(");
+      L.push("\t\tmaxf(s.position.x, 0.0) * k.x,");
+      L.push("\t\tmaxf(s.position.y, 0.0) * k.y,");
+      L.push("\t\tmaxf(screen_px.x - s.end.x, 0.0) * k.x,");
+      L.push("\t\tmaxf(screen_px.y - s.end.y, 0.0) * k.y");
+      L.push("\t)");
+      return L.join("\n");
+    }
+
+    /* ── Controls ── */
+    els.select.addEventListener("change", function () {
+      state.deviceId = els.select.value;
+      render();
+    });
+
+    document.querySelectorAll(".seg-btn[data-orient]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.orientation = btn.getAttribute("data-orient");
+        document.querySelectorAll(".seg-btn[data-orient]").forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        render();
+      });
+    });
+
+    document.querySelectorAll(".seg-btn[data-zoom]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.zoom = btn.getAttribute("data-zoom");
+        document.querySelectorAll(".seg-btn[data-zoom]").forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        layout();
+      });
+    });
+
+    els.toggleOverlay.addEventListener("change", function () {
+      state.overlay = els.toggleOverlay.checked;
+      render();
+    });
+    els.toggleHud.addEventListener("change", function () {
+      state.hud = els.toggleHud.checked;
+      render();
+    });
+
+    /* ── Local screenshot upload (never leaves the browser) ── */
+    function setUploadMessage(msg) {
+      if (msg) {
+        els.uploadMsg.textContent = msg;
+        els.uploadMsg.hidden = false;
+      } else {
+        els.uploadMsg.hidden = true;
+        els.uploadMsg.textContent = "";
+      }
+    }
+
+    function handleFile(file) {
+      if (!file) return;
+      if (!file.type || file.type.indexOf("image/") !== 0) {
+        setUploadMessage("Please choose a PNG, JPG, WebP or GIF image.");
+        return;
+      }
+      setUploadMessage("");
+      if (state.imageUrl) URL.revokeObjectURL(state.imageUrl);
+      state.imageUrl = URL.createObjectURL(file);
+      state.imageName = file.name || "screenshot";
+      els.shot.src = state.imageUrl;
+      els.shot.hidden = false;
+      els.screenEmpty.hidden = true;
+      els.removeShot.hidden = false;
+      els.uploadFile.textContent = "Loaded locally: " + state.imageName + " (" + Math.max(1, Math.round(file.size / 1024)) + " KB)";
+      els.uploadFile.hidden = false;
+    }
+
+    function clearShot() {
+      if (state.imageUrl) URL.revokeObjectURL(state.imageUrl);
+      state.imageUrl = null;
+      state.imageName = "";
+      els.shot.removeAttribute("src");
+      els.shot.hidden = true;
+      els.screenEmpty.hidden = false;
+      els.removeShot.hidden = true;
+      els.uploadFile.hidden = true;
+      els.uploadFile.textContent = "";
+      els.shotInput.value = "";
+      setUploadMessage("");
+    }
+
+    els.uploadBtn.addEventListener("click", function () { els.shotInput.click(); });
+    els.removeShot.addEventListener("click", clearShot);
+    els.shotInput.addEventListener("change", function (e) { handleFile(e.target.files && e.target.files[0]); });
+
+    function prevent(e) { e.preventDefault(); e.stopPropagation(); }
+
+    [els.dropzone, els.stage, els.stageCard].forEach(function (zone) {
+      zone.addEventListener("dragenter", function (e) { prevent(e); zone.classList.add("is-drag"); });
+      zone.addEventListener("dragover", function (e) { prevent(e); if (e.dataTransfer) e.dataTransfer.dropEffect = "copy"; zone.classList.add("is-drag"); });
+      zone.addEventListener("dragleave", function (e) {
+        prevent(e);
+        if (!zone.contains(e.relatedTarget)) zone.classList.remove("is-drag");
+      });
+      zone.addEventListener("drop", function (e) {
+        prevent(e);
+        zone.classList.remove("is-drag");
+        var files = e.dataTransfer && e.dataTransfer.files;
+        if (files && files.length) handleFile(files[0]);
+      });
+    });
+    /* Stop the browser from opening a dropped image if it misses the drop zones */
+    window.addEventListener("dragover", prevent);
+    window.addEventListener("drop", prevent);
+
+    /* ── Copy + download ── */
+    var copyTimer = null;
+    function copyOk() {
+      els.copyBtn.textContent = "Copied ✓";
+      els.copyBtn.classList.add("is-done");
+      els.copyStatus.textContent = "GDScript copied to clipboard (" + els.codeOut.textContent.length.toLocaleString() + " chars)";
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(function () {
+        els.copyBtn.textContent = "Copy GDScript";
+        els.copyBtn.classList.remove("is-done");
+        els.copyStatus.textContent = "";
+      }, 2200);
+    }
+    function copyFail() {
+      els.copyStatus.textContent = "Clipboard blocked — press Ctrl/Cmd+C to copy the selected code.";
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(els.codeOut);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch (e) {}
+    }
+
+    els.copyBtn.addEventListener("click", function () {
+      var text = els.codeOut.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(copyOk, function () { fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+    });
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "0";
+      ta.style.left = "0";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var done = false;
+      try { done = document.execCommand("copy"); } catch (e) { done = false; }
+      document.body.removeChild(ta);
+      if (done) copyOk(); else copyFail();
+    }
+
+    els.downloadBtn.addEventListener("click", function () {
+      var text = els.codeOut.textContent;
+      var blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "safe_area.gd";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+    });
+
+    /* ── Resize ── */
+    var raf = null;
+    window.addEventListener("resize", function () {
+      if (raf) cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function () { raf = null; layout(); });
+    });
+
+    /* ── Init ── */
+    render();
+  })();
+  </script>
+</body>
+</html>
