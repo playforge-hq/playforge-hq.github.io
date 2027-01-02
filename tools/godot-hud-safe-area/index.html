@@ -671,7 +671,7 @@
               <li><strong>Read the OS safe area.</strong> <code>DisplayServer.get_display_safe_area()</code> returns a <code>Rect2i</code> in physical screen pixels: the display minus notch, camera cutout, rounded corners and system bars. It is implemented on Android and iOS only, so the call is gated by <code>OS.has_feature("mobile")</code>.</li>
               <li><strong>Convert to canvas units.</strong> With <code>stretch/mode = canvas_items</code> and <code>aspect = expand</code>, the visible canvas is not 1:1 with device pixels. Multiply the insets by <code>visible_rect.size / screen_get_size()</code> so a 62 pt notch stays 62 pt, not 186 px.</li>
               <li><strong>One MarginContainer owns the edges.</strong> Every HUD element sits inside <code>SafeArea</code>; your normal anchors (“16 px from the right”) still work, now relative to the safe rectangle. Full-bleed fades and dimmers stay outside it.</li>
-              <li><strong>Re-apply on change.</strong> <code>get_viewport().size_changed</code> fires on rotation, window resize and foldable hinge changes, so the insets follow the phone without a restart.</li>
+              <li><strong>Re-apply on change.</strong> <code>get_viewport().size_changed</code> fires on rotation, window resize and foldable hinge changes, and a <code>_notification()</code> handler re-applies the insets on <code>NOTIFICATION_APPLICATION_RESUMED</code> when an app returns from the background at the same window size.</li>
             </ul>
             <div class="mini-note"><strong>Editor preview:</strong> the preset constants at the top of the script only drive the desktop/editor preview (<code>preview_on_desktop</code>). On a real phone the live safe area always wins. Turn the preview off for shipping builds if you prefer zero desktop margins.</div>
           </aside>
@@ -756,7 +756,7 @@
           </div>
 
           <div class="store-grid">
-            <a class="product is-free" href="https://playforgehq.itch.io/" target="_blank" rel="noopener noreferrer">
+            <a class="product is-free" href="https://playforgehq.itch.io/godot4-hud-cozy-fantasy-free-lite" target="_blank" rel="noopener noreferrer">
               <span class="product-price">Free</span>
               <span class="product-name">Cozy Fantasy Free Lite v1.2</span>
               <span class="product-desc">Drop-in <span class="mono">pf_cozy.tres</span> theme, 35 nine-slice PNGs, 12 icons — free on itch.io.</span>
@@ -937,6 +937,11 @@
       return (Math.round(n * 10) / 10).toString();
     }
 
+    /* GDScript float literal: always one decimal, so fractions like 34.5 stay valid (34.5, not 34.5.0). */
+    function gf(n) {
+      return (Math.round(n * 10) / 10).toFixed(1);
+    }
+
     /* ── Device preset <select> ── */
     (function buildSelect() {
       for (var i = 0; i < DEVICES.length; i++) {
@@ -1105,13 +1110,18 @@
       L.push("");
       L.push("const PRESET_NAME := \"" + device.name + "\"");
       L.push("const PRESET_ORIENTATION := \"" + orientation + "\"");
-      L.push("const PRESET_SIZE := Vector2(" + fmt(d.w) + ".0, " + fmt(d.h) + ".0)");
-      L.push("const PRESET_INSETS := Vector4(" + fmt(i.left) + ".0, " + fmt(i.top) + ".0, " + fmt(i.right) + ".0, " + fmt(i.bottom) + ".0)  # left, top, right, bottom");
+      L.push("const PRESET_SIZE := Vector2(" + gf(d.w) + ", " + gf(d.h) + ")");
+      L.push("const PRESET_INSETS := Vector4(" + gf(i.left) + ", " + gf(i.top) + ", " + gf(i.right) + ", " + gf(i.bottom) + ")  # left, top, right, bottom");
       L.push("");
       L.push("func _ready() -> void:");
-      L.push("\t# Fires on rotation, window resize, foldable hinge change and app resume.");
+      L.push("\t# Fires on rotation, window resize and foldable hinge change.");
       L.push("\tget_viewport().size_changed.connect(_refresh)");
       L.push("\t_refresh()");
+      L.push("");
+      L.push("func _notification(what: int) -> void:");
+      L.push("\t# Android can resume with the same window size - size_changed never fires there.");
+      L.push("\tif what == NOTIFICATION_APPLICATION_RESUMED:");
+      L.push("\t\t_refresh()");
       L.push("");
       L.push("func _refresh() -> void:");
       L.push("\tvar canvas := get_viewport().get_visible_rect().size");
